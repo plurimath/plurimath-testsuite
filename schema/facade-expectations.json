@@ -1440,7 +1440,7 @@
               "method": {
                 "enum": [
                   "localized_number",
-                  "twitter_cldr_reader",
+                  "number_symbols_reader",
                   "formatted_number"
                 ]
               },
