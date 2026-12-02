@@ -42,7 +42,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -130,7 +130,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -213,7 +213,7 @@
       "save": "v3"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "build"
       "save": "v4"
       "recipe":
@@ -367,7 +367,7 @@
       "save": "v3"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "build"
       "save": "v4"
       "recipe":
@@ -469,7 +469,7 @@
       "save": "v3"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "build"
       "save": "v4"
       "recipe":
@@ -728,7 +728,7 @@
       "save": "v12"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v13"
       "entries": []
@@ -859,7 +859,7 @@
       "save": "v12"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v13"
       "entries": []
@@ -1019,7 +1019,7 @@
       "save": "v16"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v17"
       "entries": []
@@ -1143,7 +1143,7 @@
       "save": "v12"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v13"
       "entries": []
@@ -1262,7 +1262,7 @@
       "save": "v8"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v9"
       "entries": []
@@ -1362,7 +1362,7 @@
       "save": "v8"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v9"
       "entries": []
@@ -1462,7 +1462,7 @@
       "save": "v8"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v9"
       "entries": []
@@ -1562,7 +1562,7 @@
       "save": "v8"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v9"
       "entries": []
@@ -1662,7 +1662,7 @@
       "save": "v8"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v9"
       "entries": []
@@ -1747,7 +1747,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -1864,7 +1864,7 @@
       "save": "v12"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v13"
       "entries": []
@@ -2007,7 +2007,7 @@
       "save": "v14"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v15"
       "entries": []
@@ -2099,7 +2099,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -2223,7 +2223,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -2371,7 +2371,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -2507,7 +2507,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -2655,7 +2655,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -3093,7 +3093,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -3543,7 +3543,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -3655,7 +3655,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -3767,7 +3767,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -3879,7 +3879,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -3991,7 +3991,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -4103,7 +4103,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -4215,7 +4215,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -4344,7 +4344,7 @@
       "save": "v6"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v7"
       "entries": []
@@ -4572,7 +4572,7 @@
       "save": "v14"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v15"
       "entries": []
@@ -4744,7 +4744,7 @@
       "save": "v18"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v19"
       "entries": []
@@ -4916,7 +4916,7 @@
       "save": "v16"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v17"
       "entries": []
@@ -5107,7 +5107,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -5435,7 +5435,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -5532,7 +5532,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -5644,7 +5644,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -5756,7 +5756,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -5868,7 +5868,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -5980,7 +5980,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6092,7 +6092,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6204,7 +6204,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6316,7 +6316,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6428,7 +6428,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6588,7 +6588,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6748,7 +6748,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -6908,7 +6908,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -7075,7 +7075,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -7218,7 +7218,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -7361,7 +7361,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -7538,7 +7538,7 @@
       "save": "v10"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v11"
       "entries": []
@@ -7783,7 +7783,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -7978,7 +7978,7 @@
       "save": "v11"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v12"
       "entries": []
@@ -8275,7 +8275,7 @@
       "save": "v6"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v7"
       "entries": []
@@ -8476,7 +8476,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -8749,7 +8749,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -8940,7 +8940,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -9143,7 +9143,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -9358,7 +9358,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -9455,7 +9455,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -9634,7 +9634,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -9789,7 +9789,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -9944,7 +9944,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -10099,7 +10099,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -10254,7 +10254,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -10409,7 +10409,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -10564,7 +10564,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -10731,7 +10731,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -10898,7 +10898,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -11041,7 +11041,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -11196,7 +11196,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -11339,7 +11339,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -11506,7 +11506,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -11673,7 +11673,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -11840,7 +11840,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -12007,7 +12007,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -12268,7 +12268,7 @@
       "save": "v20"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v21"
       "entries": []
@@ -12435,7 +12435,7 @@
       "save": "v20"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v21"
       "entries": []
@@ -12602,7 +12602,7 @@
       "save": "v20"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v21"
       "entries": []
@@ -12769,7 +12769,7 @@
       "save": "v20"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v21"
       "entries": []
@@ -12936,7 +12936,7 @@
       "save": "v20"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v21"
       "entries": []
@@ -13139,7 +13139,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -13354,7 +13354,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -13451,7 +13451,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -13618,7 +13618,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -13785,7 +13785,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -13940,7 +13940,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -14107,7 +14107,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -14274,7 +14274,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -14429,7 +14429,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -14596,7 +14596,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -14763,7 +14763,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -14942,7 +14942,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -15135,7 +15135,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -15300,7 +15300,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -15454,7 +15454,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -15617,7 +15617,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -15846,7 +15846,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -16115,7 +16115,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -16330,7 +16330,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -16545,7 +16545,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -16760,7 +16760,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -16975,7 +16975,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -17202,7 +17202,7 @@
       "save": "v28"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v29"
       "entries": []
@@ -17417,7 +17417,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -17632,7 +17632,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -17847,7 +17847,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -18062,7 +18062,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -18277,7 +18277,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -18492,7 +18492,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -18719,7 +18719,7 @@
       "save": "v28"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v29"
       "entries": []
@@ -18946,7 +18946,7 @@
       "save": "v28"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v29"
       "entries": []
@@ -19161,7 +19161,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -19376,7 +19376,7 @@
       "save": "v26"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v27"
       "entries": []
@@ -19473,7 +19473,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -19616,7 +19616,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -19759,7 +19759,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -19902,7 +19902,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20057,7 +20057,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20212,7 +20212,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20367,7 +20367,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20522,7 +20522,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20677,7 +20677,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20844,7 +20844,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -20999,7 +20999,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -21154,7 +21154,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -21321,7 +21321,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -21558,7 +21558,7 @@
       "save": "v20"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v21"
       "entries": []
@@ -21737,7 +21737,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -21916,7 +21916,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -22095,7 +22095,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -22274,7 +22274,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -22453,7 +22453,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -22632,7 +22632,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -22811,7 +22811,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -22896,7 +22896,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -23051,7 +23051,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -23218,7 +23218,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -23397,7 +23397,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -23576,7 +23576,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -23743,7 +23743,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -24004,7 +24004,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -24183,7 +24183,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -24362,7 +24362,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -24589,7 +24589,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -24768,7 +24768,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -24947,7 +24947,7 @@
       "save": "v22"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v23"
       "entries": []
@@ -25032,7 +25032,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -25187,7 +25187,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -25330,7 +25330,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -25473,7 +25473,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -25616,7 +25616,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -25771,7 +25771,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -25938,7 +25938,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -26095,7 +26095,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -26237,7 +26237,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -26379,7 +26379,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -26521,7 +26521,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -26725,7 +26725,7 @@
         "save": "v17"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v18"
         "entries": []
@@ -27051,7 +27051,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -27257,7 +27257,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -27357,7 +27357,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -27459,7 +27459,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -27556,7 +27556,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -27656,7 +27656,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -27756,7 +27756,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -27858,7 +27858,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -27955,7 +27955,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28130,7 +28130,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28232,7 +28232,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -28329,7 +28329,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28480,7 +28480,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28580,7 +28580,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28680,7 +28680,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28780,7 +28780,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -28955,7 +28955,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -29130,7 +29130,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -29222,7 +29222,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -29309,7 +29309,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -29425,7 +29425,7 @@
       "save": "v11"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v12"
       "entries": []
@@ -29620,7 +29620,7 @@
         "save": "v9"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v10"
         "entries":
@@ -29653,7 +29653,7 @@
         "category": "configuration_error"
         "message":
           "kind": "regex"
-          "source": "formatter option :localizer_symbols"
+          "source": "formatter option :symbols"
           "options": 0
       "assertion_line": 2074
     - "kind": "build"
@@ -29680,7 +29680,7 @@
         "save": "v20"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v21"
         "entries":
@@ -29713,7 +29713,7 @@
         "category": "configuration_error"
         "message":
           "kind": "regex"
-          "source": "formatter option :localizer_symbols"
+          "source": "formatter option :symbols"
           "options": 0
       "assertion_line": 2074
     - "kind": "build"
@@ -29740,7 +29740,7 @@
         "save": "v31"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v32"
         "entries":
@@ -29773,7 +29773,7 @@
         "category": "configuration_error"
         "message":
           "kind": "regex"
-          "source": "formatter option :localizer_symbols"
+          "source": "formatter option :symbols"
           "options": 0
       "assertion_line": 2074
     - "kind": "build"
@@ -29789,7 +29789,7 @@
       "save": "v40"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "build"
       "save": "v41"
       "recipe":
@@ -30114,7 +30114,7 @@
         "save": "v11"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v12"
         "entries": []
@@ -30336,7 +30336,7 @@
         "save": "v15"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v16"
         "entries": []
@@ -30640,7 +30640,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -30749,7 +30749,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -30950,7 +30950,7 @@
         "save": "v5"
         "recipe":
           "kind": "symbol"
-          "value": "localizer_symbols"
+          "value": "symbols"
       - "kind": "facade_map"
         "save": "v6"
         "entries": []
@@ -31121,7 +31121,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -31279,7 +31279,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -31643,7 +31643,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -31731,7 +31731,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -31899,7 +31899,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -32001,7 +32001,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -32118,7 +32118,7 @@
       "save": "v5"
       "recipe":
         "kind": "symbol"
-        "value": "localizer_symbols"
+        "value": "symbols"
     - "kind": "facade_map"
       "save": "v6"
       "entries": []
@@ -38448,7 +38448,7 @@
   "native_assertions":
   - "expect(formatter.locale).to be(:de)"
   - "expect(formatter.localize_number).to be_nil"
-  - "expect(formatter.localizer_symbols).to eql({})"
+  - "expect(formatter.symbols).to eql({})"
 - "file": "spec/plurimath/number_formatter_spec.rb"
   "line": 34
   "sha256": "f416c52fd256364ed904b6d67add500b074fb3fc2c364a5e8daf457133ab76c9"
@@ -40214,7 +40214,7 @@
     "sha256": "6a138c18264dddaf5accec8c34e702551d27b298c71a3976816458dc68ed4716"
   "reason": "Ruby formatter writer validation API"
   "native_assertions":
-  - "expect { formatter.localized_number(\"1234\") }\n              .to raise_error(Plurimath::ConfigurationError,\n                              /formatter option :localizer_symbols/),\n                  \"expected localizer_symbols= #{value.inspect} to raise\""
+  - "expect { formatter.localized_number(\"1234\") }\n              .to raise_error(Plurimath::ConfigurationError,\n                              /formatter option :symbols/),\n                  \"expected symbols= #{value.inspect} to raise\""
   - "expect { formatter.localized_number(\"1234\") }\n              .to raise_error(Plurimath::ConfigurationError,\n                              /formatter option :localize_number/),\n                  \"expected localize_number= #{value.inspect} to raise\""
 - "file": "spec/plurimath/number_formatter_spec.rb"
   "line": 2178
