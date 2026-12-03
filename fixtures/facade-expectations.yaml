@@ -38420,6 +38420,2431 @@
     "file": "spec/plurimath/unitsml_spec.rb"
     "line": 117
     "sha256": "6a9387e7100a7617dd075186c7fee2c7bdd485cb11e0270d97e078450dc3a7ad"
+- "id": "facade-number-formatter-2257"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / ISO 80000-1: comma decimal, threes on both sides, hanging digit isolated"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-80000-1"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "60007.12345"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "60 007,123 45"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 681
+      "expected_slot": "v15"
+    "assertion_lines": [681]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 681
+    "sha256": "fac23d19c97c8c9d7ddc6c69ead8751b2500f371eb6940b6e99e5cc7b0a43a64"
+- "id": "facade-number-formatter-2258"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / ISO 80000-1: four digits group with the hanging digit isolated"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-80000-1"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "1234"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "1 234"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 682
+      "expected_slot": "v15"
+    "assertion_lines": [682]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 682
+    "sha256": "56a2e6da4eebf40dc6e973fe8158a2a298b35e6a4b36632b7f73d5ddf8672e4e"
+- "id": "facade-number-formatter-2259"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / ISO 2533 iso-5: five digits, e-notation, space glyph, signed exponent"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-2533"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "32232.232"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v14"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-5"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v13"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "3,223 2 +4"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 683
+      "expected_slot": "v17"
+    "assertion_lines": [683]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 683
+    "sha256": "990e6d91ba2167590617d7346b65caa8c7f30c03c09aee831a3ff44a7df2eca4"
+- "id": "facade-number-formatter-2260"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / ISO 2533 iso-6 extends iso-5 with six digits"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-2533"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "32232.232"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v14"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-6"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v13"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "3,223 22 +4"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 684
+      "expected_slot": "v17"
+    "assertion_lines": [684]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 684
+    "sha256": "edb9232c17c2e9034c39dbc20eca7da41b09dc7b5119097f13e8df89c4d3d424"
+- "id": "facade-number-formatter-2261"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / ISO 2533 nodecimal: fraction 0"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-2533"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "32232.232"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v14"
+      "recipe":
+        "kind": "literal"
+        "value": "nodecimal"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v13"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "32 232"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 685
+      "expected_slot": "v17"
+    "assertion_lines": [685]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 685
+    "sha256": "b5111ee778b5c4ec65986bb3dde242605875d5223f620c04c5d8af6d277a269c"
+- "id": "facade-number-formatter-2262"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / ITU: apostrophe groups"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "itu"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "1'234'567.891"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 686
+      "expected_slot": "v15"
+    "assertion_lines": [686]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 686
+    "sha256": "9ecbb6263043dd2ed8c7dabbe3a2331236552e9fdcfcea4b84b9cf250f197ad6"
+- "id": "facade-number-formatter-2263"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / SI Brochure, French: comma decimal and a four-digit number ungrouped (hanging digit folded)"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "fr"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "si-brochure"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "1234.567"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "1234,567"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 687
+      "expected_slot": "v15"
+    "assertion_lines": [687]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 687
+    "sha256": "48ab4694a4d2b2bd6c9fc627f2dbe0ddfd2934bb7513c0de7f2f84b628cb32b6"
+- "id": "facade-number-formatter-2264"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / SI Brochure, French: five digits group in threes"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "fr"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "si-brochure"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "12345.567"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "12 345,567"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 688
+      "expected_slot": "v15"
+    "assertion_lines": [688]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 688
+    "sha256": "0189c34a6a1889341b806fff9e23e71a9309fb80eb2122a18f5ef76b86fb37cf"
+- "id": "facade-number-formatter-2265"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / SI Brochure, English: threes on both sides"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "si-brochure"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "12345.6789"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "12 345.678 9"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 689
+      "expected_slot": "v15"
+    "assertion_lines": [689]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 689
+    "sha256": "52a500e1556c1e92682b08bdad8eaf34d0ae5319c154497cdc484e8459102a00"
+- "id": "facade-number-formatter-2266"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / Metanorma base: capital E exponent glyph"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "metanorma"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "14000"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v14"
+      "recipe":
+        "kind": "symbol"
+        "value": "notation"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "symbol"
+        "value": "e"
+    - "kind": "facade_map"
+      "save": "v16"
+      "entries":
+      - "key": "v14"
+        "value": "v15"
+    - "kind": "facade_map"
+      "save": "v17"
+      "entries":
+      - "key": "v13"
+        "value": "v16"
+    - "kind": "facade_format"
+      "save": "v18"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v17"
+    - "kind": "build"
+      "save": "v19"
+      "recipe":
+        "kind": "literal"
+        "value": "1.4000E4"
+    - "kind": "assert"
+      "source": "v18"
+      "comparison": "eq"
+      "assertion_line": 690
+      "expected_slot": "v19"
+    "assertion_lines": [690]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 690
+    "sha256": "0cc0b0a21fe4e4b7759d7101e7045114f7f763428fa2764f5996a7856719e8db"
+- "id": "facade-number-formatter-2267"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / plain: no grouping"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "plain"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 691
+      "expected_slot": "v15"
+    "assertion_lines": [691]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 691
+    "sha256": "01eadb9b52f0e91bd5c7c4ec3e0f58f26fd3b96a56e37be197be0048ef0a7af9"
+- "id": "facade-number-formatter-2268"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / authority selected per call"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v12"
+      "recipe":
+        "kind": "literal"
+        "value": "itu"
+    - "kind": "facade_map"
+      "save": "v13"
+      "entries":
+      - "key": "v11"
+        "value": "v12"
+    - "kind": "facade_format"
+      "save": "v14"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v13"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "1'234'567.891"
+    - "kind": "assert"
+      "source": "v14"
+      "comparison": "eq"
+      "assertion_line": 692
+      "expected_slot": "v15"
+    "assertion_lines": [692]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 692
+    "sha256": "53deb003e86294d86a8b9db3256384b5b0654f08ac9e4dfd0e7c04c6ccdf92c7"
+- "id": "facade-number-formatter-2269"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / inline options layer over the authority"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "build"
+      "save": "v7"
+      "recipe":
+        "kind": "symbol"
+        "value": "authority"
+    - "kind": "build"
+      "save": "v8"
+      "recipe":
+        "kind": "literal"
+        "value": "iso-80000-1"
+    - "kind": "facade_map"
+      "save": "v9"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+      - "key": "v7"
+        "value": "v8"
+    - "kind": "facade_construct"
+      "save": "v10"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "literal"
+        "value": "60007.12345"
+    - "kind": "facade_array"
+      "save": "v12"
+      "items":
+      - "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v14"
+      "recipe":
+        "kind": "symbol"
+        "value": "decimal"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": "."
+    - "kind": "facade_map"
+      "save": "v16"
+      "entries":
+      - "key": "v14"
+        "value": "v15"
+    - "kind": "facade_map"
+      "save": "v17"
+      "entries":
+      - "key": "v13"
+        "value": "v16"
+    - "kind": "facade_format"
+      "save": "v18"
+      "source": "v10"
+      "method": "localized_number"
+      "args": "v12"
+      "kwargs": "v17"
+    - "kind": "build"
+      "save": "v19"
+      "recipe":
+        "kind": "literal"
+        "value": "60 007.123 45"
+    - "kind": "assert"
+      "source": "v18"
+      "comparison": "eq"
+      "assertion_line": 693
+      "expected_slot": "v19"
+    "assertion_lines": [693]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 693
+    "sha256": "bb1f0ea12edd2c7b091e161e37bc515ba697018ba57833dda6fb0e5460f0ff5f"
+- "id": "facade-number-formatter-2270"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / unknown authority fails loudly"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "facade_error"
+      "steps":
+      - "kind": "build"
+        "save": "v1"
+        "recipe":
+          "kind": "literal"
+          "value": "en"
+      - "kind": "facade_array"
+        "save": "v2"
+        "items":
+        - "v1"
+      - "kind": "build"
+        "save": "v3"
+        "recipe":
+          "kind": "symbol"
+          "value": "localize_number"
+      - "kind": "build"
+        "save": "v4"
+        "recipe":
+          "kind": "literal"
+          "value": null
+      - "kind": "build"
+        "save": "v5"
+        "recipe":
+          "kind": "symbol"
+          "value": "symbols"
+      - "kind": "facade_map"
+        "save": "v6"
+        "entries": []
+      - "kind": "build"
+        "save": "v7"
+        "recipe":
+          "kind": "symbol"
+          "value": "authority"
+      - "kind": "build"
+        "save": "v8"
+        "recipe":
+          "kind": "literal"
+          "value": "iso-9999"
+      - "kind": "facade_map"
+        "save": "v9"
+        "entries":
+        - "key": "v3"
+          "value": "v4"
+        - "key": "v5"
+          "value": "v6"
+        - "key": "v7"
+          "value": "v8"
+      - "kind": "facade_construct"
+        "save": "v10"
+        "class": "NumberFormatter"
+        "args": "v2"
+        "kwargs": "v9"
+      - "kind": "build"
+        "save": "v11"
+        "recipe":
+          "kind": "literal"
+          "value": "1"
+      - "kind": "facade_array"
+        "save": "v12"
+        "items":
+        - "v11"
+      - "kind": "facade_map"
+        "save": "v13"
+        "entries": []
+      - "kind": "facade_format"
+        "save": "v14"
+        "source": "v10"
+        "method": "localized_number"
+        "args": "v12"
+        "kwargs": "v13"
+      "error":
+        "category": "configuration_error"
+        "message":
+          "kind": "string"
+          "value": "unknown number authority \"iso-9999\"; known authorities: [\"metanorma\", \"iso-80000-1\", \"iso-2533\", \"itu\", \"si-brochure\", \"plain\"]"
+      "assertion_line": 694
+    "assertion_lines": [694]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 694
+    "sha256": "cc6d41547111cd96f5ba3995e65b29be54b881cc892fbbce25e420fe85a2451d"
+- "id": "facade-number-formatter-2271"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / unknown format fails loudly"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "facade_error"
+      "steps":
+      - "kind": "build"
+        "save": "v1"
+        "recipe":
+          "kind": "literal"
+          "value": "en"
+      - "kind": "facade_array"
+        "save": "v2"
+        "items":
+        - "v1"
+      - "kind": "build"
+        "save": "v3"
+        "recipe":
+          "kind": "symbol"
+          "value": "localize_number"
+      - "kind": "build"
+        "save": "v4"
+        "recipe":
+          "kind": "literal"
+          "value": null
+      - "kind": "build"
+        "save": "v5"
+        "recipe":
+          "kind": "symbol"
+          "value": "symbols"
+      - "kind": "facade_map"
+        "save": "v6"
+        "entries": []
+      - "kind": "build"
+        "save": "v7"
+        "recipe":
+          "kind": "symbol"
+          "value": "authority"
+      - "kind": "build"
+        "save": "v8"
+        "recipe":
+          "kind": "literal"
+          "value": "itu"
+      - "kind": "facade_map"
+        "save": "v9"
+        "entries":
+        - "key": "v3"
+          "value": "v4"
+        - "key": "v5"
+          "value": "v6"
+        - "key": "v7"
+          "value": "v8"
+      - "kind": "facade_construct"
+        "save": "v10"
+        "class": "NumberFormatter"
+        "args": "v2"
+        "kwargs": "v9"
+      - "kind": "build"
+        "save": "v11"
+        "recipe":
+          "kind": "literal"
+          "value": "1"
+      - "kind": "facade_array"
+        "save": "v12"
+        "items":
+        - "v11"
+      - "kind": "build"
+        "save": "v13"
+        "recipe":
+          "kind": "symbol"
+          "value": "format"
+      - "kind": "build"
+        "save": "v14"
+        "recipe":
+          "kind": "literal"
+          "value": "iso-5"
+      - "kind": "facade_map"
+        "save": "v15"
+        "entries":
+        - "key": "v13"
+          "value": "v14"
+      - "kind": "facade_format"
+        "save": "v16"
+        "source": "v10"
+        "method": "localized_number"
+        "args": "v12"
+        "kwargs": "v15"
+      "error":
+        "category": "configuration_error"
+        "message":
+          "kind": "string"
+          "value": "unknown number format \"iso-5\" for authority \"itu\"; known formats: []"
+      "assertion_line": 695
+    "assertion_lines": [695]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 695
+    "sha256": "baaaf6dd64cfc9f74e3586040e30cae50b82472d0e0ed8d68c987e6e209987b8"
+- "id": "facade-number-formatter-2272"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / hi: the Indian 3-2-2 grouping from the decimal pattern"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "hi"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "facade_map"
+      "save": "v11"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v12"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "literal"
+        "value": "12,34,567.891"
+    - "kind": "assert"
+      "source": "v12"
+      "comparison": "eq"
+      "assertion_line": 696
+      "expected_slot": "v13"
+    "assertion_lines": [696]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 696
+    "sha256": "2ebe9ac3dfe10a3e4456b72fe776e5aa7fa29e33e6d4a6e5ae42cbe82666b1bd"
+- "id": "facade-number-formatter-2273"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / en-IN: the Indian 3-2-2 grouping from the decimal pattern"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en-IN"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "facade_map"
+      "save": "v11"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v12"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "literal"
+        "value": "12,34,567.891"
+    - "kind": "assert"
+      "source": "v12"
+      "comparison": "eq"
+      "assertion_line": 697
+      "expected_slot": "v13"
+    "assertion_lines": [697]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 697
+    "sha256": "91f06692430cc68b0e824df72f407682078c4513bc52bd6cc8fe8989feeb4984"
+- "id": "facade-number-formatter-2274"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / es: minimumGroupingDigits 2 keeps four digits ungrouped"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "es"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234.5"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "facade_map"
+      "save": "v11"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v12"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "literal"
+        "value": "1234,5"
+    - "kind": "assert"
+      "source": "v12"
+      "comparison": "eq"
+      "assertion_line": 698
+      "expected_slot": "v13"
+    "assertion_lines": [698]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 698
+    "sha256": "a0a3c452482f5cb5bdb7338548bc9071722264cde47c63e1a0492fff0da1013a"
+- "id": "facade-number-formatter-2275"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / es: minimumGroupingDigits 2 groups five digits"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "es"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "12345.5"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "facade_map"
+      "save": "v11"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v12"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "literal"
+        "value": "12.345,5"
+    - "kind": "assert"
+      "source": "v12"
+      "comparison": "eq"
+      "assertion_line": 699
+      "expected_slot": "v13"
+    "assertion_lines": [699]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 699
+    "sha256": "40861e4dfd54e7c032da993cbb4278ff0fe3d5a33be9b297bbeb0092cc09e9e4"
+- "id": "facade-number-formatter-2276"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / localize_number template overrides the locale grouping config"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "hi"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": "#,##0.###"
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567.891"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "facade_map"
+      "save": "v11"
+      "entries": []
+    - "kind": "facade_format"
+      "save": "v12"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v11"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "literal"
+        "value": "1,234,567.891"
+    - "kind": "assert"
+      "source": "v12"
+      "comparison": "eq"
+      "assertion_line": 700
+      "expected_slot": "v13"
+    "assertion_lines": [700]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 700
+    "sha256": "e161b844063a7f97d63332d6c1cdfc5d094f974c34b380b907d5c73fca4817fe"
+- "id": "facade-number-formatter-2277"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / inline minimum_grouping_digits overrides the locale config"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "es"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234.5"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v12"
+      "recipe":
+        "kind": "symbol"
+        "value": "minimum_grouping_digits"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "literal"
+        "value": 1
+    - "kind": "facade_map"
+      "save": "v14"
+      "entries":
+      - "key": "v12"
+        "value": "v13"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v11"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "1.234,5"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 701
+      "expected_slot": "v17"
+    "assertion_lines": [701]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 701
+    "sha256": "67dc3eece9616a857bd32bad741150e47dcd84af806b3cc6903d782e2cca4641"
+- "id": "facade-number-formatter-2278"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / hanging fold: four digits ungrouped"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v12"
+      "recipe":
+        "kind": "symbol"
+        "value": "hanging"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "fold"
+    - "kind": "facade_map"
+      "save": "v14"
+      "entries":
+      - "key": "v12"
+        "value": "v13"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v11"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "1234"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 702
+      "expected_slot": "v17"
+    "assertion_lines": [702]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 702
+    "sha256": "3279080b15dca8fbd280e7c56462f43799d1d78350c256c7d08341a80e2db5d3"
+- "id": "facade-number-formatter-2279"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / hanging fold: five digits group in threes"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "12345"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v12"
+      "recipe":
+        "kind": "symbol"
+        "value": "hanging"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "fold"
+    - "kind": "facade_map"
+      "save": "v14"
+      "entries":
+      - "key": "v12"
+        "value": "v13"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v11"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "12,345"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 703
+      "expected_slot": "v17"
+    "assertion_lines": [703]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 703
+    "sha256": "735a359725d2b6a945fde4e89c8cce51ca4b9a305de155087ffdb1d11cce5e4a"
+- "id": "facade-number-formatter-2280"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / hanging fold: the hanging digit folds, the rest group"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "1234567"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v12"
+      "recipe":
+        "kind": "symbol"
+        "value": "hanging"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "fold"
+    - "kind": "facade_map"
+      "save": "v14"
+      "entries":
+      - "key": "v12"
+        "value": "v13"
+    - "kind": "facade_map"
+      "save": "v15"
+      "entries":
+      - "key": "v11"
+        "value": "v14"
+    - "kind": "facade_format"
+      "save": "v16"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v15"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": "1,234,567"
+    - "kind": "assert"
+      "source": "v16"
+      "comparison": "eq"
+      "assertion_line": 704
+      "expected_slot": "v17"
+    "assertion_lines": [704]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 704
+    "sha256": "f90635154b60e88f574b223b533eea48ef98d7a8e5818d96ef0d384d6d556b25"
+- "id": "facade-number-formatter-2281"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / hanging fold sees the padded digits"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "build"
+      "save": "v1"
+      "recipe":
+        "kind": "literal"
+        "value": "en"
+    - "kind": "facade_array"
+      "save": "v2"
+      "items":
+      - "v1"
+    - "kind": "build"
+      "save": "v3"
+      "recipe":
+        "kind": "symbol"
+        "value": "localize_number"
+    - "kind": "build"
+      "save": "v4"
+      "recipe":
+        "kind": "literal"
+        "value": null
+    - "kind": "build"
+      "save": "v5"
+      "recipe":
+        "kind": "symbol"
+        "value": "symbols"
+    - "kind": "facade_map"
+      "save": "v6"
+      "entries": []
+    - "kind": "facade_map"
+      "save": "v7"
+      "entries":
+      - "key": "v3"
+        "value": "v4"
+      - "key": "v5"
+        "value": "v6"
+    - "kind": "facade_construct"
+      "save": "v8"
+      "class": "NumberFormatter"
+      "args": "v2"
+      "kwargs": "v7"
+    - "kind": "build"
+      "save": "v9"
+      "recipe":
+        "kind": "literal"
+        "value": "32"
+    - "kind": "facade_array"
+      "save": "v10"
+      "items":
+      - "v9"
+    - "kind": "build"
+      "save": "v11"
+      "recipe":
+        "kind": "symbol"
+        "value": "format"
+    - "kind": "build"
+      "save": "v12"
+      "recipe":
+        "kind": "symbol"
+        "value": "hanging"
+    - "kind": "build"
+      "save": "v13"
+      "recipe":
+        "kind": "symbol"
+        "value": "fold"
+    - "kind": "build"
+      "save": "v14"
+      "recipe":
+        "kind": "symbol"
+        "value": "padding_digits"
+    - "kind": "build"
+      "save": "v15"
+      "recipe":
+        "kind": "literal"
+        "value": 6
+    - "kind": "build"
+      "save": "v16"
+      "recipe":
+        "kind": "symbol"
+        "value": "group"
+    - "kind": "build"
+      "save": "v17"
+      "recipe":
+        "kind": "literal"
+        "value": " "
+    - "kind": "facade_map"
+      "save": "v18"
+      "entries":
+      - "key": "v12"
+        "value": "v13"
+      - "key": "v14"
+        "value": "v15"
+      - "key": "v16"
+        "value": "v17"
+    - "kind": "facade_map"
+      "save": "v19"
+      "entries":
+      - "key": "v11"
+        "value": "v18"
+    - "kind": "facade_format"
+      "save": "v20"
+      "source": "v8"
+      "method": "localized_number"
+      "args": "v10"
+      "kwargs": "v19"
+    - "kind": "build"
+      "save": "v21"
+      "recipe":
+        "kind": "literal"
+        "value": "000 032"
+    - "kind": "assert"
+      "source": "v20"
+      "comparison": "eq"
+      "assertion_line": 705
+      "expected_slot": "v21"
+    "assertion_lines": [705]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 705
+    "sha256": "4126b12826755cc66e0aff4eb767c4d81ac67050f0cc1c426e43466b862e5b0f"
+- "id": "facade-number-formatter-2282"
+  "label": "NumberFormatter / .localized_number / number authorities, CLDR grouping config and hanging digits / hanging rejects other values"
+  "configuration": {}
+  "program":
+    "steps":
+    - "kind": "facade_error"
+      "steps":
+      - "kind": "build"
+        "save": "v1"
+        "recipe":
+          "kind": "literal"
+          "value": "en"
+      - "kind": "facade_array"
+        "save": "v2"
+        "items":
+        - "v1"
+      - "kind": "build"
+        "save": "v3"
+        "recipe":
+          "kind": "symbol"
+          "value": "localize_number"
+      - "kind": "build"
+        "save": "v4"
+        "recipe":
+          "kind": "literal"
+          "value": null
+      - "kind": "build"
+        "save": "v5"
+        "recipe":
+          "kind": "symbol"
+          "value": "symbols"
+      - "kind": "facade_map"
+        "save": "v6"
+        "entries": []
+      - "kind": "facade_map"
+        "save": "v7"
+        "entries":
+        - "key": "v3"
+          "value": "v4"
+        - "key": "v5"
+          "value": "v6"
+      - "kind": "facade_construct"
+        "save": "v8"
+        "class": "NumberFormatter"
+        "args": "v2"
+        "kwargs": "v7"
+      - "kind": "build"
+        "save": "v9"
+        "recipe":
+          "kind": "literal"
+          "value": "1234"
+      - "kind": "facade_array"
+        "save": "v10"
+        "items":
+        - "v9"
+      - "kind": "build"
+        "save": "v11"
+        "recipe":
+          "kind": "symbol"
+          "value": "format"
+      - "kind": "build"
+        "save": "v12"
+        "recipe":
+          "kind": "symbol"
+          "value": "hanging"
+      - "kind": "build"
+        "save": "v13"
+        "recipe":
+          "kind": "symbol"
+          "value": "drop"
+      - "kind": "facade_map"
+        "save": "v14"
+        "entries":
+        - "key": "v12"
+          "value": "v13"
+      - "kind": "facade_map"
+        "save": "v15"
+        "entries":
+        - "key": "v11"
+          "value": "v14"
+      - "kind": "facade_format"
+        "save": "v16"
+        "source": "v8"
+        "method": "localized_number"
+        "args": "v10"
+        "kwargs": "v15"
+      "error":
+        "category": "configuration_error"
+        "message":
+          "kind": "string"
+          "value": "invalid value :drop for formatter option :hanging (expected one of isolate, fold)"
+      "assertion_line": 706
+    "assertion_lines": [706]
+  "source":
+    "file": "spec/plurimath/number_formatter_spec.rb"
+    "line": 706
+    "sha256": "a393dd65f73bd4dcfee2cd285880c11ec78db81a6189d29b271698a5e4ec26e5"
+
 "ledger":
 - "file": "spec/plurimath/number_formatter_spec.rb"
   "line": 15
@@ -41555,3 +43980,237 @@
     "sha256": "78681ff58bc46eb422cd352bb469e165e6082c6733d990d106f9281dc5573bf3"
   - "line": 133
     "sha256": "b804649e0f6b1460cb05aecbd5a29b80cd7db3f6f0c7408017c2b2a8b7eaa76b"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 681
+  "sha256": "fac23d19c97c8c9d7ddc6c69ead8751b2500f371eb6940b6e99e5cc7b0a43a64"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2257"
+  "assertions":
+  - "line": 681
+    "sha256": "fac23d19c97c8c9d7ddc6c69ead8751b2500f371eb6940b6e99e5cc7b0a43a64"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 682
+  "sha256": "56a2e6da4eebf40dc6e973fe8158a2a298b35e6a4b36632b7f73d5ddf8672e4e"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2258"
+  "assertions":
+  - "line": 682
+    "sha256": "56a2e6da4eebf40dc6e973fe8158a2a298b35e6a4b36632b7f73d5ddf8672e4e"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 683
+  "sha256": "990e6d91ba2167590617d7346b65caa8c7f30c03c09aee831a3ff44a7df2eca4"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2259"
+  "assertions":
+  - "line": 683
+    "sha256": "990e6d91ba2167590617d7346b65caa8c7f30c03c09aee831a3ff44a7df2eca4"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 684
+  "sha256": "edb9232c17c2e9034c39dbc20eca7da41b09dc7b5119097f13e8df89c4d3d424"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2260"
+  "assertions":
+  - "line": 684
+    "sha256": "edb9232c17c2e9034c39dbc20eca7da41b09dc7b5119097f13e8df89c4d3d424"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 685
+  "sha256": "b5111ee778b5c4ec65986bb3dde242605875d5223f620c04c5d8af6d277a269c"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2261"
+  "assertions":
+  - "line": 685
+    "sha256": "b5111ee778b5c4ec65986bb3dde242605875d5223f620c04c5d8af6d277a269c"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 686
+  "sha256": "9ecbb6263043dd2ed8c7dabbe3a2331236552e9fdcfcea4b84b9cf250f197ad6"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2262"
+  "assertions":
+  - "line": 686
+    "sha256": "9ecbb6263043dd2ed8c7dabbe3a2331236552e9fdcfcea4b84b9cf250f197ad6"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 687
+  "sha256": "48ab4694a4d2b2bd6c9fc627f2dbe0ddfd2934bb7513c0de7f2f84b628cb32b6"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2263"
+  "assertions":
+  - "line": 687
+    "sha256": "48ab4694a4d2b2bd6c9fc627f2dbe0ddfd2934bb7513c0de7f2f84b628cb32b6"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 688
+  "sha256": "0189c34a6a1889341b806fff9e23e71a9309fb80eb2122a18f5ef76b86fb37cf"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2264"
+  "assertions":
+  - "line": 688
+    "sha256": "0189c34a6a1889341b806fff9e23e71a9309fb80eb2122a18f5ef76b86fb37cf"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 689
+  "sha256": "52a500e1556c1e92682b08bdad8eaf34d0ae5319c154497cdc484e8459102a00"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2265"
+  "assertions":
+  - "line": 689
+    "sha256": "52a500e1556c1e92682b08bdad8eaf34d0ae5319c154497cdc484e8459102a00"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 690
+  "sha256": "0cc0b0a21fe4e4b7759d7101e7045114f7f763428fa2764f5996a7856719e8db"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2266"
+  "assertions":
+  - "line": 690
+    "sha256": "0cc0b0a21fe4e4b7759d7101e7045114f7f763428fa2764f5996a7856719e8db"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 691
+  "sha256": "01eadb9b52f0e91bd5c7c4ec3e0f58f26fd3b96a56e37be197be0048ef0a7af9"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2267"
+  "assertions":
+  - "line": 691
+    "sha256": "01eadb9b52f0e91bd5c7c4ec3e0f58f26fd3b96a56e37be197be0048ef0a7af9"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 692
+  "sha256": "53deb003e86294d86a8b9db3256384b5b0654f08ac9e4dfd0e7c04c6ccdf92c7"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2268"
+  "assertions":
+  - "line": 692
+    "sha256": "53deb003e86294d86a8b9db3256384b5b0654f08ac9e4dfd0e7c04c6ccdf92c7"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 693
+  "sha256": "bb1f0ea12edd2c7b091e161e37bc515ba697018ba57833dda6fb0e5460f0ff5f"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2269"
+  "assertions":
+  - "line": 693
+    "sha256": "bb1f0ea12edd2c7b091e161e37bc515ba697018ba57833dda6fb0e5460f0ff5f"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 694
+  "sha256": "cc6d41547111cd96f5ba3995e65b29be54b881cc892fbbce25e420fe85a2451d"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2270"
+  "assertions":
+  - "line": 694
+    "sha256": "cc6d41547111cd96f5ba3995e65b29be54b881cc892fbbce25e420fe85a2451d"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 695
+  "sha256": "baaaf6dd64cfc9f74e3586040e30cae50b82472d0e0ed8d68c987e6e209987b8"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2271"
+  "assertions":
+  - "line": 695
+    "sha256": "baaaf6dd64cfc9f74e3586040e30cae50b82472d0e0ed8d68c987e6e209987b8"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 696
+  "sha256": "2ebe9ac3dfe10a3e4456b72fe776e5aa7fa29e33e6d4a6e5ae42cbe82666b1bd"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2272"
+  "assertions":
+  - "line": 696
+    "sha256": "2ebe9ac3dfe10a3e4456b72fe776e5aa7fa29e33e6d4a6e5ae42cbe82666b1bd"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 697
+  "sha256": "91f06692430cc68b0e824df72f407682078c4513bc52bd6cc8fe8989feeb4984"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2273"
+  "assertions":
+  - "line": 697
+    "sha256": "91f06692430cc68b0e824df72f407682078c4513bc52bd6cc8fe8989feeb4984"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 698
+  "sha256": "a0a3c452482f5cb5bdb7338548bc9071722264cde47c63e1a0492fff0da1013a"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2274"
+  "assertions":
+  - "line": 698
+    "sha256": "a0a3c452482f5cb5bdb7338548bc9071722264cde47c63e1a0492fff0da1013a"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 699
+  "sha256": "40861e4dfd54e7c032da993cbb4278ff0fe3d5a33be9b297bbeb0092cc09e9e4"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2275"
+  "assertions":
+  - "line": 699
+    "sha256": "40861e4dfd54e7c032da993cbb4278ff0fe3d5a33be9b297bbeb0092cc09e9e4"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 700
+  "sha256": "e161b844063a7f97d63332d6c1cdfc5d094f974c34b380b907d5c73fca4817fe"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2276"
+  "assertions":
+  - "line": 700
+    "sha256": "e161b844063a7f97d63332d6c1cdfc5d094f974c34b380b907d5c73fca4817fe"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 701
+  "sha256": "67dc3eece9616a857bd32bad741150e47dcd84af806b3cc6903d782e2cca4641"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2277"
+  "assertions":
+  - "line": 701
+    "sha256": "67dc3eece9616a857bd32bad741150e47dcd84af806b3cc6903d782e2cca4641"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 702
+  "sha256": "3279080b15dca8fbd280e7c56462f43799d1d78350c256c7d08341a80e2db5d3"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2278"
+  "assertions":
+  - "line": 702
+    "sha256": "3279080b15dca8fbd280e7c56462f43799d1d78350c256c7d08341a80e2db5d3"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 703
+  "sha256": "735a359725d2b6a945fde4e89c8cce51ca4b9a305de155087ffdb1d11cce5e4a"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2279"
+  "assertions":
+  - "line": 703
+    "sha256": "735a359725d2b6a945fde4e89c8cce51ca4b9a305de155087ffdb1d11cce5e4a"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 704
+  "sha256": "f90635154b60e88f574b223b533eea48ef98d7a8e5818d96ef0d384d6d556b25"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2280"
+  "assertions":
+  - "line": 704
+    "sha256": "f90635154b60e88f574b223b533eea48ef98d7a8e5818d96ef0d384d6d556b25"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 705
+  "sha256": "4126b12826755cc66e0aff4eb767c4d81ac67050f0cc1c426e43466b862e5b0f"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2281"
+  "assertions":
+  - "line": 705
+    "sha256": "4126b12826755cc66e0aff4eb767c4d81ac67050f0cc1c426e43466b862e5b0f"
+- "file": "spec/plurimath/number_formatter_spec.rb"
+  "line": 706
+  "sha256": "a393dd65f73bd4dcfee2cd285880c11ec78db81a6189d29b271698a5e4ec26e5"
+  "status": "exported"
+  "case_ids":
+  - "facade-number-formatter-2282"
+  "assertions":
+  - "line": 706
+    "sha256": "a393dd65f73bd4dcfee2cd285880c11ec78db81a6189d29b271698a5e4ec26e5"
