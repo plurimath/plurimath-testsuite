@@ -312,9 +312,8 @@ cases:
                 <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
               </w:rPr>
               <m:begChr m:val="|"/>
-              <m:sepChr m:val=""/>
               <m:endChr m:val="|"/>
-              
+              <m:sepChr m:val=""/>
               <m:grow/>
             </m:dPr>
             <m:e>
