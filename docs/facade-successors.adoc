@@ -56,6 +56,29 @@ bundle as below, substituting `generate_authored_successors.rb` for the original
 generator. Run `spec/authored_successors_spec.rb` for the authored guards.
 This additional profile requires the same owner approval as the original.
 
+== Delimiter order successors
+
+`contracts/facade/writer-delimiter-order-v1.json` records the output change of
+plurimath/plurimath#651: a bracketed table's `m:dPr` serializes its children as
+`begChr, sepChr, endChr, grow`, the ECMA-376 CT_DPr sequence, where the frozen
+expectations carry `endChr` before `sepChr`. The profile holds twenty-nine
+successors: fifteen corpus rows (`asciimath/matrices`, `latex/matrices`,
+`mathml/tables`, `omml/equation-arrays`, `omml/matrices`), each replacing the
+`omml` expectation alone, and fourteen renderer rows, each replacing one string
+equality assertion with the candidate's output. Input, model and every other
+target remain those of the frozen row.
+
+The profile was measured with `scripts/sweep_facade_successors.rb` in the
+candidate Plurimath checkout. The sweep applies the profiles already held here
+first, then records what still differs under the candidate, so a row superseded
+by `writer-fidelity-v1` or `writer-authored-v1` is never claimed twice, and a
+change no successor may express (another target, a call row, an observation)
+stops the run instead of being recorded. Six renderer rows differ under the
+candidate without any spec replaying them (`function-glb-121-1`, `-129-1`,
+`-137-1`, `function-lcm-122-1`, `-130-1`, `-138-1`: the LaTeX function names,
+not the delimiter order); the sweep leaves them out and names them, because
+nothing would verify a successor for them and their drift is not this change's.
+
 == Validation and generation
 
 [source,sh]
@@ -67,6 +90,8 @@ BUNDLE_GEMFILE=<candidate-bundle> bundle exec ruby \
   CANDIDATE/scripts/generate_facade_successors.rb CANDIDATE FACADE.json TESTSUITE
 BUNDLE_GEMFILE=<candidate-bundle> bundle exec ruby \
   CANDIDATE/scripts/generate_authored_successors.rb CANDIDATE AUTHORED.json TESTSUITE
+# From inside CANDIDATE, whose sweep reads every row:
+bundle exec ruby scripts/sweep_facade_successors.rb PROFILE FACADE.json TESTSUITE
 ----
 
 The generators live in the candidate Plurimath checkout: they load Plurimath,
