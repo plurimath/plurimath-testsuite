@@ -2,7 +2,7 @@
   "schema": "plurimath-export/number-formatter/1",
   "provenance": {
     "repository": "https://github.com/plurimath/plurimath",
-    "commit": "a83ee452ede56793499af96db975e51e7343be65",
+    "commit": "3d11f855cbd8aa34d763ddac25f34b4683b1f38c",
     "version": "0.12.4",
     "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
     "rhoella": "0.2.2",

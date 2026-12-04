@@ -40,7 +40,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: plurimath/plurimath
-          ref: a83ee452ede56793499af96db975e51e7343be65
+          ref: 3d11f855cbd8aa34d763ddac25f34b4683b1f38c
           path: formatter-oracle
       - name: Preserve the frozen reference dependency resolutions
         # plurimath does not track its Gemfile.lock; both references are
