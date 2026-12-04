@@ -10,6 +10,13 @@ on:
 permissions:
   contents: read
 
+# Two references, because the corpus and the export are pinned at different
+# points. The corpus is frozen against the oracle that produced it — this pin
+# and the frozen dependency resolution beside this file. A newer gem refuses
+# some frozen inputs (the enclosure refusals of plurimath 9bf92ba6), so moving
+# that pin is the owner's decision, taken with a successor profile. The number
+# formatter export follows the Ruby engine's number-authority surface instead:
+# its pin is that surface's head, with the lock the oracle commit carries.
 jobs:
   generate:
     runs-on: ubuntu-24.04
@@ -25,23 +32,32 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: plurimath/plurimath
-          ref: a83ee452ede56793499af96db975e51e7343be65
+          ref: 2967dcc47a9f37d5b9a2dd13d94a2ad35d4cc256
           path: oracle
+      - uses: actions/checkout@v4
+        with:
+          repository: plurimath/plurimath
+          ref: a83ee452ede56793499af96db975e51e7343be65
+          path: formatter-oracle
       - name: Preserve the frozen reference dependency resolution
         run: cp fixtures/.github/oracle/Gemfile.lock oracle/Gemfile.lock
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "4.0.1"
           bundler: "4.0.3"
-      - name: Install reference dependencies outside both checkouts
-        working-directory: oracle
-        run: bundle install
-      - name: Record outputs from the pinned Ruby reference
+      - name: Install reference dependencies outside the checkouts
+        run: |
+          bundle install --gemfile oracle/Gemfile
+          bundle install --gemfile formatter-oracle/Gemfile
+      - name: Record outputs from the frozen corpus reference
         working-directory: oracle
         run: bundle exec ruby ../fixtures/scripts/generate-corpus.rb --gem "$GITHUB_WORKSPACE/oracle"
-      - name: Record the number formatter export from the pinned Ruby reference
-        working-directory: oracle
-        run: bundle exec ruby ../fixtures/scripts/export-number-formatter.rb --gem "$GITHUB_WORKSPACE/oracle"
+      # --check: the committed export must be what the pinned reference
+      # answers today, so a Ruby behaviour change fails here until the export
+      # is regenerated (every engine's tables derive from it).
+      - name: Verify the number formatter export against the pinned Ruby reference
+        working-directory: formatter-oracle
+        run: bundle exec ruby ../fixtures/scripts/export-number-formatter.rb --gem "$GITHUB_WORKSPACE/formatter-oracle" --check
       - name: Validate generated data, provenance and the export
         run: |
           ruby fixtures/scripts/validate.rb

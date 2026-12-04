@@ -8,7 +8,7 @@
     "rhoella": "0.2.2",
     "generator": {
       "path": "scripts/export-number-formatter.rb",
-      "sha256": "5e7577f313d7a91f75b548eca3603dba1316d7c08c030ebc28af5c6a7c8dd6a1"
+      "sha256": "8b490a4d7f4329d331003d4e2a395facad19bef779e3f34e52488e8f7fa06b76"
     },
     "case_table_sha256": "31d8ecd7a8be74e4f734213b2feeebf301d208fa2ba13e76e601c2b59c80d216"
   },
@@ -32,28 +32,16 @@
     "times": "x"
   },
   "authorities": {
-    "iso-2533": {
-      "authority": "ISO",
-      "formats": {
-        "iso-5": {
-          "digit_count": 5,
-          "e": " ",
-          "exponent_sign": "plus",
-          "notation": "e"
-        },
-        "iso-6": {
-          "digit_count": 6,
-          "extends": "iso-5"
-        },
-        "nodecimal": {
-          "precision": 0
-        }
+    "metanorma": {
+      "authority": "METANORMA",
+      "options": {
+        "e": "E",
+        "times": "×"
       },
-      "inherits": "iso-80000-1",
       "sources": [
         {
-          "note": "Standard Atmosphere (ISO/TC 20/SC 6)",
-          "std": "ISO 2533"
+          "note": "the de-facto standard (metanorma.org author docs; semantic-elements #numbers)",
+          "std": "Metanorma number formatting"
         }
       ]
     },
@@ -79,6 +67,31 @@
         }
       ]
     },
+    "iso-2533": {
+      "authority": "ISO",
+      "formats": {
+        "iso-5": {
+          "digit_count": 5,
+          "e": " ",
+          "exponent_sign": "plus",
+          "notation": "e"
+        },
+        "iso-6": {
+          "digit_count": 6,
+          "extends": "iso-5"
+        },
+        "nodecimal": {
+          "precision": 0
+        }
+      },
+      "inherits": "iso-80000-1",
+      "sources": [
+        {
+          "note": "Standard Atmosphere (ISO/TC 20/SC 6)",
+          "std": "ISO 2533"
+        }
+      ]
+    },
     "itu": {
       "authority": "ITU",
       "options": {
@@ -92,25 +105,6 @@
           "std": "ITU Editing Guidelines"
         }
       ]
-    },
-    "metanorma": {
-      "authority": "METANORMA",
-      "options": {
-        "e": "E",
-        "times": "×"
-      },
-      "sources": [
-        {
-          "note": "the de-facto standard (metanorma.org author docs; semantic-elements #numbers)",
-          "std": "Metanorma number formatting"
-        }
-      ]
-    },
-    "plain": {
-      "authority": "METANORMA",
-      "options": {
-        "group": ""
-      }
     },
     "si-brochure": {
       "authority": "BIPM",
@@ -136,6 +130,12 @@
           "std": "BIPM SI Brochure"
         }
       ]
+    },
+    "plain": {
+      "authority": "METANORMA",
+      "options": {
+        "group": ""
+      }
     }
   },
   "locales": {

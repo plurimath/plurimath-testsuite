@@ -12,11 +12,12 @@
 #   BUNDLE_GEMFILE=<plurimath>/Gemfile bundle exec ruby \
 #     scripts/export-number-formatter.rb --gem <plurimath> [--check]
 #
-# The oracle must be a clean git checkout of plurimath, and the bundle must
+# The oracle must be a git checkout of plurimath, and the bundle must
 # load plurimath from that checkout; the provenance records the commit, the
 # gem version, Ruby and rhoella. With --check nothing is written and the
 # exit status says whether the committed export matches what the oracle
-# produces today.
+# produces today — every section but the interpreter the committed file was
+# written under, which CI's is not.
 #
 # The output depends only on the oracle's code, its bundle and the case
 # table below — never on time or local paths.
@@ -176,8 +177,8 @@ module NumberFormatterExport
   end
 
   def check(document)
-    text = "#{JSON.pretty_generate(document)}\n"
-    if File.file?(output_path) && File.read(output_path) == text
+    committed = File.file?(output_path) && JSON.parse(File.read(output_path))
+    if committed && text(comparable(committed)) == text(comparable(document))
       puts "#{OUTPUT}: matches #{oracle_label(document)}"
       return 0
     end
@@ -185,10 +186,19 @@ module NumberFormatterExport
     1
   end
 
+  def text(document)
+    "#{JSON.pretty_generate(document)}\n"
+  end
+
+  # Everything the oracle decides; the interpreter that wrote the committed
+  # file is provenance of that file, not of the oracle's answers.
+  def comparable(document)
+    document.merge("provenance" => document.fetch("provenance").except("ruby"))
+  end
+
   def write(document)
-    text = "#{JSON.pretty_generate(document)}\n"
     FileUtils.mkdir_p(File.dirname(output_path))
-    File.write(output_path, text)
+    File.write(output_path, text(document))
     report(document)
     0
   end
@@ -252,7 +262,7 @@ module NumberFormatterExport
       "schema" => SCHEMA,
       "provenance" => provenance(gem_dir),
       "default_options" => deep_stringify(Plurimath::Formatter::Standard::DEFAULT_OPTIONS),
-      "authorities" => deep_stringify(Plurimath::Formatter::Numbers::Authorities::DATA),
+      "authorities" => authorities,
       "locales" => locales,
       "cases" => CASES.map { |kase| export_case(kase) },
     }
@@ -282,6 +292,14 @@ module NumberFormatterExport
       resolver = Plurimath::Formatter::Numbers::SymbolResolver.new(locale, symbols: {}, localize_number: nil)
       [locale.to_s, deep_stringify(resolver.resolve)]
     end
+  end
+
+  # In declaration order (`Authorities.ids`), which the sorted form would
+  # lose: it is the order the unknown-authority refusal lists, and the order
+  # every engine's id table mirrors.
+  def authorities
+    data = Plurimath::Formatter::Numbers::Authorities::DATA
+    data.keys.to_h { |id| [id.to_s, deep_stringify(data[id])] }
   end
 
   def export_case(kase)

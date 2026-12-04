@@ -5,8 +5,10 @@
 # generator — the recorded generator digest must be this checkout's
 # generator, the recorded case-table digest must match the generator's
 # table, and every exported case must be that table's input in order, so
-# the export is the oracle's answer to exactly these inputs. The
-# expectations themselves are re-checked by the generator's --check in
+# the export is the oracle's answer to exactly these inputs — and the
+# `authorities` are in the declaration order the unknown-authority refusal
+# lists, the order every engine's id table mirrors. The expectations
+# themselves are re-checked by the generator's --check in
 # refresh-corpus.yml, which alone can load the oracle.
 #
 #   ruby --disable-gems scripts/validate-exports.rb
@@ -52,7 +54,19 @@ module ExportValidator
       digest_error("/provenance/case_table_sha256", recorded_table, table_digest, "the generator's case table"),
       ("/cases: #{exported.size} exported, but the generator's table holds #{table.size}" if exported.size != table.size),
       ("/cases: an exported case differs from the generator's table input" unless inputs_match?(exported, table)),
+      authorities_order_error(document),
     ].compact
+  end
+
+  # `authorities` is in the declaration order the unknown-authority refusal
+  # lists (`Authorities.ids`); an object reordered by hand or by a sorting
+  # writer would make every engine list them differently from the oracle.
+  def authorities_order_error(document)
+    refusal = document.fetch("cases").find { |kase| kase["id"] == "unknown-authority" }
+    listed = refusal&.dig("error", "message").to_s[/known authorities: (\[.*\])\z/, 1]
+    return if listed && JSON.parse(listed) == document.fetch("authorities").keys
+
+    "/authorities: the keys are not in the order the unknown-authority refusal lists (#{listed})"
   end
 
   def digest_error(pointer, recorded, actual, source)
