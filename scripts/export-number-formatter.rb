@@ -161,6 +161,15 @@ module NumberFormatterExport
     { id: "standard-profile-inline-format", profile: "standard", locale: "en",
       localize_number: nil, symbols: { group_digits: 2 }, authority: nil, format: nil,
       inline: { precision: 1 }, input: "1234567.891", label: "Standard profile: inline options above the profile's options" },
+    { id: "iso-80000-1-en-format", profile: "number_formatter", locale: "en",
+      localize_number: nil, symbols: {}, authority: "iso-80000-1", format: "en",
+      inline: nil, input: "60007.12345", label: "ISO 80000-1 English profile (plurimath#669): the point decimal, the layout unchanged" },
+    { id: "iso-80000-1-en-format-thousands", profile: "number_formatter", locale: "en",
+      localize_number: nil, symbols: {}, authority: "iso-80000-1", format: "en",
+      inline: nil, input: "1234567.891", label: "ISO 80000-1 English profile: space thousands grouping kept" },
+    { id: "standard-profile-iso-80000-1-en", profile: "standard", locale: "en",
+      localize_number: nil, symbols: {}, authority: "iso-80000-1", format: "en",
+      inline: nil, input: "60007.12345", label: "Standard profile under the ISO 80000-1 English profile" },
   ].freeze
   # rubocop:enable Layout/LineLength
 
