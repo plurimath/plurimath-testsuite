@@ -5,6 +5,7 @@ on:
     paths:
       - .github/workflows/refresh-corpus.yml
       - .github/oracle/Gemfile.lock
+      - .github/oracle/formatter.Gemfile.lock
   workflow_dispatch:
 
 permissions:
@@ -16,7 +17,9 @@ permissions:
 # some frozen inputs (the enclosure refusals of plurimath 9bf92ba6), so moving
 # that pin is the owner's decision, taken with a successor profile. The number
 # formatter export follows the Ruby engine's number-authority surface instead:
-# its pin is that surface's head, with the lock the oracle commit carries.
+# its pin is that surface's head, resolved from the lock beside this file (the
+# same discipline; plurimath gitignores its Gemfile.lock, so each reference's
+# resolution is tracked here).
 jobs:
   generate:
     runs-on: ubuntu-24.04
@@ -39,8 +42,13 @@ jobs:
           repository: plurimath/plurimath
           ref: a83ee452ede56793499af96db975e51e7343be65
           path: formatter-oracle
-      - name: Preserve the frozen reference dependency resolution
-        run: cp fixtures/.github/oracle/Gemfile.lock oracle/Gemfile.lock
+      - name: Preserve the frozen reference dependency resolutions
+        # plurimath does not track its Gemfile.lock; both references are
+        # resolved from the locks beside this workflow, so neither entry can
+        # float to a new gem version between runs.
+        run: |
+          cp fixtures/.github/oracle/Gemfile.lock oracle/Gemfile.lock
+          cp fixtures/.github/oracle/formatter.Gemfile.lock formatter-oracle/Gemfile.lock
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "4.0.1"
