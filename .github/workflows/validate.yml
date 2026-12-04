@@ -62,6 +62,7 @@ jobs:
             check-jsonschema --schemafile "schema/$name.json" "fixtures/$name.yaml" || rc=1
           done
           check-jsonschema --schemafile schema/fixtures-provenance.json provenance/fixtures.yaml || rc=1
+          check-jsonschema --schemafile schema/number-formatter-export.json exports/number-formatter.json || rc=1
           exit $rc
       - name: Validate sealed evaluation request profiles
         run: python -I scripts/validate-evaluation-profiles.py
@@ -90,6 +91,11 @@ jobs:
       # corpus/, add --allow-empty until the data arrives — and remove it in
       # the commit that adds corpus/.
       - run: ruby scripts/validate.rb
+
+      # The number formatter export every engine replays: its shape and its
+      # integrity against the generator, with no gems (the oracle is the
+      # refresh workflow's business).
+      - run: ruby --disable-gems scripts/validate-exports.rb
 
       # The spec suite guards the validator itself (and the generator's
       # gem-free helpers).
@@ -148,3 +154,4 @@ jobs:
         with:
           ruby-version: "3.4"
       - run: ruby scripts/validate.rb
+      - run: ruby --disable-gems scripts/validate-exports.rb

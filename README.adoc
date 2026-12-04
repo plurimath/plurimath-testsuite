@@ -616,6 +616,17 @@ write and check the unicode stage rows for the 675 external UnicodeMath
 inputs; see `docs/unicode-external-rows.adoc`
 `scripts/generate-openmath-stage.rb`:: writes the openmath stage rows from the
 openmath gem and the OpenMath CD sources; see `docs/openmath-stage.adoc`
+`exports/number-formatter.json`:: the number formatter's single source of truth
+for every Plurimath engine (plurimath#664): the option vocabulary
+(`default_options`), the number authorities, every supported locale's resolved
+CLDR number config, and a case table with the strings the Ruby oracle
+produces; the Rust, TypeScript and Python engines derive their tables from it
+and replay its cases byte-for-byte
+`scripts/export-number-formatter.rb`:: writes that export from the Ruby gem,
+recording the oracle commit, rhoella and its own and the case table's
+checksums; `--check` says whether the committed export still matches
+`scripts/validate-exports.rb`:: checks the export's shape and its integrity
+against the generator, gem-free
 `LICENSES/`:: license texts of third-party data kept here
 
 == Copyright and license
