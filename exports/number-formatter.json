@@ -1,0 +1,1488 @@
+{
+  "schema": "plurimath-export/number-formatter/1",
+  "provenance": {
+    "repository": "https://github.com/plurimath/plurimath",
+    "commit": "3d11f855cbd8aa34d763ddac25f34b4683b1f38c",
+    "version": "0.12.4",
+    "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+    "rhoella": "0.2.2",
+    "generator": {
+      "path": "scripts/export-number-formatter.rb",
+      "sha256": "d43e3c80438cf66cd2de6c0c132167a282b7af3f6cc5a6a804be2ba74d880a3f"
+    },
+    "case_table_sha256": "31d8ecd7a8be74e4f734213b2feeebf301d208fa2ba13e76e601c2b59c80d216"
+  },
+  "default_options": {
+    "decimal": ".",
+    "digit_count": 0,
+    "e": "e",
+    "exponent_sign": null,
+    "fraction_group": "'",
+    "fraction_group_digits": 3,
+    "group": ",",
+    "group_digits": 3,
+    "hanging": "isolate",
+    "minimum_grouping_digits": 1,
+    "notation": "basic",
+    "number_sign": null,
+    "padding": "0",
+    "precision": 0,
+    "secondary_group_digits": 0,
+    "significant": 0,
+    "times": "x"
+  },
+  "authorities": {
+    "metanorma": {
+      "authority": "METANORMA",
+      "options": {
+        "e": "E",
+        "times": "×"
+      },
+      "sources": [
+        {
+          "note": "the de-facto standard (metanorma.org author docs; semantic-elements #numbers)",
+          "std": "Metanorma number formatting"
+        }
+      ]
+    },
+    "iso-80000-1": {
+      "authority": "ISO",
+      "options": {
+        "decimal": ",",
+        "fraction_group": " ",
+        "fraction_group_digits": 3,
+        "group": " ",
+        "group_digits": 3,
+        "hanging": "isolate"
+      },
+      "sources": [
+        {
+          "clause": "9.1",
+          "edition": "2021",
+          "std": "ISO/IEC Directives Part 2"
+        },
+        {
+          "edition": "2022",
+          "std": "ISO 80000-1"
+        }
+      ]
+    },
+    "iso-2533": {
+      "authority": "ISO",
+      "formats": {
+        "iso-5": {
+          "digit_count": 5,
+          "e": " ",
+          "exponent_sign": "plus",
+          "notation": "e"
+        },
+        "iso-6": {
+          "digit_count": 6,
+          "extends": "iso-5"
+        },
+        "nodecimal": {
+          "precision": 0
+        }
+      },
+      "inherits": "iso-80000-1",
+      "sources": [
+        {
+          "note": "Standard Atmosphere (ISO/TC 20/SC 6)",
+          "std": "ISO 2533"
+        }
+      ]
+    },
+    "itu": {
+      "authority": "ITU",
+      "options": {
+        "group": "'",
+        "group_digits": 3,
+        "hanging": "isolate"
+      },
+      "sources": [
+        {
+          "clause": "9.4.3",
+          "std": "ITU Editing Guidelines"
+        }
+      ]
+    },
+    "si-brochure": {
+      "authority": "BIPM",
+      "languages": {
+        "en": {
+          "decimal": "."
+        },
+        "fr": {
+          "decimal": ","
+        }
+      },
+      "options": {
+        "fraction_group": " ",
+        "fraction_group_digits": 3,
+        "group": " ",
+        "group_digits": 3,
+        "hanging": "fold"
+      },
+      "sources": [
+        {
+          "clause": "5.4.4",
+          "edition": "9th",
+          "std": "BIPM SI Brochure"
+        }
+      ]
+    },
+    "plain": {
+      "authority": "METANORMA",
+      "options": {
+        "group": ""
+      }
+    }
+  },
+  "locales": {
+    "sr-Cyrl-ME": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sr-Latn-ME": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "zh-Hant": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-001": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-150": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "pt-PT": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "nl-BE": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "it-CH": {
+      "decimal": ".",
+      "group": "'",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "fr-BE": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "fr-CA": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "fr-CH": {
+      "decimal": ",",
+      "group": "'",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "de-AT": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "de-CH": {
+      "decimal": ".",
+      "group": "'",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-AU": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-CA": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-GB": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-IE": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-IN": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+",
+      "secondary_group_digits": 2
+    },
+    "en-NZ": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-SG": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-US": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en-ZA": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "es-419": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "es-AR": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "es-CO": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "es-MX": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "es-US": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "fil": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "af": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ar": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "‎-",
+      "percentSign": "‎%‎",
+      "plusSign": "‎+"
+    },
+    "az": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "be": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "bg": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "bn": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+",
+      "secondary_group_digits": 2
+    },
+    "bo": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "bs": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ca": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "cs": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "cy": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "da": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "de": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "el": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "en": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "eo": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "es": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "et": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "eu": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "fa": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "‎−",
+      "percentSign": "%",
+      "plusSign": "‎+"
+    },
+    "fi": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "fr": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ga": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "gl": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "gu": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+",
+      "secondary_group_digits": 2
+    },
+    "he": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "‎-",
+      "percentSign": "%",
+      "plusSign": "‎+"
+    },
+    "hi": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+",
+      "secondary_group_digits": 2
+    },
+    "hr": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "hu": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "hy": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "id": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "is": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "it": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ja": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ka": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "kk": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "km": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "kn": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ko": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "lo": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "lt": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "lv": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "mk": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "mr": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+",
+      "secondary_group_digits": 2
+    },
+    "ms": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "mt": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "my": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "nb": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "nl": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "pl": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "pt": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ro": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ru": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sk": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sl": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sq": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minimum_grouping_digits": 2,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sr": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sv": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "−",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "sw": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ta": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+",
+      "secondary_group_digits": 2
+    },
+    "th": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "tr": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "uk": {
+      "decimal": ",",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "ur": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "‎-",
+      "percentSign": "٪",
+      "plusSign": "‎+"
+    },
+    "vi": {
+      "decimal": ",",
+      "group": ".",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "xh": {
+      "decimal": ".",
+      "group": " ",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "zh": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    },
+    "zu": {
+      "decimal": ".",
+      "group": ",",
+      "group_digits": 3,
+      "minusSign": "-",
+      "percentSign": "%",
+      "plusSign": "+"
+    }
+  },
+  "cases": [
+    {
+      "id": "group-digits-apostrophe-decimal",
+      "input": "14236.39239",
+      "label": "group every 2 digits with custom separators and a template",
+      "locale": "en",
+      "localize_number": "#,##0.### #",
+      "profile": "number_formatter",
+      "symbols": {
+        "decimal": "*",
+        "group": "'",
+        "group_digits": 2
+      },
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "14,236.392 39"
+    },
+    {
+      "id": "group-digits-zero-ungrouped",
+      "input": "1234567.891",
+      "label": "group_digits 0 leaves the integer ungrouped",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "group_digits": 0
+      },
+      "expected": "1234567.891"
+    },
+    {
+      "id": "group-digits-three-default",
+      "input": "1234567",
+      "label": "threes group from the right",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "group_digits": 3
+      },
+      "expected": "1,234,567"
+    },
+    {
+      "id": "iso-80000-1-threes-both-sides",
+      "input": "60007.12345",
+      "label": "ISO 80000-1: comma decimal, threes on both sides, hanging digit isolated",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-80000-1",
+      "format": null,
+      "inline": null,
+      "expected": "60 007,123 45"
+    },
+    {
+      "id": "iso-80000-1-hanging-isolated",
+      "input": "1234",
+      "label": "ISO 80000-1: four digits group with the hanging digit isolated",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-80000-1",
+      "format": null,
+      "inline": null,
+      "expected": "1 234"
+    },
+    {
+      "id": "iso-2533-iso-5",
+      "input": "32232.232",
+      "label": "ISO 2533 iso-5: five digits, e-notation, space glyph, signed exponent",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "iso-5",
+      "inline": null,
+      "expected": "3,223 2 +4"
+    },
+    {
+      "id": "iso-2533-iso-6",
+      "input": "32232.232",
+      "label": "ISO 2533 iso-6 extends iso-5 with six digits",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "iso-6",
+      "inline": null,
+      "expected": "3,223 22 +4"
+    },
+    {
+      "id": "iso-2533-nodecimal",
+      "input": "32232.232",
+      "label": "ISO 2533 nodecimal: fraction 0",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "nodecimal",
+      "inline": null,
+      "expected": "32 232"
+    },
+    {
+      "id": "itu-apostrophe-groups",
+      "input": "1234567.891",
+      "label": "ITU: apostrophe groups",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "itu",
+      "format": null,
+      "inline": null,
+      "expected": "1'234'567.891"
+    },
+    {
+      "id": "si-brochure-fr-four-digits-folded",
+      "input": "1234.567",
+      "label": "SI Brochure, French: comma decimal and a four-digit number ungrouped (hanging digit folded)",
+      "locale": "fr",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "si-brochure",
+      "format": null,
+      "inline": null,
+      "expected": "1234,567"
+    },
+    {
+      "id": "si-brochure-fr-threes",
+      "input": "12345.567",
+      "label": "SI Brochure, French: five digits group in threes",
+      "locale": "fr",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "si-brochure",
+      "format": null,
+      "inline": null,
+      "expected": "12 345,567"
+    },
+    {
+      "id": "si-brochure-en-threes-both-sides",
+      "input": "12345.6789",
+      "label": "SI Brochure, English: threes on both sides",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "si-brochure",
+      "format": null,
+      "inline": null,
+      "expected": "12 345.678 9"
+    },
+    {
+      "id": "metanorma-base-capital-e",
+      "input": "14000",
+      "label": "Metanorma base: capital E exponent glyph",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "metanorma",
+      "format": null,
+      "inline": {
+        "notation": "e"
+      },
+      "expected": "1.4000E4"
+    },
+    {
+      "id": "plain-ungrouped",
+      "input": "1234567.891",
+      "label": "plain: no grouping",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "plain",
+      "format": null,
+      "inline": null,
+      "expected": "1234567.891"
+    },
+    {
+      "id": "authority-per-call",
+      "input": "1234567.891",
+      "label": "authority selected per call",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "itu",
+      "format": null,
+      "inline": null,
+      "expected": "1'234'567.891"
+    },
+    {
+      "id": "inline-over-authority",
+      "input": "60007.12345",
+      "label": "inline options layer over the authority",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-80000-1",
+      "format": null,
+      "inline": {
+        "decimal": "."
+      },
+      "expected": "60 007.123 45"
+    },
+    {
+      "id": "hi-indian-grouping",
+      "input": "1234567.891",
+      "label": "hi: the Indian 3-2-2 grouping from the decimal pattern",
+      "locale": "hi",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "12,34,567.891"
+    },
+    {
+      "id": "en-in-indian-grouping",
+      "input": "1234567.891",
+      "label": "en-IN: the Indian 3-2-2 grouping from the decimal pattern",
+      "locale": "en-IN",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "12,34,567.891"
+    },
+    {
+      "id": "es-minimum-grouping-four-digits",
+      "input": "1234.5",
+      "label": "es: minimumGroupingDigits 2 keeps four digits ungrouped",
+      "locale": "es",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1234,5"
+    },
+    {
+      "id": "es-minimum-grouping-five-digits",
+      "input": "12345.5",
+      "label": "es: minimumGroupingDigits 2 groups five digits",
+      "locale": "es",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "12.345,5"
+    },
+    {
+      "id": "localize-number-overrides-grouping",
+      "input": "1234567.891",
+      "label": "localize_number template overrides the locale grouping config",
+      "locale": "hi",
+      "localize_number": "#,##0.###",
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1,234,567.891"
+    },
+    {
+      "id": "inline-minimum-grouping-overrides-locale",
+      "input": "1234.5",
+      "label": "inline minimum_grouping_digits overrides the locale config",
+      "locale": "es",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "minimum_grouping_digits": 1
+      },
+      "expected": "1.234,5"
+    },
+    {
+      "id": "hanging-fold-four-digits",
+      "input": "1234",
+      "label": "hanging fold: four digits ungrouped",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "hanging": "fold"
+      },
+      "expected": "1234"
+    },
+    {
+      "id": "hanging-fold-five-digits",
+      "input": "12345",
+      "label": "hanging fold: five digits group in threes",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "hanging": "fold"
+      },
+      "expected": "12,345"
+    },
+    {
+      "id": "hanging-fold-seven-digits",
+      "input": "1234567",
+      "label": "hanging fold: the hanging digit folds, the rest group",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "hanging": "fold"
+      },
+      "expected": "1,234,567"
+    },
+    {
+      "id": "hanging-fold-sees-padded-digits",
+      "input": "32",
+      "label": "hanging fold sees the padded digits",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "hanging": "fold",
+        "padding_digits": 6,
+        "group": " "
+      },
+      "expected": "000 032"
+    },
+    {
+      "id": "secondary-group-digits-indian",
+      "input": "1234567.891",
+      "label": "secondary_group_digits 2 groups 3-2-2 from the right",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "secondary_group_digits": 2
+      },
+      "expected": "12,34,567.891"
+    },
+    {
+      "id": "unknown-authority",
+      "input": "1",
+      "label": "unknown authority fails loudly",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "nope",
+      "format": null,
+      "inline": null,
+      "error": {
+        "class": "Plurimath::ConfigurationError",
+        "message": "unknown number authority \"nope\"; known authorities: [\"metanorma\", \"iso-80000-1\", \"iso-2533\", \"itu\", \"si-brochure\", \"plain\"]"
+      }
+    },
+    {
+      "id": "unknown-format",
+      "input": "1",
+      "label": "unknown format fails loudly",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "itu",
+      "format": "iso-5",
+      "inline": null,
+      "error": {
+        "class": "Plurimath::ConfigurationError",
+        "message": "unknown number format \"iso-5\" for authority \"itu\"; known formats: []"
+      }
+    },
+    {
+      "id": "named-format-without-authority",
+      "input": "1",
+      "label": "a named format without an authority fails loudly",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": "iso-5",
+      "inline": null,
+      "error": {
+        "class": "Plurimath::ConfigurationError",
+        "message": "invalid value \"iso-5\" for formatter option :format (expected a Hash of formatter options)"
+      }
+    },
+    {
+      "id": "hanging-rejects-other-values",
+      "input": "1",
+      "label": "hanging rejects other values",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "hanging": "drop"
+      },
+      "error": {
+        "class": "Plurimath::ConfigurationError",
+        "message": "invalid value :drop for formatter option :hanging (expected one of isolate, fold)"
+      }
+    },
+    {
+      "id": "standard-profile-iso-80000-1",
+      "input": "12345.6789",
+      "label": "Standard profile under ISO 80000-1: the profile's defaults yield to the authority",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {},
+      "authority": "iso-80000-1",
+      "format": null,
+      "inline": null,
+      "expected": "12 345,678 9"
+    },
+    {
+      "id": "standard-profile-si-brochure-fold",
+      "input": "1234",
+      "label": "Standard profile under the SI Brochure: the authority's hanging rule wins over the profile default",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {},
+      "authority": "si-brochure",
+      "format": null,
+      "inline": null,
+      "expected": "1234"
+    },
+    {
+      "id": "standard-profile-symbol-over-authority",
+      "input": "1234567.891",
+      "label": "Standard profile: the caller's stated symbol stays above the authority",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {
+        "group": "_"
+      },
+      "authority": "iso-80000-1",
+      "format": null,
+      "inline": null,
+      "expected": "1_234_567,891"
+    },
+    {
+      "id": "standard-profile-named-format",
+      "input": "12345.6789",
+      "label": "Standard profile: the authority's named format resolves",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "iso-5",
+      "inline": null,
+      "expected": "1,234 6 +4"
+    },
+    {
+      "id": "standard-profile-inline-over-named-format",
+      "input": "12345.6789",
+      "label": "Standard profile: a call's inline options layer over the named format",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "iso-5",
+      "inline": {
+        "digit_count": 6
+      },
+      "expected": "1,234 57 +4"
+    },
+    {
+      "id": "standard-profile-default-output",
+      "input": "1234567.891",
+      "label": "Standard profile without an authority: the default output is unchanged",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1,234,567.891"
+    },
+    {
+      "id": "standard-profile-german-locale-defaults",
+      "input": "1234567.891",
+      "label": "Standard profile: the profile's defaults sit above the locale's symbols",
+      "locale": "de",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1,234,567.891"
+    },
+    {
+      "id": "standard-profile-inline-format",
+      "input": "1234567.891",
+      "label": "Standard profile: inline options above the profile's options",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "standard",
+      "symbols": {
+        "group_digits": 2
+      },
+      "authority": null,
+      "format": null,
+      "inline": {
+        "precision": 1
+      },
+      "expected": "1,23,45,67.8"
+    }
+  ]
+}

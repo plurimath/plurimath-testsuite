@@ -5,11 +5,21 @@ on:
     paths:
       - .github/workflows/refresh-corpus.yml
       - .github/oracle/Gemfile.lock
+      - .github/oracle/formatter.Gemfile.lock
   workflow_dispatch:
 
 permissions:
   contents: read
 
+# Two references, because the corpus and the export are pinned at different
+# points. The corpus is frozen against the oracle that produced it — this pin
+# and the frozen dependency resolution beside this file. A newer gem refuses
+# some frozen inputs (the enclosure refusals of plurimath 9bf92ba6), so moving
+# that pin is the owner's decision, taken with a successor profile. The number
+# formatter export follows the Ruby engine's number-authority surface instead:
+# its pin is that surface's head, resolved from the lock beside this file (the
+# same discipline; plurimath gitignores its Gemfile.lock, so each reference's
+# resolution is tracked here).
 jobs:
   generate:
     runs-on: ubuntu-24.04
@@ -27,22 +37,43 @@ jobs:
           repository: plurimath/plurimath
           ref: 2967dcc47a9f37d5b9a2dd13d94a2ad35d4cc256
           path: oracle
-      - name: Preserve the frozen reference dependency resolution
-        run: cp fixtures/.github/oracle/Gemfile.lock oracle/Gemfile.lock
+      - uses: actions/checkout@v4
+        with:
+          repository: plurimath/plurimath
+          ref: 3d11f855cbd8aa34d763ddac25f34b4683b1f38c
+          path: formatter-oracle
+      - name: Preserve the frozen reference dependency resolutions
+        # plurimath does not track its Gemfile.lock; both references are
+        # resolved from the locks beside this workflow, so neither entry can
+        # float to a new gem version between runs.
+        run: |
+          cp fixtures/.github/oracle/Gemfile.lock oracle/Gemfile.lock
+          cp fixtures/.github/oracle/formatter.Gemfile.lock formatter-oracle/Gemfile.lock
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "4.0.1"
           bundler: "4.0.3"
-      - name: Install reference dependencies outside both checkouts
-        working-directory: oracle
-        run: bundle install
-      - name: Record outputs from the pinned Ruby reference
+      - name: Install reference dependencies outside the checkouts
+        run: |
+          bundle install --gemfile oracle/Gemfile
+          bundle install --gemfile formatter-oracle/Gemfile
+      - name: Record outputs from the frozen corpus reference
         working-directory: oracle
         run: bundle exec ruby ../fixtures/scripts/generate-corpus.rb --gem "$GITHUB_WORKSPACE/oracle"
-      - name: Validate generated data and provenance
-        run: ruby fixtures/scripts/validate.rb
+      # --check: the committed export must be what the pinned reference
+      # answers today, so a Ruby behaviour change fails here until the export
+      # is regenerated (every engine's tables derive from it).
+      - name: Verify the number formatter export against the pinned Ruby reference
+        working-directory: formatter-oracle
+        run: bundle exec ruby ../fixtures/scripts/export-number-formatter.rb --gem "$GITHUB_WORKSPACE/formatter-oracle" --check
+      - name: Validate generated data, provenance and the export
+        run: |
+          ruby fixtures/scripts/validate.rb
+          ruby --disable-gems fixtures/scripts/validate-exports.rb
       - uses: actions/upload-artifact@v4
         with:
           name: refreshed-corpus
-          path: fixtures/corpus
+          path: |
+            fixtures/corpus
+            fixtures/exports
           if-no-files-found: error
