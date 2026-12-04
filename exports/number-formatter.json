@@ -8,7 +8,7 @@
     "rhoella": "0.2.2",
     "generator": {
       "path": "scripts/export-number-formatter.rb",
-      "sha256": "8b490a4d7f4329d331003d4e2a395facad19bef779e3f34e52488e8f7fa06b76"
+      "sha256": "d43e3c80438cf66cd2de6c0c132167a282b7af3f6cc5a6a804be2ba74d880a3f"
     },
     "case_table_sha256": "31d8ecd7a8be74e4f734213b2feeebf301d208fa2ba13e76e601c2b59c80d216"
   },

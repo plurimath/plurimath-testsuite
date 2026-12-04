@@ -39,7 +39,9 @@ module NumberFormatterExport
   # "standard" is Formatter::Standard.new(locale:, string_format:,
   # options: symbols ⊕ { authority:, format: }); `format` names one of the
   # authority's formats, `inline` is a call's inline options. Symbols are
-  # written as strings ("fold", "e", "plus").
+  # written as strings ("fold", "e", "plus") and so are hash keys — the gem
+  # reads symbol keys (`FormatOptions` ignores a string-keyed option rather
+  # than refusing it), so a Ruby replay symbolizes the hashes it hands over.
   # rubocop:disable Layout/LineLength
   CASES = [
     { id: "group-digits-apostrophe-decimal", profile: "number_formatter", locale: "en",
