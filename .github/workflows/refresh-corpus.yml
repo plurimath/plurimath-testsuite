@@ -17,9 +17,11 @@ permissions:
 # some frozen inputs (the enclosure refusals of plurimath 9bf92ba6), so moving
 # that pin is the owner's decision, taken with a successor profile. The number
 # formatter export follows the Ruby engine's number-authority surface instead:
-# its pin is that surface's head, resolved from the lock beside this file (the
-# same discipline; plurimath gitignores its Gemfile.lock, so each reference's
-# resolution is tracked here).
+# its pin is the release the export was generated from (v0.12.6, the ISO
+# 80000-1 English format of plurimath#669), resolved from the lock beside this
+# file (the same discipline; plurimath gitignores its Gemfile.lock, so each
+# reference's resolution is tracked here — and a frozen install refuses a path
+# gem whose version moved, so the lock moves with the pin).
 jobs:
   generate:
     runs-on: ubuntu-24.04
@@ -40,7 +42,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: plurimath/plurimath
-          ref: 3d11f855cbd8aa34d763ddac25f34b4683b1f38c
+          ref: 14daaffd675cd8339a40deb0082ae63ed20ffb0e
           path: formatter-oracle
       - name: Preserve the frozen reference dependency resolutions
         # plurimath does not track its Gemfile.lock; both references are
