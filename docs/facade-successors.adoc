@@ -79,6 +79,58 @@ candidate without any spec replaying them (`function-glb-121-1`, `-129-1`,
 not the delimiter order); the sweep leaves them out and names them, because
 nothing would verify a successor for them and their drift is not this change's.
 
+== OMML conformance successors
+
+`contracts/facade/writer-omml-conformance-v1.json` records the output change of
+the OMML writers whose property elements did not follow ECMA-376: an absolute
+value's `m:dPr` serialized `begChr, endChr, sepChr, grow` with a bare `w:rPr`
+first, where CT_DPr is `begChr?, sepChr?, endChr?, grow?, shp?, ctrlPr?`; the
+group-character properties were spelled `m:groupChrPR`, where the schema spells
+`m:groupChrPr`; a prescript's `m:sPre` serialized `e, sub, sup`, where CT_SPre
+is `sub, sup, e`; the n-ary `m:subHide` and `m:supHide` wrote `0` and `1`,
+where ST_OnOff is `on` and `off`; and a formula's text node or a MathML `ms`
+literal written directly wrote a bare `m:t`, where an oMath and every argument
+hold runs.
+
+The profile holds sixty-one corpus successors, each replacing the `omml` target
+of one frozen row, and eighty renderer successors, each replacing one string
+equality assertion with the candidate's output. The corpus rows are the n-ary
+rows of `asciimath/nary` (3), `asciimath/mixed` (1), `asciimath/whitespace` (1),
+`latex/nary` (7), `mathml/over-under` (16), `mathml/scripts` (4),
+`mathml/partial-render` (7), `omml/nary` (11), `omml/equation-arrays` (1) and
+`omml/partial-render` (7); the absolute-value rows `asciimath-unary-abs`,
+`asciimath-mixed-sum-of-cubes` and `mathml-over-under-019`; the prescript rows
+`mathml-partial-012`, `-013`, `-014` and `omml-partial-001`; and the text rows
+`latex-text-mbox`, `latex-text-mbox-spaced` and `mathml-partial-020`. The
+group-character spelling appears in one renderer row,
+`renderer-mathml-mathml-3172-1`. Input, model and every other target remain
+those of the frozen row.
+
+The profile was measured with `scripts/sweep_facade_successors.rb` in the
+candidate Plurimath checkout, against the profile selection a consumer reads
+(`writer-fidelity-v2` with `writer-authored-v1` and
+`writer-delimiter-order-v1`). Six further renderer rows differ under the
+candidate without any spec replaying them (`function-glb-121-1`, `-129-1`,
+`-137-1`, `function-lcm-122-1`, `-130-1`, `-138-1`: the LaTeX function names,
+not this change); the sweep leaves them out and names them.
+
+== Fidelity profile version 2
+
+`contracts/facade/writer-fidelity-v2.json` re-measures the eighteen sources of
+`writer-fidelity-v1`, whose recorded values are never edited. Seventeen
+expectations are identical; `mathml-over-under-015`, which v1 already superseded
+for its colour run properties, changes its n-ary hide flags with this same
+writer change.
+
+A successor supersedes a frozen row, never another profile's successor: its
+source records the frozen ID, and a consumer applies every selected profile to
+the frozen payload. The sweep therefore refuses a change to an already
+superseded row and names the profile that needs a new version. A consumer
+selects `writer-fidelity-v2` instead of `writer-fidelity-v1` - one version,
+never both - and the original stays for the selection it was measured for. The
+fidelity generator takes the new profile name as an optional fourth argument;
+the checked-in v1 retains the hash of the generator that produced it.
+
 == Validation and generation
 
 [source,sh]
