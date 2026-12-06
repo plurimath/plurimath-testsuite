@@ -1,0 +1,156 @@
+{
+  "schema": "plurimath-facade/successors/1",
+  "profile": "writer-escaped-brace-v2",
+  "producer": {
+    "repository": "https://github.com/plurimath/plurimath",
+    "commit": "baa213200acf908cf9a261b0c0333f3d3612b453",
+    "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+    "lockfile_sha256": "c0a95f51121c537b26770e707a8d9aac876a090e5c9ff7607f5296b751629f39",
+    "generator_sha256": "3fb3f195ca257c8be4dab7f11b7608895f39547ce697d003a979c452abb35b0f",
+    "dependencies": {
+      "amath": "0.2.2",
+      "ansi": "1.6.1",
+      "asciiunits": "0.1.8",
+      "ast": "2.4.3",
+      "base64": "0.3.0",
+      "bcp47_spec": "0.2.1",
+      "bigdecimal": "4.1.3",
+      "bundler": "4.1.1",
+      "canon": "0.3.132",
+      "concurrent-ruby": "1.3.8",
+      "csv": "3.3.7",
+      "diff-lcs": "1.6.2",
+      "ebnf": "2.6.0",
+      "erb": "6.0.7",
+      "ffi": "1.17.4",
+      "fiddle": "1.1.8",
+      "fuzzy_match": "2.1.0",
+      "htmlentities": "4.4.2",
+      "io-console": "0.9.5",
+      "irb": "1.19.0",
+      "json": "2.21.2",
+      "language_server-protocol": "3.17.0.6",
+      "latexmath": "1.0.1",
+      "leptris": "1.9.458.0",
+      "link_header": "0.0.8",
+      "lint_roller": "1.1.0",
+      "liquid": "5.14.0",
+      "logger": "1.7.0",
+      "logifos": "0.1.0",
+      "lutaml-model": "0.8.204",
+      "matrix": "0.4.3",
+      "memo_wise": "1.13.0",
+      "mml": "2.4.10",
+      "moxml": "0.6.35",
+      "nokogiri": "1.19.7",
+      "oga": "3.5",
+      "omml": "0.2.12",
+      "opal": "1.8.3",
+      "opal-rspec": "1.1.0.alpha3",
+      "openmath": "0.2.1",
+      "ostruct": "0.6.3",
+      "ox": "2.14.30",
+      "paint": "2.3.0",
+      "parallel": "2.3.0",
+      "parsanol": "1.5.43",
+      "parser": "3.3.14.0",
+      "parslet": "2.0.0",
+      "plurimath": "0.12.7",
+      "pp": "0.6.4",
+      "prettyprint": "0.2.1",
+      "prism": "2.1.0",
+      "racc": "1.8.1",
+      "rainbow": "3.1.1",
+      "rake": "12.3.3",
+      "rbs": "4.2.0",
+      "rdf": "3.3.1",
+      "rdf-turtle": "3.3.0",
+      "rdoc": "8.1.0",
+      "regexp_parser": "2.13.4",
+      "reline": "0.7.0",
+      "rhoella": "0.2.2",
+      "rhoella-cldr": "0.2.2",
+      "rspec": "3.13.2",
+      "rspec-core": "3.13.7",
+      "rspec-expectations": "3.13.6",
+      "rspec-mocks": "3.13.9",
+      "rspec-support": "3.13.8",
+      "rubocop": "1.93.0",
+      "rubocop-ast": "1.54.0",
+      "rubocop-performance": "1.27.0",
+      "rubocop-rake": "0.7.1",
+      "rubocop-rspec": "3.11.0",
+      "ruby-ll": "2.2.0",
+      "ruby-progressbar": "1.13.0",
+      "rubyzip": "3.7.1",
+      "scanf": "1.0.0",
+      "simplecov": "1.3.2",
+      "strscan": "3.1.8",
+      "sxp": "2.0.0",
+      "table_tennis": "0.0.7",
+      "thor": "1.5.0",
+      "tsort": "0.2.0",
+      "umath": "0.2.4",
+      "unicode-display_width": "3.3.0",
+      "unicode-emoji": "4.3.0",
+      "unicode-name": "1.15.1",
+      "unicode-types": "1.12.0",
+      "unitsdb": "2.2.15",
+      "unitsml": "0.6.15",
+      "yeptris": "0.6.106.0"
+    }
+  },
+  "cases": [
+    {
+      "id": "latex-fence-curly-escaped-writer-escaped-brace-v2",
+      "source": {
+        "path": "corpus/latex/fences.yaml",
+        "id": "latex-fence-curly-escaped",
+        "sha256": "3f8357b7c0204b8cfe754ef103717f0a62933462ba2a34d1b3dcc32ad550daab"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "\\{a\\}",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Fenced",
+              "fields": {
+                "options": {},
+                "parameter_one": {
+                  "class": "Math::Symbols::Paren::Lcurly",
+                  "fields": {
+                    "value": null
+                  }
+                },
+                "parameter_three": {
+                  "class": "Math::Symbols::Paren::Rcurly",
+                  "fields": {
+                    "value": null
+                  }
+                },
+                "parameter_two": [
+                  {
+                    "class": "Math::Symbols::Symbol",
+                    "fields": {
+                      "value": "a"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "asciimath": "{a}",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mrow>\n    <mo>{</mo>\n    <mi>a</mi>\n    <mo>}</mo>\n  </mrow>\n</math>\n",
+        "unicodemath": "{a}",
+        "omml": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:d>\n      <m:dPr>\n        <m:begChr m:val=\"{\"/>\n        <m:sepChr m:val=\"\"/>\n        <m:endChr m:val=\"}\"/>\n      </m:dPr>\n      <m:e>\n        <m:r>\n          <m:t>a</m:t>\n        </m:r>\n      </m:e>\n    </m:d>\n  </m:oMath>\n</m:oMathPara>\n",
+        "html": "<i>{</i>a<i>}</i>"
+      }
+    }
+  ]
+}
