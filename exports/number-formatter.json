@@ -2,15 +2,15 @@
   "schema": "plurimath-export/number-formatter/1",
   "provenance": {
     "repository": "https://github.com/plurimath/plurimath",
-    "commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
-    "version": "0.12.6",
+    "commit": "c576a88c0904d72a6f2520ab0b19ceb744b5ae8c",
+    "version": "0.12.9",
     "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
-    "rhoella": "0.2.2",
+    "rhoella": "0.2.4",
     "generator": {
       "path": "scripts/export-number-formatter.rb",
-      "sha256": "c7fb732ba37204b40e05c92977e1f1948e7b603ce2d286de3c1bc81aac20aee1"
+      "sha256": "f5e15c0fab2193aaefcf588c6ccfd38f299c73561437b6c0a3f5ab4f60743b38"
     },
-    "case_table_sha256": "36ec7de0d5c1f4a1bd4bedc5aa3203d865d3ad69806faddd489e56c8fbaf4281"
+    "case_table_sha256": "ff883e690f9543e997d0ca873b50bcd814d109b43f07e742b4842143feae1d13"
   },
   "default_options": {
     "decimal": ".",
@@ -1527,6 +1527,64 @@
       "format": "en",
       "inline": null,
       "expected": "60 007.123 45"
+    },
+    {
+      "id": "iso-2533-iso-5-zero-exponent",
+      "input": "9.8198",
+      "label": "ISO 2533 iso-5: the signed exponent covers a zero one (plurimath#678)",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "iso-5",
+      "inline": null,
+      "expected": "9,819 8 +0"
+    },
+    {
+      "id": "exponent-sign-plus-zero-exponent",
+      "input": "9.8198",
+      "label": "exponent_sign plus signs a zero exponent",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "notation": "e",
+        "digit_count": 5,
+        "exponent_sign": "plus",
+        "e": " ",
+        "decimal": ",",
+        "group": " ",
+        "fraction_group": " ",
+        "group_digits": 3,
+        "fraction_group_digits": 3
+      },
+      "expected": "9,819 8 +0"
+    },
+    {
+      "id": "zero-exponent-unsigned-by-default",
+      "input": "9.8198",
+      "label": "a zero exponent is bare without exponent_sign",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "number_formatter",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "notation": "e",
+        "digit_count": 5,
+        "e": " ",
+        "decimal": ",",
+        "group": " ",
+        "fraction_group": " ",
+        "group_digits": 3,
+        "fraction_group_digits": 3
+      },
+      "expected": "9,819 8 0"
     }
   ]
 }

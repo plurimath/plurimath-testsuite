@@ -170,6 +170,19 @@ module NumberFormatterExport
     { id: "standard-profile-iso-80000-1-en", profile: "standard", locale: "en",
       localize_number: nil, symbols: {}, authority: "iso-80000-1", format: "en",
       inline: nil, input: "60007.12345", label: "Standard profile under the ISO 80000-1 English profile" },
+    { id: "iso-2533-iso-5-zero-exponent", profile: "number_formatter", locale: "en",
+      localize_number: nil, symbols: {}, authority: "iso-2533", format: "iso-5",
+      inline: nil, input: "9.8198", label: "ISO 2533 iso-5: the signed exponent covers a zero one (plurimath#678)" },
+    { id: "exponent-sign-plus-zero-exponent", profile: "number_formatter", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { notation: "e", digit_count: 5, exponent_sign: "plus", e: " ", decimal: ",", group: " ",
+                fraction_group: " ", group_digits: 3, fraction_group_digits: 3 },
+      input: "9.8198", label: "exponent_sign plus signs a zero exponent" },
+    { id: "zero-exponent-unsigned-by-default", profile: "number_formatter", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { notation: "e", digit_count: 5, e: " ", decimal: ",", group: " ",
+                fraction_group: " ", group_digits: 3, fraction_group_digits: 3 },
+      input: "9.8198", label: "a zero exponent is bare without exponent_sign" },
   ].freeze
   # rubocop:enable Layout/LineLength
 
