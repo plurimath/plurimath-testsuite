@@ -461,6 +461,10 @@
                 "expected"
               ]
             }
+          },
+          "model": {
+            "description": "The row's model after a reader change, serialized as the corpus records it; written only with expected, since the writers change with the tree.",
+            "$ref": "#/$defs/node"
           }
         },
         "required": [
@@ -492,5 +496,77 @@
     "profile",
     "producer",
     "cases"
-  ]
+  ],
+  "$defs": {
+    "class_name": {
+      "description": "A Plurimath model class, with the `Plurimath::` prefix stripped.",
+      "type": "string",
+      "pattern": "^Math(::[A-Za-z][A-Za-z0-9_]*)+$"
+    },
+    "field_name": {
+      "type": "string",
+      "pattern": "^[a-z_][A-Za-z0-9_]*[?!]?$"
+    },
+    "field_value": {
+      "anyOf": [
+        {
+          "type": [
+            "string",
+            "boolean",
+            "number",
+            "null"
+          ]
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/field_value"
+          }
+        },
+        {
+          "$ref": "#/$defs/object_field_value"
+        }
+      ]
+    },
+    "object_field_value": {
+      "description": "An object-valued field is either a nested node or a plain map such as `options` or `attributes`. A `class` key means it claims to be a node, so it must be a well-formed one.",
+      "type": "object",
+      "if": {
+        "required": [
+          "class"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/node"
+      },
+      "else": {
+        "additionalProperties": {
+          "$ref": "#/$defs/field_value"
+        }
+      }
+    },
+    "node": {
+      "description": "A Plurimath::Math::Core node: its class, and its instance variables serialized by name.",
+      "type": "object",
+      "required": [
+        "class",
+        "fields"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "class": {
+          "$ref": "#/$defs/class_name"
+        },
+        "fields": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/field_name"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/field_value"
+          }
+        }
+      }
+    }
+  }
 }

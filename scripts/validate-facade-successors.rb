@@ -40,6 +40,9 @@ module FacadeSuccessors
       raise Error, "successor ID must name its source and profile" unless entry.fetch("id") == "#{source.fetch('id')}-#{profile}"
 
       apply(matches.first, entry)
+      if entry.key?("model") && entry.fetch("model") == matches.first.fetch("model")
+        raise Error, "successor must change the model: #{source.fetch('id')}"
+      end
     end
     data
   end
@@ -47,6 +50,10 @@ module FacadeSuccessors
   def apply(row, entry)
     copy = JSON.parse(JSON.generate(row))
     copy["id"] = entry.fetch("id")
+    # A reader change moves the model with the expectations it explains.
+    raise Error, "a model successor must be an output successor" if entry.key?("model") && !entry.key?("expected")
+
+    copy["model"] = entry.fetch("model") if entry.key?("model")
     if entry.key?("expected")
       raise Error, "output successor must reference a corpus row" unless entry.fetch("source").fetch("path").start_with?("corpus/")
 
