@@ -131,6 +131,30 @@ never both - and the original stays for the selection it was measured for. The
 fidelity generator takes the new profile name as an optional fourth argument;
 the checked-in v1 retains the hash of the generator that produced it.
 
+== Escaped brace successors, and every target a row records
+
+`contracts/facade/writer-escaped-brace-v1.json` records the output change of
+the LaTeX reader's escaped curly brace: `\{` parsed as a plain symbol carrying
+the two characters `\{` while `\}` parsed as the right curly paren, so a fence
+on `\{a\}` opened on those characters and every writer but LaTeX reproduced
+them — the AsciiMath and UnicodeMath `\{a}`, the MathML `<mo>\{</mo>`, the HTML
+`<i>\{</i>`, and an OMML `m:begChr` of two characters where CT_Char allows
+one. The reader now builds the left curly paren, and every format writes the
+brace. The profile holds one corpus successor, `latex-fence-curly-escaped`,
+replacing five of its six targets: `asciimath`, `mathml`, `unicodemath`, `omml`
+and `html`. LaTeX is unchanged and is not named.
+
+A writer change is not confined to three targets, so the schema's `expected`
+now admits every target a corpus row records — `mathml`, `unicodemath` and
+`html` join `asciimath`, `latex` and `omml`, in the same three spellings — and
+still nothing else. The loader never restricted targets; existing profiles
+validate as they did.
+
+The sweep in plurimath measures a new profile against the profiles a consumer
+selects (`SharedFacadeSuccessors::PROFILES`), never against every file under
+`contracts/facade`: two versions of one profile supersede the same frozen rows,
+and only one is ever selected.
+
 == Validation and generation
 
 [source,sh]
