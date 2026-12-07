@@ -66,6 +66,8 @@ module FacadeSuccessors
       end
     elsif entry.key?("renderer_assertions")
       apply_renderer_assertions(copy, entry)
+    elsif entry.key?("render_observation")
+      apply_render_observation(copy, entry)
     else
       raise Error, "refusal successor must reference renderer fixtures" unless entry.fetch("source").fetch("path") == "fixtures/renderer-expectations.yaml"
 
@@ -108,12 +110,33 @@ module FacadeSuccessors
         assertion = matches.first
         previous = assertion["expected"]
         if assertion.key?("expected_slot")
-          build = steps.find { |step| step["kind"] == "build" && step["save"] == assertion.fetch("expected_slot") }
-          recipe = build && build.fetch("recipe")
-          recipe = recipe.fetch("value") while recipe && recipe["kind"] == "memo"
-          raise Error, "renderer expected slot must build a literal string" unless recipe && recipe["kind"] == "literal"
+          # The slot is a build's literal, or that literal through text
+          # normalizations (a whitespace-stripped expectation); anything else
+          # is a value this loader cannot read without running the program.
+          literal = lambda do |slot, seen|
+            step = steps.find { |item| item["save"] == slot }
+            raise Error, "renderer expected slot must build a literal string" unless step && !seen.include?(step.object_id)
 
-          previous = recipe.fetch("value")
+            case step["kind"]
+            when "build"
+              recipe = step.fetch("recipe")
+              recipe = recipe.fetch("value") while recipe && recipe["kind"] == "memo"
+              raise Error, "renderer expected slot must build a literal string" unless recipe && recipe["kind"] == "literal"
+
+              recipe.fetch("value")
+            when "transform"
+              text = literal.call(step.fetch("source"), seen + [step.object_id])
+              case step.fetch("normalization")
+              when "remove_whitespace" then text.gsub(/\s/, "")
+              when "unescape_ampersand" then text.gsub("&amp;", "&")
+              when "strip" then text.strip
+              else raise Error, "renderer expected slot applies a normalization a successor cannot read through"
+              end
+            else
+              raise Error, "renderer expected slot must build a literal string"
+            end
+          end
+          previous = literal.call(assertion.fetch("expected_slot"), [])
         end
       else
         raise Error, "renderer assertion line differs from source" unless copy.fetch("source").fetch("assertion_line") == line
@@ -130,6 +153,40 @@ module FacadeSuccessors
       assertion.delete("expected_slot")
       assertion["expected"] = replacement.fetch("expected")
     end
+  end
+
+  # The parser fixtures a render observation successor may name.
+  PARSER_FIXTURES = %w[fixtures/parser-expectations.yaml fixtures/xml-parser-expectations.yaml].freeze
+  # The writers a parser fixture's render_equal observation names.
+  OBSERVATION_METHODS = %w[to_asciimath to_latex to_mathml to_omml to_html to_unicodemath].freeze
+
+  # A parser fixture's render observation is a writer's answer for the model a
+  # parser built, recorded as text. Only that text changes: the parse, the
+  # model observation and every other step stay those of the frozen row.
+  def apply_render_observation(copy, entry)
+    unless PARSER_FIXTURES.include?(entry.fetch("source").fetch("path"))
+      raise Error, "render observation successor must reference a parser fixture"
+    end
+
+    replacement = entry.fetch("render_observation")
+    raise Error, "unsupported parser render observation" unless OBSERVATION_METHODS.include?(replacement.fetch("method"))
+
+    steps = copy.fetch("sequence")
+    matches = steps.select { |step| step["parse_id"] == replacement.fetch("parse_id") }
+    raise Error, "expected exactly one parser step" unless matches.length == 1
+
+    observations = matches.first.fetch("observations")
+    indexes = observations.each_index.select do |i|
+      observations[i]["kind"] == "render_equal" && observations[i]["method"] == replacement.fetch("method")
+    end
+    raise Error, "expected exactly one render observation" unless indexes.length == 1
+
+    observation = observations.fetch(indexes.first)
+    recipe = observation.fetch("expected")
+    raise Error, "render observation expected must be a literal" unless recipe.is_a?(Hash) && recipe["kind"] == "literal"
+    raise Error, "successor must change the named expectation" if recipe.fetch("value") == replacement.fetch("expected")
+
+    observations[indexes.first]["expected"] = { "kind" => "literal", "value" => replacement.fetch("expected") }
   end
 
   def select(data, path, rows)

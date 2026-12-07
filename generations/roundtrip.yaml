@@ -54,3 +54,18 @@ entries:
   change: extend
   rationale: 'plurimath#585: OpenMath 0.2.1 integration across six presentation notations,
     with measured target refusals; earlier rows unchanged.'
+- generation: 5
+  path: stages/roundtrip/generations/000005
+  snapshot_digest: sha256:8fa630aadfb86b856c4f3aff508f2ac111d1414dfb4e1c391de1a803b0a2b65e
+  payloads: 10
+  rows: 163
+  producer_kinds:
+  - legacy-oracle
+  change: extend
+  rationale: >-
+    plurimath#683: the LaTeX and AsciiMath writers write a markup-sourced token's characters
+    instead of its entity references, so the um unit case's UnicodeMath write-back reads
+    "µm" where it read "&#xb5;m". The case enters as the -r4 supersession
+    asciimath-units.standard-um-r4, measured by plurimath scripts/roundtrip_cases.rb at the
+    commit recorded in provenance.yaml; the 162 generation 4 rows are kept byte for byte
+    and standard-um-r3 is classified superseded by its -r4 sibling.
