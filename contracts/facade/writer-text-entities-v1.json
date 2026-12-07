@@ -1,0 +1,673 @@
+{
+  "schema": "plurimath-facade/successors/1",
+  "profile": "writer-text-entities-v1",
+  "producer": {
+    "repository": "https://github.com/plurimath/plurimath",
+    "commit": "45ccc09a61b9df333604dd0ddbf1509d5eae1349",
+    "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+    "lockfile_sha256": "a425181151c2a2bbd7f6784e541ab6cb53800567e51861b49ca8ba7235183e84",
+    "generator_sha256": "fd8b4162e5dc5aefd5cc07a641b573d47cce7ffa4700d00fe40292d8364a7cc3",
+    "dependencies": {
+      "amath": "0.2.2",
+      "ansi": "1.6.0",
+      "asciiunits": "0.1.8",
+      "ast": "2.4.3",
+      "base64": "0.3.0",
+      "bcp47_spec": "0.2.1",
+      "bigdecimal": "4.1.3",
+      "bundler": "4.0.10",
+      "canon": "0.3.128",
+      "concurrent-ruby": "1.3.8",
+      "csv": "3.3.7",
+      "date": "3.5.1",
+      "diff-lcs": "1.6.2",
+      "docile": "1.4.1",
+      "ebnf": "2.6.0",
+      "erb": "6.0.4",
+      "ffi": "1.17.4",
+      "fiddle": "1.1.8",
+      "fuzzy_match": "2.1.0",
+      "htmlentities": "4.4.2",
+      "io-console": "0.8.2",
+      "irb": "1.18.0",
+      "json": "2.21.2",
+      "language_server-protocol": "3.17.0.5",
+      "latexmath": "1.0.1",
+      "leptris": "1.9.445.0",
+      "link_header": "0.0.8",
+      "lint_roller": "1.1.0",
+      "liquid": "5.14.0",
+      "logger": "1.7.0",
+      "logifos": "0.1.0",
+      "lutaml-model": "0.8.213",
+      "matrix": "0.4.3",
+      "memo_wise": "1.13.0",
+      "mml": "2.4.8",
+      "moxml": "0.6.42",
+      "nokogiri": "1.19.7",
+      "oga": "3.5",
+      "omml": "0.2.7",
+      "opal": "1.8.3",
+      "opal-rspec": "1.1.0.alpha3",
+      "openmath": "0.2.1",
+      "ostruct": "0.6.3",
+      "ox": "2.14.29",
+      "paint": "2.3.0",
+      "parallel": "2.1.0",
+      "parsanol": "1.7.1.2",
+      "parser": "3.3.11.1",
+      "parslet": "2.0.0",
+      "plurimath": "0.12.11",
+      "pp": "0.6.4",
+      "prettyprint": "0.2.0",
+      "prism": "1.9.0",
+      "psych": "5.4.0",
+      "racc": "1.8.1",
+      "rainbow": "3.1.1",
+      "rake": "12.3.3",
+      "rdf": "3.3.1",
+      "rdf-turtle": "3.3.0",
+      "rdoc": "7.2.0",
+      "regexp_parser": "2.12.0",
+      "reline": "0.6.3",
+      "rhoella": "0.2.4",
+      "rhoella-cldr": "0.2.2",
+      "rspec": "3.13.2",
+      "rspec-core": "3.13.6",
+      "rspec-expectations": "3.13.5",
+      "rspec-mocks": "3.13.8",
+      "rspec-support": "3.13.7",
+      "rubocop": "1.86.1",
+      "rubocop-ast": "1.49.1",
+      "rubocop-performance": "1.26.1",
+      "rubocop-rake": "0.7.1",
+      "rubocop-rspec": "3.9.0",
+      "ruby-ll": "2.2.0",
+      "ruby-progressbar": "1.13.0",
+      "rubyzip": "3.7.0",
+      "scanf": "1.0.0",
+      "simplecov": "0.22.0",
+      "simplecov-html": "0.13.2",
+      "simplecov_json_formatter": "0.1.4",
+      "stringio": "3.2.0",
+      "strscan": "3.1.8",
+      "sxp": "2.0.0",
+      "table_tennis": "0.0.7",
+      "thor": "1.5.0",
+      "tsort": "0.2.0",
+      "umath": "0.2.4",
+      "unicode-display_width": "3.3.0",
+      "unicode-emoji": "4.3.0",
+      "unicode-name": "1.15.1",
+      "unicode-types": "1.12.0",
+      "unitsdb": "2.2.15",
+      "unitsml": "0.6.15",
+      "yeptris": "0.6.81.0"
+    }
+  },
+  "cases": [
+    {
+      "id": "mathml-fences-018-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/fences.yaml",
+        "id": "mathml-fences-018",
+        "sha256": "21f6b80630244cb893a0bfb65471f86ece61a0c83e756c9d08374c37bd025128"
+      },
+      "expected": {
+        "asciimath": "arg \"P{funcapply}\" (x + i ⁢ y)",
+        "latex": "arg \\text{P[funcapply]} ( x + i ⁢ y )"
+      }
+    },
+    {
+      "id": "mathml-fences-019-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/fences.yaml",
+        "id": "mathml-fences-019",
+        "sha256": "21f6b80630244cb893a0bfb65471f86ece61a0c83e756c9d08374c37bd025128"
+      },
+      "expected": {
+        "asciimath": "ℛ \"P{funcapply}\" (x + i ⁢ y)",
+        "latex": "ℛ \\text{P[funcapply]} ( x + i ⁢ y )"
+      }
+    },
+    {
+      "id": "mathml-fences-020-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/fences.yaml",
+        "id": "mathml-fences-020",
+        "sha256": "21f6b80630244cb893a0bfb65471f86ece61a0c83e756c9d08374c37bd025128"
+      },
+      "expected": {
+        "asciimath": "\"P{Im}\" \"P{funcapply}\" (x + i ⁢ y)",
+        "latex": "\\Im \\text{P[funcapply]} ( x + i ⁢ y )"
+      }
+    },
+    {
+      "id": "mathml-fences-026-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/fences.yaml",
+        "id": "mathml-fences-026",
+        "sha256": "21f6b80630244cb893a0bfb65471f86ece61a0c83e756c9d08374c37bd025128"
+      },
+      "expected": {
+        "asciimath": "grad \"P{funcapply}\" ((x y z) mapsto x ⁢ y ⁢ z)",
+        "latex": "grad \\text{P[funcapply]} ( ( x y z ) \\mapsto x ⁢ y ⁢ z )"
+      }
+    },
+    {
+      "id": "mathml-fractions-002-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/fractions.yaml",
+        "id": "mathml-fractions-002",
+        "sha256": "8b037f59428a4a6c31cf87eee59f154fb49971ec676ebcc1e8d3923d240cad3b"
+      },
+      "expected": {
+        "asciimath": " 2  +  3   ⁢  \"P{ii}\" frac( 1 )( 2 ) pi  ⅇ ",
+        "latex": " 2  +  3   ⁢  \\ComplexI \\frac{ 1 }{ 2 } \\pi  ⅇ "
+      }
+    },
+    {
+      "id": "mathml-fractions-003-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/fractions.yaml",
+        "id": "mathml-fractions-003",
+        "sha256": "8b037f59428a4a6c31cf87eee59f154fb49971ec676ebcc1e8d3923d240cad3b"
+      },
+      "expected": {
+        "asciimath": " 2   ⁤  frac( 3 )( 4 )",
+        "latex": " 2   ⁤  \\frac{ 3 }{ 4 }"
+      }
+    },
+    {
+      "id": "mathml-over-under-023-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/over-under.yaml",
+        "id": "mathml-over-under-023",
+        "sha256": "d737f8820290f998318b5c96c31c5cbf865c40da7b7996b80afcf3e1a4c0d317"
+      },
+      "expected": {
+        "asciimath": "ubrace( x  +  y  +  z ) \" versus \" ubrace( x  +  y  +  z )",
+        "latex": "\\underbrace{ x  +  y  +  z } \\text{ versus } \\underbrace{ x  +  y  +  z }"
+      }
+    },
+    {
+      "id": "mathml-over-under-024-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/over-under.yaml",
+        "id": "mathml-over-under-024",
+        "sha256": "d737f8820290f998318b5c96c31c5cbf865c40da7b7996b80afcf3e1a4c0d317"
+      },
+      "expected": {
+        "asciimath": "hat( x ) \" versus \" hat( x )",
+        "latex": "\\hat{ x } \\text{ versus } \\hat{ x }"
+      }
+    },
+    {
+      "id": "mathml-over-under-025-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/over-under.yaml",
+        "id": "mathml-over-under-025",
+        "sha256": "d737f8820290f998318b5c96c31c5cbf865c40da7b7996b80afcf3e1a4c0d317"
+      },
+      "expected": {
+        "asciimath": "obrace( x  +  y  +  z ) \" versus \" obrace( x  +  y  +  z )",
+        "latex": "\\overbrace{ x  +  y  +  z } \\text{ versus } \\overbrace{ x  +  y  +  z }"
+      }
+    },
+    {
+      "id": "mathml-over-under-027-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/over-under.yaml",
+        "id": "mathml-over-under-027",
+        "sha256": "d737f8820290f998318b5c96c31c5cbf865c40da7b7996b80afcf3e1a4c0d317"
+      },
+      "expected": {
+        "asciimath": "underset( X  in  D )(\n      Op\n      ) \"P{funcapply}\" (\n      Expression-in-X\n      )",
+        "latex": "\\underset{ \\left (  X  \\in  D  \\right ) }{\n      Op\n      } \\text{P[funcapply]} ( \n      Expression-in-X\n       )"
+      }
+    },
+    {
+      "id": "mathml-over-under-028-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/over-under.yaml",
+        "id": "mathml-over-under-028",
+        "sha256": "d737f8820290f998318b5c96c31c5cbf865c40da7b7996b80afcf3e1a4c0d317"
+      },
+      "expected": {
+        "asciimath": "bar(x + ⅈ ⁢ y)",
+        "latex": "\\overline{x + ⅈ ⁢ y}"
+      }
+    },
+    {
+      "id": "mathml-scripts-013-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/scripts.yaml",
+        "id": "mathml-scripts-013",
+        "sha256": "166e7685b9a3abfce0af9802044a22e4bc468ed328071e9fe08a43d887a3328e"
+      },
+      "expected": {
+        "asciimath": " m _( 1   ⁣   2 )",
+        "latex": " m _{ 1   ⁣   2 }"
+      }
+    },
+    {
+      "id": "mathml-scripts-014-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/scripts.yaml",
+        "id": "mathml-scripts-014",
+        "sha256": "166e7685b9a3abfce0af9802044a22e4bc468ed328071e9fe08a43d887a3328e"
+      },
+      "expected": {
+        "asciimath": "f \"P{funcapply}\" ( x ) = (x + 1)^(4) \\\n = x^(4) + 4 ⁢ x^(3) + 6 ⁢ x^(2) \\\n + 4 ⁢ x + 1",
+        "latex": "f \\text{P[funcapply]} ( x ) = ( x + 1 )^{4} \\\\ = x^{4} + 4 ⁢ x^{3} + 6 ⁢ x^{2} \\\\ + 4 ⁢ x + 1"
+      }
+    },
+    {
+      "id": "mathml-tables-005-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tables.yaml",
+        "id": "mathml-tables-005",
+        "sha256": "80a21eca2f815df3bb37c2d4b0e101d872aa18c8f329916d20500dc211e8f5b3"
+      },
+      "expected": {
+        "asciimath": "[[ 8.44   ⁢   x  +  55   ⁢   y  =  0 ], [ 3.1   ⁢   x  -  0.7   ⁢   y  = -  1.1 ]]",
+        "latex": "\\left .\\begin{matrix} 8.44   ⁢   x  +  55   ⁢   y  =  0  \\\\  3.1   ⁢   x  -  0.7   ⁢   y  = -  1.1 \\end{matrix}\\right ."
+      }
+    },
+    {
+      "id": "mathml-tables-006-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tables.yaml",
+        "id": "mathml-tables-006",
+        "sha256": "80a21eca2f815df3bb37c2d4b0e101d872aa18c8f329916d20500dc211e8f5b3"
+      },
+      "expected": {
+        "asciimath": "{ [[- x, \"  if  \", x lt 0], [0, \"  if  \", x = 0], [x, \"  if  \", x gt 0]]",
+        "latex": "\\{ \\left .\\begin{matrix}- x & \\text{  if  } & x < 0 \\\\ 0 & \\text{  if  } & x = 0 \\\\ x & \\text{  if  } & x > 0\\end{matrix}\\right ."
+      }
+    },
+    {
+      "id": "mathml-text-005-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/text.yaml",
+        "id": "mathml-text-005",
+        "sha256": "2e7b8327b2f8780275b5638d9b3dedd653c8ea242b2b9bbc18e2bd4140a0aac1"
+      },
+      "expected": {
+        "asciimath": "\"ãb\"",
+        "latex": "\\text{ãb}"
+      }
+    },
+    {
+      "id": "mathml-text-009-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/text.yaml",
+        "id": "mathml-text-009",
+        "sha256": "2e7b8327b2f8780275b5638d9b3dedd653c8ea242b2b9bbc18e2bd4140a0aac1"
+      },
+      "expected": {
+        "asciimath": "\" Theorem  1:\"",
+        "latex": "\\text{ Theorem  1:}"
+      }
+    },
+    {
+      "id": "mathml-text-010-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/text.yaml",
+        "id": "mathml-text-010",
+        "sha256": "2e7b8327b2f8780275b5638d9b3dedd653c8ea242b2b9bbc18e2bd4140a0aac1"
+      },
+      "expected": {
+        "asciimath": "\"\n    Theorem\n    1:\n  \"",
+        "latex": "\\text{\n    Theorem\n    1:\n  }"
+      }
+    },
+    {
+      "id": "mathml-text-011-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/text.yaml",
+        "id": "mathml-text-011",
+        "sha256": "2e7b8327b2f8780275b5638d9b3dedd653c8ea242b2b9bbc18e2bd4140a0aac1"
+      },
+      "expected": {
+        "asciimath": "\" Theorem 1: \" \"   \" \"      \" \" /* a comment */ \"",
+        "latex": "\\text{ Theorem 1: } \\text{   } \\text{      } \\text{ /* a comment */ }"
+      }
+    },
+    {
+      "id": "mathml-tokens-001-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-001",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "̃",
+        "latex": "̃"
+      }
+    },
+    {
+      "id": "mathml-tokens-002-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-002",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "̃",
+        "latex": "̃"
+      }
+    },
+    {
+      "id": "mathml-tokens-007-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-007",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "rm(GΩ)",
+        "latex": "\\mathrm{GΩ}"
+      }
+    },
+    {
+      "id": "mathml-tokens-017-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-017",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "pi \"P{ii}\"  ⅇ ",
+        "latex": "\\pi \\ComplexI  ⅇ "
+      }
+    },
+    {
+      "id": "mathml-tokens-019-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-019",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "+ lt le  <=   ++  sum  .NOT.   and   ⁢  mathbf(+)",
+        "latex": "+ < \\le  <=   ++  \\sum  .NOT.   and   ⁢  \\mathbf{+}"
+      }
+    },
+    {
+      "id": "mathml-tokens-023-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-023",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": " x   ⁢   y ",
+        "latex": " x   ⁢   y "
+      }
+    },
+    {
+      "id": "mathml-tokens-025-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-025",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": " 2   ⁢   x  +  y  -  z ",
+        "latex": " 2   ⁢   x  +  y  -  z "
+      }
+    },
+    {
+      "id": "mathml-tokens-029-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-029",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "12.3 + 5 ⁢ i",
+        "latex": "12.3 + 5 ⁢ i"
+      }
+    },
+    {
+      "id": "mathml-tokens-030-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-030",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "\n    F\n     \"P{funcapply}\" (\n      A1\n       , \n      ...\n       , \n      A2\n       , \n      An\n      )",
+        "latex": "\n    F\n     \\text{P[funcapply]} ( \n      A1\n       , \n      ...\n       , \n      A2\n       , \n      An\n       )"
+      }
+    },
+    {
+      "id": "mathml-tokens-031-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-031",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "\n    B\n     \n      x1\n       , \n      ...\n       , \n      xn\n     . \n    S\n  ",
+        "latex": "\n    B\n     \n      x1\n       , \n      ...\n       , \n      xn\n     . \n    S\n  "
+      }
+    },
+    {
+      "id": "mathml-tokens-043-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-043",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "a ⁢ b",
+        "latex": "a ⁢ b"
+      }
+    },
+    {
+      "id": "mathml-tokens-088-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/mathml/tokens.yaml",
+        "id": "mathml-tokens-088",
+        "sha256": "a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e"
+      },
+      "expected": {
+        "asciimath": "''",
+        "latex": "''"
+      }
+    },
+    {
+      "id": "omml-partial-026-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/omml/limits.yaml",
+        "id": "omml-partial-026",
+        "sha256": "b1f009951a4039f9f684e1f4619562c193e5b83cb38d3b63371cb05a5f4363f2"
+      },
+      "expected": {
+        "asciimath": "overset(⃐)(\"e\")",
+        "latex": "\\overset{⃐}{\\text{e}}"
+      }
+    },
+    {
+      "id": "omml-limits-008-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/omml/partial-render.yaml",
+        "id": "omml-limits-008",
+        "sha256": "24da5a2b51dd5545170f6dba9f4b1008265ce0480adda13b56766bbd7ba2d397"
+      },
+      "expected": {
+        "asciimath": {
+          "output": "overset(\"c\")(̃)"
+        },
+        "latex": {
+          "output": "\\overset{\\text{c}}{̃}"
+        }
+      }
+    },
+    {
+      "id": "omml-limits-009-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/omml/partial-render.yaml",
+        "id": "omml-limits-009",
+        "sha256": "24da5a2b51dd5545170f6dba9f4b1008265ce0480adda13b56766bbd7ba2d397"
+      },
+      "expected": {
+        "asciimath": {
+          "output": "overset(\"c\")(̿)"
+        },
+        "latex": {
+          "output": "\\overset{\\text{c}}{̿}"
+        }
+      }
+    },
+    {
+      "id": "omml-runs-005-writer-text-entities-v1",
+      "source": {
+        "path": "corpus/omml/runs.yaml",
+        "id": "omml-runs-005",
+        "sha256": "fb958fecd53a6ff2868043fa6e25cd4c0d660c1f80aec1d7c507d3fc4fdf20b4"
+      },
+      "expected": {
+        "asciimath": "\"x\" ∶= \"y\"",
+        "latex": "\\text{x} ∶= \\text{y}"
+      }
+    },
+    {
+      "id": "renderer-asciimath-asciimath-5475-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-asciimath-asciimath-5475-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 5494,
+          "expected": "1 \\mathrm{µm}"
+        },
+        {
+          "assertion_line": 5496,
+          "expected": "1 rm(µm)"
+        }
+      ]
+    },
+    {
+      "id": "renderer-asciimath-asciimath-5500-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-asciimath-asciimath-5500-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 5554,
+          "expected": "1 \\mathrm{°K} + 1 \\mathrm{\\prime} + \\mathit{\\theta} = s / r \\mathrm{rad} + 10^{12} \\mathrm{Hz}"
+        },
+        {
+          "assertion_line": 5556,
+          "expected": "1 rm(°K) + 1 rm(prime) + ii(theta) = s // r rm(rad) + 10^(12) rm(Hz)"
+        }
+      ]
+    },
+    {
+      "id": "renderer-asciimath-asciimath-5653-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-asciimath-asciimath-5653-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 5676,
+          "expected": "u + \\mathrm{µm}"
+        },
+        {
+          "assertion_line": 5678,
+          "expected": "u + rm(µm)"
+        }
+      ]
+    },
+    {
+      "id": "renderer-asciimath-asciimath-5682-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-asciimath-asciimath-5682-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 5701,
+          "expected": "1 \\mathrm{Å}"
+        },
+        {
+          "assertion_line": 5703,
+          "expected": "1 rm(Å)"
+        }
+      ]
+    },
+    {
+      "id": "renderer-asciimath-asciimath-6529-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-asciimath-asciimath-6529-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 6668,
+          "expected": "\\left .\\begin{matrix}\\left. y_{1} = - 0.1712 \\mathrm{°C} \\right. & \\left. s ( y_{1} ) = 0.0029 \\mathrm{°C} \\right. \\\\ \\left. y_{2} = 0.00218 \\right. & \\left. s ( y_{2} ) = 0.00067 \\right. \\\\ \\left. r ( y_{1} , y_{2} ) = - 0.930 \\right. & \\left. s = 0.0035 \\mathrm{°C} \\right.\\end{matrix}\\right ."
+        },
+        {
+          "assertion_line": 6670,
+          "expected": "{:[{:y_(1) = - 0.1712 rm(°C):}, {:s (y_(1)) = 0.0029 rm(°C):}], [{:y_(2) = 0.00218:}, {:s (y_(2)) = 0.00067:}], [{:r (y_(1) , y_(2)) = - 0.930:}, {:s = 0.0035 rm(°C):}]:}"
+        }
+      ]
+    },
+    {
+      "id": "renderer-latex-latex-2618-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-latex-latex-2618-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 2647,
+          "expected": "a (\"‌\"^(28) \"Si\")^(3)"
+        },
+        {
+          "assertion_line": 2648,
+          "expected": "a(\\text{‌}^{28}\\text{Si})^{3}"
+        }
+      ]
+    },
+    {
+      "id": "renderer-math-symbols-symbol-symbol-59-1-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-math-symbols-symbol-symbol-59-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 63,
+          "expected": "−"
+        }
+      ]
+    },
+    {
+      "id": "mathml-authored-parser-115-writer-text-entities-v1",
+      "source": {
+        "path": "fixtures/xml-parser-expectations.yaml",
+        "id": "mathml-authored-parser-115",
+        "sha256": "dc2dde5b87ec0b13b0b80dac23c53a569220152f48c00e597f1aee3d5f8a7913"
+      },
+      "render_observation": {
+        "parse_id": "parse-4205",
+        "method": "to_latex",
+        "expected": "\\text{ãb}"
+      }
+    }
+  ]
+}

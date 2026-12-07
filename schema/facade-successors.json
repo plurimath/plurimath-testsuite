@@ -69,7 +69,7 @@
             "properties": {
               "path": {
                 "type": "string",
-                "pattern": "^(corpus/(asciimath|latex|mathml|omml)/[a-z0-9-]+\\.yaml|fixtures/renderer-expectations\\.yaml)$"
+                "pattern": "^(corpus/(asciimath|latex|mathml|omml)/[a-z0-9-]+\\.yaml|fixtures/renderer-expectations\\.yaml|fixtures/(xml-)?parser-expectations\\.yaml)$"
               },
               "id": {
                 "type": "string",
@@ -370,6 +370,19 @@
                   {
                     "type": "object",
                     "additionalProperties": false,
+                    "properties": {
+                      "output": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "output"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
                     "required": [
                       "error"
                     ],
@@ -462,6 +475,34 @@
               ]
             }
           },
+          "render_observation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "parse_id",
+              "method",
+              "expected"
+            ],
+            "properties": {
+              "parse_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "method": {
+                "enum": [
+                  "to_asciimath",
+                  "to_latex",
+                  "to_mathml",
+                  "to_omml",
+                  "to_html",
+                  "to_unicodemath"
+                ]
+              },
+              "expected": {
+                "type": "string"
+              }
+            }
+          },
           "model": {
             "description": "The row's model after a reader change, serialized as the corpus records it; written only with expected, since the writers change with the tree.",
             "$ref": "#/$defs/node"
@@ -485,6 +526,11 @@
           {
             "required": [
               "renderer_assertions"
+            ]
+          },
+          {
+            "required": [
+              "render_observation"
             ]
           }
         ]

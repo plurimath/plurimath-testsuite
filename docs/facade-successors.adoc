@@ -165,6 +165,27 @@ selects (`SharedFacadeSuccessors::PROFILES`), never against every file under
 `contracts/facade`: two versions of one profile supersede the same frozen rows,
 and only one is ever selected.
 
+== A parser fixture's render observation
+
+A parser fixture's `render_equal` observation is a writer's answer for the
+model a parser built, recorded as text. When the writer changes, that text
+changes with it: `mathml-authored-parser-115` records `\text{a&#x303;b}` for a
+MathML text carrying a combining tilde, and plurimath#683 has the LaTeX writer
+write the characters.
+
+The schema's case gains `render_observation` as a fourth kind, beside `expected`,
+`refusals` and `renderer_assertions`. Its source names a frozen row of
+`fixtures/parser-expectations.yaml` or `fixtures/xml-parser-expectations.yaml`;
+the successor names the step by `parse_id` and the observed `method`, and carries
+the `expected` text. The loader requires exactly one such `render_equal`
+observation in the frozen row, replaces its literal, and leaves the parse, the
+model observation and every other step as they are. A successor that does not
+change the text is an error, as everywhere else. `render_include` observations
+assert a part of an output and are not superseded this way.
+
+The sweep in plurimath measures these observations as it measures the corpus and
+the renderer rows, so a profile records what the candidate answers.
+
 == Validation and generation
 
 [source,sh]

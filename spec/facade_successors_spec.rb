@@ -98,4 +98,100 @@ RSpec.describe FacadeSuccessors do
       expect { described_class.validate_base!(root, "HEAD") }.not_to raise_error
     end
   end
+
+  describe "a renderer assertion whose expectation is a transformed literal" do
+    let(:row) do
+      { "id" => "renderer-example-1", "program" => { "steps" => [
+        { "kind" => "build", "save" => "v2", "recipe" => { "kind" => "literal", "value" => "a ( b c )" } },
+        { "kind" => "transform", "save" => "v9", "source" => "v2", "normalization" => "remove_whitespace" },
+        { "kind" => "assert", "source" => "v8", "comparison" => "eql", "assertion_line" => 10, "expected_slot" => "v9" },
+      ] } }
+    end
+    let(:entry) do
+      { "id" => "renderer-example-text-v1", "source" => { "path" => "fixtures/renderer-expectations.yaml", "id" => "renderer-example-1", "sha256" => "0" * 64 },
+        "renderer_assertions" => [{ "assertion_line" => 10, "expected" => "a(b)" }] }
+    end
+
+    it "reads the expectation through the text normalization and replaces the assertion's literal" do
+      assertion = described_class.apply(row, entry).fetch("program").fetch("steps").last
+
+      expect(assertion).to eq("kind" => "assert", "source" => "v8", "comparison" => "eql", "assertion_line" => 10, "expected" => "a(b)")
+    end
+
+    it "refuses an expectation the transform leaves unchanged, and a normalization it cannot read through" do
+      same = entry.merge("renderer_assertions" => [{ "assertion_line" => 10, "expected" => "a ( b c ) ".gsub(/\s/, "") }])
+      expect { described_class.apply(row, same) }.to raise_error(described_class::Error, /must change the named expectation/)
+
+      other = Marshal.load(Marshal.dump(row))
+      other["program"]["steps"][1]["normalization"] = "dump_ox_nodes"
+      expect { described_class.apply(other, entry) }
+        .to raise_error(described_class::Error, /a normalization a successor cannot read through/)
+    end
+  end
+
+  describe "a parser fixture's render observation" do
+    let(:path) { "fixtures/xml-parser-expectations.yaml" }
+    let(:row) do
+      YAML.safe_load_file(File.join(REPO_ROOT, path), aliases: false).fetch("cases")
+        .find { |item| item.fetch("id") == "mathml-authored-parser-115" }
+    end
+    let(:step) { row.fetch("sequence").first }
+    let(:observation) { step.fetch("observations").find { |item| item["kind"] == "render_equal" } }
+    let(:text) { "\\text{ãb}" }
+    let(:entry) do
+      { "id" => "mathml-authored-parser-115-render-observation-v1",
+        "source" => { "path" => path, "id" => row.fetch("id"),
+                      "sha256" => Digest::SHA256.file(File.join(REPO_ROOT, path)).hexdigest },
+        "render_observation" => { "parse_id" => step.fetch("parse_id"),
+                                  "method" => observation.fetch("method"), "expected" => text } }
+    end
+
+    it "replaces only the named observation's text, leaving the row as it was" do
+      original = Marshal.load(Marshal.dump(row))
+      selected = described_class.apply(row, entry)
+      selected_step = selected.fetch("sequence").first
+      selected_observation = selected_step.fetch("observations").find { |item| item["kind"] == "render_equal" }
+
+      expect(selected_observation).to eq(observation.merge("expected" => { "kind" => "literal", "value" => text }))
+      expect(selected_step.fetch("observations").reject { |item| item["kind"] == "render_equal" })
+        .to eq(step.fetch("observations").reject { |item| item["kind"] == "render_equal" })
+      expect(selected_step.reject { |key, _| key == "observations" }).to eq(step.reject { |key, _| key == "observations" })
+      expect(selected.reject { |key, _| %w[id sequence].include?(key) }).to eq(row.reject { |key, _| %w[id sequence].include?(key) })
+      expect(selected.fetch("sequence").drop(1)).to eq(row.fetch("sequence").drop(1))
+      expect(row).to eq(original)
+    end
+
+    it "refuses a successor that does not change the observation, or does not name exactly one" do
+      changed = lambda do |overrides|
+        entry.merge("render_observation" => entry.fetch("render_observation").merge(overrides))
+      end
+
+      expect { described_class.apply(row, changed.call("expected" => observation.fetch("expected").fetch("value"))) }
+        .to raise_error(described_class::Error, /must change the named expectation/)
+      expect { described_class.apply(row, changed.call("expected" => "x", "parse_id" => "parse-none")) }
+        .to raise_error(described_class::Error, /exactly one parser step/)
+      expect { described_class.apply(row, changed.call("expected" => "x", "method" => "to_html")) }
+        .to raise_error(described_class::Error, /exactly one render observation/)
+      renderer = entry.merge("source" => entry.fetch("source").merge("path" => "fixtures/renderer-expectations.yaml"))
+      expect { described_class.apply(row, renderer) }.to raise_error(described_class::Error, /must reference a parser fixture/)
+    end
+
+    it "loads under the schema, beside the other successor kinds" do
+      Dir.mktmpdir do |root|
+        %w[schema contracts fixtures].each { |dir| FileUtils.cp_r(File.join(REPO_ROOT, dir), root) }
+        FileUtils.rm_rf(File.join(root, "contracts/facade"))
+        FileUtils.mkdir_p(File.join(root, "contracts/facade"))
+        profile = { "schema" => "plurimath-facade/successors/1", "profile" => "render-observation-v1",
+                    "producer" => { "repository" => "https://github.com/plurimath/plurimath",
+                                    "commit" => "0" * 40, "ruby" => "ruby", "lockfile_sha256" => "0" * 64,
+                                    "generator_sha256" => "0" * 64, "dependencies" => { "plurimath" => "0" } },
+                    "cases" => [entry] }
+        File.write(File.join(root, "contracts/facade/render-observation-v1.json"), JSON.generate(profile))
+
+        expect(described_class.load(root, "render-observation-v1").fetch("cases")).to eq([entry])
+        expect(described_class.select(profile, path, [row]).first.fetch("sequence").first.fetch("observations"))
+          .to include("kind" => "render_equal", "method" => "to_latex", "expected" => { "kind" => "literal", "value" => text })
+      end
+    end
+  end
 end
