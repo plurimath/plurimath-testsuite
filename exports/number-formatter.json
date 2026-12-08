@@ -2,15 +2,15 @@
   "schema": "plurimath-export/number-formatter/1",
   "provenance": {
     "repository": "https://github.com/plurimath/plurimath",
-    "commit": "c576a88c0904d72a6f2520ab0b19ceb744b5ae8c",
-    "version": "0.12.9",
+    "commit": "b36bdca3850467e17c2ac2b054cb9862d5a35b2b",
+    "version": "0.12.13",
     "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
     "rhoella": "0.2.4",
     "generator": {
       "path": "scripts/export-number-formatter.rb",
-      "sha256": "f5e15c0fab2193aaefcf588c6ccfd38f299c73561437b6c0a3f5ab4f60743b38"
+      "sha256": "864a454c628573b6ce87df77615df122cdd91f3f596de183d08b5635857ca69b"
     },
-    "case_table_sha256": "ff883e690f9543e997d0ca873b50bcd814d109b43f07e742b4842143feae1d13"
+    "case_table_sha256": "b778f129ec61d1deecb7bfe905c5836b380650e508d826ba5d5849fc71b9b9a1"
   },
   "default_options": {
     "decimal": ".",
@@ -1585,6 +1585,309 @@
         "fraction_group_digits": 3
       },
       "expected": "9,819 8 0"
+    },
+    {
+      "id": "exact-digits-as-given",
+      "input": "1.230",
+      "label": "exact profile: the digits as given",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1.230"
+    },
+    {
+      "id": "exact-ignores-significant",
+      "input": "1.230",
+      "label": "exact profile: a significant-digit budget is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "significant": 1
+      },
+      "expected": "1.230"
+    },
+    {
+      "id": "exact-ignores-precision",
+      "input": "1.230",
+      "label": "exact profile: a precision is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "precision": 1
+      },
+      "expected": "1.230"
+    },
+    {
+      "id": "exact-ignores-digit-count",
+      "input": "1.230",
+      "label": "exact profile: a total digit budget is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "digit_count": 2
+      },
+      "expected": "1.230"
+    },
+    {
+      "id": "exact-ignores-notation",
+      "input": "1230.004",
+      "label": "exact profile: an exponent notation is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "notation": "e"
+      },
+      "expected": "1,230.004"
+    },
+    {
+      "id": "exact-ignores-base",
+      "input": "255.5",
+      "label": "exact profile: a base conversion is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "base": 16
+      },
+      "expected": "255.5"
+    },
+    {
+      "id": "exact-ignores-padding",
+      "input": "1.230",
+      "label": "exact profile: padding is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "padding_digits": 6
+      },
+      "expected": "1.230"
+    },
+    {
+      "id": "exact-ignores-formatter-digit-options",
+      "input": "1.230",
+      "label": "exact profile: the formatter's own digit options are not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {
+        "precision": 1,
+        "significant": 1
+      },
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1.230"
+    },
+    {
+      "id": "exact-authority-format-digits",
+      "input": "1.230",
+      "label": "exact profile: an authority format's digit budget is not applied; its symbols are",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "iso-5",
+      "inline": null,
+      "expected": "1,230"
+    },
+    {
+      "id": "exact-authority-format-nodecimal",
+      "input": "1.230",
+      "label": "exact profile: an authority format's zero precision is not applied",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": "iso-2533",
+      "format": "nodecimal",
+      "inline": null,
+      "expected": "1,230"
+    },
+    {
+      "id": "exact-authority-symbols-itu",
+      "input": "1234567.891",
+      "label": "exact profile: the ITU grouping applies",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": "itu",
+      "format": null,
+      "inline": null,
+      "expected": "1'234'567.891"
+    },
+    {
+      "id": "exact-si-brochure-french",
+      "input": "1234567.891",
+      "label": "exact profile: the SI Brochure layout with the French decimal marker",
+      "locale": "fr",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": "si-brochure",
+      "format": null,
+      "inline": null,
+      "expected": "1 234 567,891"
+    },
+    {
+      "id": "exact-locale-de",
+      "input": "1230.004",
+      "label": "exact profile: the locale's decimal marker and grouping apply",
+      "locale": "de",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1.230,004"
+    },
+    {
+      "id": "exact-indian-grouping",
+      "input": "1234567.891",
+      "label": "exact profile: the locale's secondary grouping applies",
+      "locale": "en-IN",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "12,34,567.891"
+    },
+    {
+      "id": "exact-inline-symbols",
+      "input": "1230.004",
+      "label": "exact profile: a call's symbol options apply",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "decimal": "|",
+        "group": "."
+      },
+      "expected": "1.230|004"
+    },
+    {
+      "id": "exact-inline-grouping",
+      "input": "1234567.123456789",
+      "label": "exact profile: integer and fraction grouping apply; the digits do not change",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "group": " ",
+        "decimal": ",",
+        "fraction_group": " ",
+        "fraction_group_digits": 4
+      },
+      "expected": "1 234 567,1234 5678 9"
+    },
+    {
+      "id": "exact-template-symbols",
+      "input": "1230.004",
+      "label": "exact profile: a localize_number template's separators apply, above the locale's",
+      "locale": "de",
+      "localize_number": "#,##0.###",
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1,230.004"
+    },
+    {
+      "id": "exact-positive-sign",
+      "input": "1.230",
+      "label": "exact profile: number_sign plus marks a positive number",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "number_sign": "plus"
+      },
+      "expected": "+1.230"
+    },
+    {
+      "id": "exact-negative-value",
+      "input": "-1.230",
+      "label": "exact profile: a negative value keeps its sign",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "-1.230"
+    },
+    {
+      "id": "exact-exponent-as-written",
+      "input": "1.23E-5",
+      "label": "exact profile: an exponent is rendered as written",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": null,
+      "expected": "1.23E-5"
+    },
+    {
+      "id": "exact-refuses-nil-decimal",
+      "input": "1.230",
+      "label": "exact profile: a nil decimal marker is refused",
+      "locale": "en",
+      "localize_number": null,
+      "profile": "exact",
+      "symbols": {},
+      "authority": null,
+      "format": null,
+      "inline": {
+        "decimal": null
+      },
+      "error": {
+        "class": "Plurimath::ConfigurationError",
+        "message": "invalid value nil for formatter option :decimal (expected a String; without its decimal marker the number reads as another number)"
+      }
     }
   ]
 }
