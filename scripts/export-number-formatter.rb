@@ -37,8 +37,12 @@ module NumberFormatterExport
   # Ruby entry point every engine mirrors — "number_formatter" is
   # NumberFormatter.new(locale, localize_number:, symbols:, authority:) and
   # "standard" is Formatter::Standard.new(locale:, string_format:,
-  # options: symbols ⊕ { authority:, format: }); `format` names one of the
-  # authority's formats, `inline` is a call's inline options. Symbols are
+  # options: symbols ⊕ { authority:, format: }), both answering through
+  # localized_number; "exact" is the same NumberFormatter answering through
+  # exact_number (plurimath#694): the digits as given, the symbol layers
+  # only, so a case's digit-affecting options are recorded to show that they
+  # are not applied. `format` names one of the authority's formats, `inline`
+  # is a call's inline options. Symbols are
   # written as strings ("fold", "e", "plus") and so are hash keys — the gem
   # reads symbol keys (`FormatOptions` ignores a string-keyed option rather
   # than refusing it), so a Ruby replay symbolizes the hashes it hands over.
@@ -183,6 +187,73 @@ module NumberFormatterExport
       inline: { notation: "e", digit_count: 5, e: " ", decimal: ",", group: " ",
                 fraction_group: " ", group_digits: 3, fraction_group_digits: 3 },
       input: "9.8198", label: "a zero exponent is bare without exponent_sign" },
+    # The exact profile (plurimath#694): an uncertainty payload states its
+    # digits, so no digit budget may reach it — from the call, the formatter
+    # or an authority's format — while the symbol layers still apply.
+    { id: "exact-digits-as-given", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: nil, input: "1.230", label: "exact profile: the digits as given" },
+    { id: "exact-ignores-significant", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { significant: 1 }, input: "1.230", label: "exact profile: a significant-digit budget is not applied" },
+    { id: "exact-ignores-precision", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { precision: 1 }, input: "1.230", label: "exact profile: a precision is not applied" },
+    { id: "exact-ignores-digit-count", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { digit_count: 2 }, input: "1.230", label: "exact profile: a total digit budget is not applied" },
+    { id: "exact-ignores-notation", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { notation: "e" }, input: "1230.004", label: "exact profile: an exponent notation is not applied" },
+    { id: "exact-ignores-base", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { base: 16 }, input: "255.5", label: "exact profile: a base conversion is not applied" },
+    { id: "exact-ignores-padding", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { padding_digits: 6 }, input: "1.230", label: "exact profile: padding is not applied" },
+    { id: "exact-ignores-formatter-digit-options", profile: "exact", locale: "en",
+      localize_number: nil, symbols: { significant: 1, precision: 1 }, authority: nil, format: nil,
+      inline: nil, input: "1.230", label: "exact profile: the formatter's own digit options are not applied" },
+    { id: "exact-authority-format-digits", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: "iso-2533", format: "iso-5",
+      inline: nil, input: "1.230", label: "exact profile: an authority format's digit budget is not applied; its symbols are" },
+    { id: "exact-authority-format-nodecimal", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: "iso-2533", format: "nodecimal",
+      inline: nil, input: "1.230", label: "exact profile: an authority format's zero precision is not applied" },
+    { id: "exact-authority-symbols-itu", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: "itu", format: nil,
+      inline: nil, input: "1234567.891", label: "exact profile: the ITU grouping applies" },
+    { id: "exact-si-brochure-french", profile: "exact", locale: "fr",
+      localize_number: nil, symbols: {}, authority: "si-brochure", format: nil,
+      inline: nil, input: "1234567.891", label: "exact profile: the SI Brochure layout with the French decimal marker" },
+    { id: "exact-locale-de", profile: "exact", locale: "de",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: nil, input: "1230.004", label: "exact profile: the locale's decimal marker and grouping apply" },
+    { id: "exact-indian-grouping", profile: "exact", locale: "en-IN",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: nil, input: "1234567.891", label: "exact profile: the locale's secondary grouping applies" },
+    { id: "exact-inline-symbols", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { decimal: "|", group: "." }, input: "1230.004", label: "exact profile: a call's symbol options apply" },
+    { id: "exact-inline-grouping", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { group: " ", decimal: ",", fraction_group: " ", fraction_group_digits: 4 },
+      input: "1234567.123456789", label: "exact profile: integer and fraction grouping apply; the digits do not change" },
+    { id: "exact-template-symbols", profile: "exact", locale: "de",
+      localize_number: "#,##0.###", symbols: {}, authority: nil, format: nil,
+      inline: nil, input: "1230.004", label: "exact profile: a localize_number template's separators apply, above the locale's" },
+    { id: "exact-positive-sign", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { number_sign: "plus" }, input: "1.230", label: "exact profile: number_sign plus marks a positive number" },
+    { id: "exact-negative-value", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: nil, input: "-1.230", label: "exact profile: a negative value keeps its sign" },
+    { id: "exact-exponent-as-written", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: nil, input: "1.23E-5", label: "exact profile: an exponent is rendered as written" },
+    { id: "exact-refuses-nil-decimal", profile: "exact", locale: "en",
+      localize_number: nil, symbols: {}, authority: nil, format: nil,
+      inline: { decimal: nil }, input: "1.230", label: "exact profile: a nil decimal marker is refused" },
   ].freeze
   # rubocop:enable Layout/LineLength
 
@@ -327,12 +398,21 @@ module NumberFormatterExport
   end
 
   def export_case(kase)
-    call = kase[:inline] || (kase[:profile] == "number_formatter" ? kase[:format] : nil) || {}
+    call = kase[:inline] || (kase[:profile] == "standard" ? nil : kase[:format]) || {}
     document = deep_stringify(kase.except(:inline, :format, :authority))
       .merge("authority" => kase[:authority], "format" => kase[:format], "inline" => kase[:inline])
-    document.merge("expected" => build_formatter(kase).localized_number(kase[:input], format: call))
+    document.merge("expected" => answer(kase, call))
   rescue Plurimath::ConfigurationError => e
     document.merge("error" => { "class" => e.class.name, "message" => e.message })
+  end
+
+  # The entry point the profile names: localized_number, or exact_number for
+  # the exact profile (plurimath#694).
+  def answer(kase, call)
+    formatter = build_formatter(kase)
+    return formatter.exact_number(kase[:input], format: call) if kase[:profile] == "exact"
+
+    formatter.localized_number(kase[:input], format: call)
   end
 
   def build_formatter(kase)
