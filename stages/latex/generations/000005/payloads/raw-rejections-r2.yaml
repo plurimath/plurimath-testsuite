@@ -1,0 +1,37 @@
+# Written by plurimath-testsuite scripts/supersede-latex-stage.rb. Do not edit.
+---
+schema: plurimath-stage/latex/cases/1
+group: raw-rejections-r2
+description: 'Revision 2 of 1 raw-rejections raw-tree expectation(s) that latexmath changed on purpose at 46ea0a1: each <id>-r2 row supersedes the expected answer of <id>, whose original row stays unchanged as the generation 4 oracle. Same input and options as the originals.'
+boundary: raw-tree
+cases:
+- id: latex-tilde.raw-r2
+  input:
+    str: a~b
+  options:
+    decimal: "."
+  expected:
+    preprocessed:
+      str: a~b
+    tree:
+      hash:
+      - - sym: sequence
+        - hash:
+          - - sym: symbols
+            - slice: a
+              byte_offset: 0
+              char_offset: 0
+      - - sym: expression
+        - hash:
+          - - sym: sequence
+            - hash:
+              - - sym: symbols
+                - slice: "~"
+                  byte_offset: 1
+                  char_offset: 1
+          - - sym: expression
+            - hash:
+              - - sym: symbols
+                - slice: b
+                  byte_offset: 2
+                  char_offset: 2
