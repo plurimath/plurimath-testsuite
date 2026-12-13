@@ -48,6 +48,19 @@ expectation. A normative behaviour change needs a new dialect, schema version
 or language key, decided by the owner, and an old generation's oracle is
 never replaced.
 
+A row whose answer a later gem changes on purpose is superseded, never
+edited: a new generation carries every earlier payload byte for byte and
+adds an `<id>-r2` sibling in its group's `<group>-r2.yaml` payload, with the
+same input and options and the answer the current gem returns on every
+engine. The sibling's id is the original id with `-rN` appended (`.raw-r2`,
+`.model-r2`); a later change takes the next ordinal. A replay runs only the
+highest `-rN` revision of each id and keeps the lower ones for history, so
+the frozen rows stay replayable against the gem that wrote them. A
+superseded row is not a correction of the oracle: it records that the
+behaviour moved. `scripts/supersede-mathml-stage.rb` and
+`scripts/supersede-latex-stage.rb` build such a generation from the latest
+one, inside the gem's own bundle.
+
 Payloads are self-contained files. They may be copies of tracked upstream
 data (recorded by repository, commit, path and sha256), but never symlinks or
 references to mutable files outside the snapshot.
