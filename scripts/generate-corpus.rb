@@ -1292,6 +1292,12 @@ module CorpusGenerator
       # produced, so that is what the corpus records.
       ["latex-whitespace-thick", "a \\; b"],
       ["latex-whitespace-qquad", "a \\qquad b"],
+      # `a~b` was refused up to the 0.11.20 oracle and recorded in the
+      # rejections payload as `latex-tilde`, flagged there as a divergence
+      # candidate (`~` is ordinary LaTeX for a non-breaking space). The gem
+      # parses it since: to U+00A0 between the operands, the parse the
+      # latexmath stage's generation 5 carries as `latex-tilde` -r2 siblings.
+      ["latex-whitespace-non-breaking", "a~b"],
     ]],
     ["accents",
      "Accents, which decorate their argument, not fence it." +
@@ -1386,11 +1392,6 @@ module CorpusGenerator
     ["latex-unclosed-text", "\\text{abc"],
     ["latex-nested-unclosed", "\\frac{\\frac{1}{2}"],
     ["latex-command-bad-chars", "\\fr@c{1}{2}"],
-    # `~` is ordinary LaTeX for a non-breaking space, so this one is a
-    # divergence candidate rather than an obvious refusal. It is recorded
-    # because the gem refuses it today; if that ever changes, the change is
-    # visible here rather than silent.
-    ["latex-tilde", "a~b"],
   ].freeze
 
   # LaTeX states its own rejection prose because two of the things a reader
@@ -1399,17 +1400,15 @@ module CorpusGenerator
   # a consumer of the corpus can see.
   LATEX_REJECTIONS_DESCRIPTION =
     "Inputs the gem refuses, so a port can be checked on what it rejects. " \
-    "Two notes, because the obvious reading of this list is wrong in both " \
-    "places. `latex-tilde` is a divergence candidate rather than a plain " \
-    "refusal: `~` is ordinary LaTeX for a non-breaking space, and the gem " \
-    "refuses it anyway. And two further refusals measured against this " \
-    "oracle are deliberately absent, because this schema cannot express " \
-    "them — the empty input, which `input` forbids by minLength, and " \
-    "`&#x110000;`, a WELL-FORMED hex entity above the Unicode maximum, whose " \
-    "refusal comes from the HTMLEntities round trip inside the preprocessing " \
-    "pass itself, leaving no `preprocessed` text to record. Malformed " \
-    "entities are the opposite case and are ACCEPTED, falling through as " \
-    "literal characters: `&nosuchentity;`, `&#xZZ;`, `&;` and `&pi` all parse."
+    "One note, because the obvious reading of this list is wrong: two " \
+    "further refusals measured against this oracle are deliberately absent, " \
+    "because this schema cannot express them — the empty input, which " \
+    "`input` forbids by minLength, and `&#x110000;`, a WELL-FORMED hex " \
+    "entity above the Unicode maximum, whose refusal comes from the " \
+    "HTMLEntities round trip inside the preprocessing pass itself, leaving " \
+    "no `preprocessed` text to record. Malformed entities are the opposite " \
+    "case and are ACCEPTED, falling through as literal characters: " \
+    "`&nosuchentity;`, `&#xZZ;`, `&;` and `&pi` all parse."
 
   # LaTeX, the second input format.
   #
