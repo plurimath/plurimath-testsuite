@@ -1649,19 +1649,6 @@ groups:
           </mfenced>
         </mrow>
       </math>
-- name: enclose
-  description: menclose, with no higher-priority construct
-  cases:
-  - id: mathml-enclose-001
-    source: spec/plurimath/mathml/v3/section_3_spec.rb:1452
-    input: |
-      <math>
-        <menclose notation='circle box'>
-          <mi> x </mi>
-          <mo> + </mo>
-          <mi> y </mi>
-        </menclose>
-      </math>
 - name: roots
   description: msqrt and mroot, with no higher-priority construct
   cases:
@@ -1856,23 +1843,6 @@ groups:
           </mrow>
           <mn> 2 </mn>
         </mfraction>
-      </math>
-  - id: mathml-fractions-011
-    source: spec/plurimath/mathml/v3/section_3_spec.rb:1551
-    input: |
-      <math>
-        <mi>C</mi>
-        <mrow>
-          <menclose notation='phasorangle'>
-            <mrow>
-              <mo>&#x2212;<!--MINUS SIGN--></mo>
-              <mfrac>
-                <mi>&#x3C0;<!--GREEK SMALL LETTER PI--></mi>
-                <mn>2</mn>
-              </mfrac>
-            </mrow>
-          </menclose>
-        </mrow>
       </math>
   - id: mathml-fractions-012
     source: spec/plurimath/mathml/v3/section_4_spec.rb:339
@@ -2293,21 +2263,6 @@ groups:
             </mfrac>
           </mrow>
         </mfrac>
-      </math>
-  - id: mathml-scripts-018
-    source: spec/plurimath/mathml/v3/section_3_spec.rb:1513
-    input: |
-      <math>
-        <msub>
-          <mi>a</mi>
-          <mrow>
-            <menclose notation='actuarial'>
-              <mi>n</mi>
-            </menclose>
-            <mo>&#x2063;<!--INVISIBLE SEPARATOR--></mo>
-            <mi>i</mi>
-          </mrow>
-        </msub>
       </math>
   - id: mathml-scripts-019
     source: spec/plurimath/mathml/v3/section_3_spec.rb:1589
@@ -3910,21 +3865,6 @@ groups:
           <mn>1,171</mn>
         </mstack>
       </math>
-  - id: mathml-elementary-math-006
-    source: spec/plurimath/mathml/v3/section_3_spec.rb:2462
-    input: |
-      <math>
-        <mstack>
-          <mscarries>
-            <mscarry crossout='updiagonalstrike'><none/></mscarry>
-            <menclose notation='bottom'> <mn>10</mn> </menclose>
-          </mscarries>
-          <mn>52</mn>
-          <msrow> <mo>-</mo> <mn> 7</mn> </msrow>
-          <msline/>
-          <mn>45</mn>
-        </mstack>
-      </math>
   - id: mathml-elementary-math-007
     source: spec/plurimath/mathml/v3/section_3_spec.rb:2769
     input: |
@@ -4490,4 +4430,61 @@ partial:
           </mtr>
         </mtable>
       </mfenced>
+    </math>
+- id: mathml-partial-028
+  source: spec/plurimath/mathml/v3/section_3_spec.rb:1452
+  input: |
+    <math>
+      <menclose notation='circle box'>
+        <mi> x </mi>
+        <mo> + </mo>
+        <mi> y </mi>
+      </menclose>
+    </math>
+- id: mathml-partial-029
+  source: spec/plurimath/mathml/v3/section_3_spec.rb:1551
+  input: |
+    <math>
+      <mi>C</mi>
+      <mrow>
+        <menclose notation='phasorangle'>
+          <mrow>
+            <mo>&#x2212;<!--MINUS SIGN--></mo>
+            <mfrac>
+              <mi>&#x3C0;<!--GREEK SMALL LETTER PI--></mi>
+              <mn>2</mn>
+            </mfrac>
+          </mrow>
+        </menclose>
+      </mrow>
+    </math>
+- id: mathml-partial-030
+  source: spec/plurimath/mathml/v3/section_3_spec.rb:1513
+  input: |
+    <math>
+      <msub>
+        <mi>a</mi>
+        <mrow>
+          <menclose notation='actuarial'>
+            <mi>n</mi>
+          </menclose>
+          <mo>&#x2063;<!--INVISIBLE SEPARATOR--></mo>
+          <mi>i</mi>
+        </mrow>
+      </msub>
+    </math>
+- id: mathml-partial-031
+  source: spec/plurimath/mathml/v3/section_3_spec.rb:2462
+  input: |
+    <math>
+      <mstack>
+        <mscarries>
+          <mscarry crossout='updiagonalstrike'><none/></mscarry>
+          <menclose notation='bottom'> <mn>10</mn> </menclose>
+        </mscarries>
+        <mn>52</mn>
+        <msrow> <mo>-</mo> <mn> 7</mn> </msrow>
+        <msline/>
+        <mn>45</mn>
+      </mstack>
     </math>
