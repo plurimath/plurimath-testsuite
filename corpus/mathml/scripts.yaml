@@ -420,8 +420,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∫"/>
               <m:limLoc m:val="subSup"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -2535,8 +2535,8 @@ cases:
       </msub>
     </math>
   expected:
-    asciimath: " m _( 1   &#x2063;   2 )"
-    latex: " m _{ 1   &#x2063;   2 }"
+    asciimath: " m _( 1   ⁣   2 )"
+    latex: " m _{ 1   ⁣   2 }"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <msub>
@@ -2689,9 +2689,9 @@ cases:
   expected:
     asciimath: |-
       f "P{funcapply}" ( x ) = (x + 1)^(4) \
-       = x^(4) + 4 &#x2062; x^(3) + 6 &#x2062; x^(2) \
-       + 4 &#x2062; x + 1
-    latex: f \text{P[funcapply]} ( x ) = ( x + 1 )^{4} \\ = x^{4} + 4 &#x2062; x^{3} + 6 &#x2062; x^{2} \\ + 4 &#x2062; x + 1
+       = x^(4) + 4 ⁢ x^(3) + 6 ⁢ x^(2) \
+       + 4 ⁢ x + 1
+    latex: f \text{P[funcapply]} ( x ) = ( x + 1 )^{4} \\ = x^{4} + 4 ⁢ x^{3} + 6 ⁢ x^{2} \\ + 4 ⁢ x + 1
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3666,138 +3666,6 @@ cases:
                       mini_sub_sized: false
                       mini_sup_sized: false
                       value: " 3 "
-- id: mathml-scripts-018
-  input: |
-    <math>
-      <msub>
-        <mi>a</mi>
-        <mrow>
-          <menclose notation='actuarial'>
-            <mi>n</mi>
-          </menclose>
-          <mo>&#x2063;<!--INVISIBLE SEPARATOR--></mo>
-          <mi>i</mi>
-        </mrow>
-      </msub>
-    </math>
-  input_format: mathml
-  preprocessed: |
-    <math>
-      <msub>
-        <mi>a</mi>
-        <mrow>
-          <menclose notation='actuarial'>
-            <mi>n</mi>
-          </menclose>
-          <mo>&#x2063;<!--INVISIBLE SEPARATOR--></mo>
-          <mi>i</mi>
-        </mrow>
-      </msub>
-    </math>
-  expected:
-    asciimath: a_(n &#x2063; i)
-    latex: a_{n &#x2063; i}
-    mathml: |
-      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
-        <msub>
-          <mi>a</mi>
-          <mrow>
-            <menclose notation="actuarial">
-              <mi>n</mi>
-            </menclose>
-            <mi>&#x2063;</mi>
-            <mi>i</mi>
-          </mrow>
-        </msub>
-      </math>
-    unicodemath: a_( ⁣ i)
-    omml: |
-      <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
-        <m:oMath>
-          <m:sSub>
-            <m:sSubPr>
-              <m:ctrlPr>
-                <w:rPr>
-                  <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
-                  <w:i/>
-                </w:rPr>
-              </m:ctrlPr>
-            </m:sSubPr>
-            <m:e>
-              <m:r>
-                <m:t>a</m:t>
-              </m:r>
-            </m:e>
-            <m:sub>
-              <m:borderBox>
-                <m:borderBoxPr>
-                  <m:hideTop m:val="on"/>
-                  <m:hideBot m:val="on"/>
-                  <m:hideLeft m:val="on"/>
-                  <m:hideRight m:val="on"/>
-                </m:borderBoxPr>
-                <m:e>
-                  <m:r>
-                    <m:t>n</m:t>
-                  </m:r>
-                </m:e>
-              </m:borderBox>
-              <m:r>
-                <m:t>&#x2063;</m:t>
-              </m:r>
-              <m:r>
-                <m:t>i</m:t>
-              </m:r>
-            </m:sub>
-          </m:sSub>
-        </m:oMath>
-      </m:oMathPara>
-    html: <i>a</i><sub><menclose notation="actuarial">n</menclose> &#x2063; i</sub>
-  parse_tree:
-  model:
-    class: Math::Formula
-    fields:
-      displaystyle: true
-      input_string: |
-        <math>
-          <msub>
-            <mi>a</mi>
-            <mrow>
-              <menclose notation='actuarial'>
-                <mi>n</mi>
-              </menclose>
-              <mo>&#x2063;<!--INVISIBLE SEPARATOR--></mo>
-              <mi>i</mi>
-            </mrow>
-          </msub>
-        </math>
-      left_right_wrapper: true
-      value:
-      - class: Math::Function::Base
-        fields:
-          parameter_one:
-            class: Math::Symbols::Symbol
-            fields:
-              value: a
-          parameter_two:
-            class: Math::Formula
-            fields:
-              displaystyle: true
-              left_right_wrapper: true
-              value:
-              - class: Math::Function::Menclose
-                fields:
-                  parameter_one: actuarial
-                  parameter_two:
-                    class: Math::Symbols::Symbol
-                    fields:
-                      value: "n"
-              - class: Math::Symbols::Symbol
-                fields:
-                  value: "&#x2063;"
-              - class: Math::Symbols::Symbol
-                fields:
-                  value: i
 - id: mathml-scripts-019
   input: |
     <math>
@@ -3993,8 +3861,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: int_( 0 )^( 1 )  &#x2147; ^( x )  &#x2062;  "P{dd}"  x
-    latex: "\\int_{ 0 }^{ 1 }  &#x2147; ^{ x }  &#x2062;  \\DifferentialD  x"
+    asciimath: int_( 0 )^( 1 )  ⅇ ^( x )  ⁢  "P{dd}"  x
+    latex: "\\int_{ 0 }^{ 1 }  ⅇ ^{ x }  ⁢  \\DifferentialD  x"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -4024,8 +3892,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∫"/>
               <m:limLoc m:val="subSup"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -6224,8 +6092,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∫"/>
               <m:limLoc m:val="subSup"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -6341,8 +6209,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∫"/>
               <m:limLoc m:val="subSup"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>

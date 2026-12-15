@@ -3510,8 +3510,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="["/>
-              <m:endChr m:val="]"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val="]"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -3835,8 +3835,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="|"/>
-              <m:endChr m:val="|"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val="|"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -4160,8 +4160,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="‖"/>
-              <m:endChr m:val="‖"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val="‖"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -4986,8 +4986,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="["/>
-              <m:endChr m:val="]"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val="]"/>
               <m:grow/>
             </m:dPr>
             <m:e>

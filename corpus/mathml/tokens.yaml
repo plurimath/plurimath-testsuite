@@ -19,8 +19,8 @@ cases:
   input_format: mathml
   preprocessed: "<math xmlns='http://www.w3.org/1998/Math/MathML'><mo>&#x303;</mo></math>"
   expected:
-    asciimath: "&#x303;"
-    latex: "&#x303;"
+    asciimath: ̃
+    latex: ̃
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mi>&#x303;</mi>
@@ -51,8 +51,8 @@ cases:
   input_format: mathml
   preprocessed: "<math xmlns='http://www.w3.org/1998/Math/MathML'><mi>&#x303;</mi></math>"
   expected:
-    asciimath: "&#x303;"
-    latex: "&#x303;"
+    asciimath: ̃
+    latex: ̃
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mi>&#x303;</mi>
@@ -341,8 +341,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: rm(G&#x2126;)
-    latex: "\\mathrm{G&#x2126;}"
+    asciimath: rm(GΩ)
+    latex: "\\mathrm{GΩ}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow mathvariant="normal">
@@ -970,8 +970,8 @@ cases:
       <mi> &#x2147;<!--DOUBLE-STRUCK ITALIC SMALL E--> </mi>
     </math>
   expected:
-    asciimath: 'pi "P{ii}"  &#x2147; '
-    latex: "\\pi \\ComplexI  &#x2147; "
+    asciimath: 'pi "P{ii}"  ⅇ '
+    latex: "\\pi \\ComplexI  ⅇ "
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mi>&#x3c0;</mi>
@@ -1167,8 +1167,8 @@ cases:
       <mo mathvariant='bold'> + </mo>
     </math>
   expected:
-    asciimath: "+ lt le  &#x3c;=   ++  sum  .NOT.   and   &#x2062;  mathbf(+)"
-    latex: "+ < \\le  &#x3c;=   ++  \\sum  .NOT.   and   &#x2062;  \\mathbf{+}"
+    asciimath: "+ lt le  <=   ++  sum  .NOT.   and   ⁢  mathbf(+)"
+    latex: "+ < \\le  <=   ++  \\sum  .NOT.   and   ⁢  \\mathbf{+}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mo>+</mo>
@@ -1671,8 +1671,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: " x   &#x2062;   y "
-    latex: " x   &#x2062;   y "
+    asciimath: " x   ⁢   y "
+    latex: " x   ⁢   y "
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -1996,8 +1996,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: " 2   &#x2062;   x  +  y  -  z "
-    latex: " 2   &#x2062;   x  +  y  -  z "
+    asciimath: " 2   ⁢   x  +  y  -  z "
+    latex: " 2   ⁢   x  +  y  -  z "
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -2353,8 +2353,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: 12.3 + 5 &#x2062; i
-    latex: 12.3 + 5 &#x2062; i
+    asciimath: 12.3 + 5 ⁢ i
+    latex: 12.3 + 5 ⁢ i
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -2466,8 +2466,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: '&#xa;    F&#xa;     "P{funcapply}" (&#xa;      A1&#xa;       , &#xa;      ...&#xa;       , &#xa;      A2&#xa;       , &#xa;      An&#xa;      )'
-    latex: "&#xa;    F&#xa;     \\text{P[funcapply]} ( &#xa;      A1&#xa;       , &#xa;      ...&#xa;       , &#xa;      A2&#xa;       , &#xa;      An&#xa;       )"
+    asciimath: "\n    F\n     \"P{funcapply}\" (\n      A1\n       , \n      ...\n       , \n      A2\n       , \n      An\n      )"
+    latex: "\n    F\n     \\text{P[funcapply]} ( \n      A1\n       , \n      ...\n       , \n      A2\n       , \n      An\n       )"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -2631,8 +2631,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: "&#xa;    B&#xa;     &#xa;      x1&#xa;       , &#xa;      ...&#xa;       , &#xa;      xn&#xa;     . &#xa;    S&#xa;  "
-    latex: "&#xa;    B&#xa;     &#xa;      x1&#xa;       , &#xa;      ...&#xa;       , &#xa;      xn&#xa;     . &#xa;    S&#xa;  "
+    asciimath: "\n    B\n     \n      x1\n       , \n      ...\n       , \n      xn\n     . \n    S\n  "
+    latex: "\n    B\n     \n      x1\n       , \n      ...\n       , \n      xn\n     . \n    S\n  "
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3848,8 +3848,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: a &#x2062; b
-    latex: a &#x2062; b
+    asciimath: a ⁢ b
+    latex: a ⁢ b
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -8064,8 +8064,8 @@ cases:
       <mo>''</mo>
     </math>
   expected:
-    asciimath: "&#x27;&#x27;"
-    latex: "&#x27;&#x27;"
+    asciimath: "''"
+    latex: "''"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mi>&#x27;&#x27;</mi>

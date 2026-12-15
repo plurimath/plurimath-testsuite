@@ -280,8 +280,8 @@ cases:
       </m:oMath>
     </m:oMathPara>
   expected:
-    asciimath: '"x" &#x2236;= "y"'
-    latex: "\\text{x} &#x2236;= \\text{y}"
+    asciimath: '"x" ∶= "y"'
+    latex: "\\text{x} ∶= \\text{y}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mtext>x</mtext>

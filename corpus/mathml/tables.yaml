@@ -664,8 +664,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="("/>
-              <m:endChr m:val=")"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val=")"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -1018,8 +1018,8 @@ cases:
       </mtable>
     </math>
   expected:
-    asciimath: "[[ 8.44   &#x2062;   x  +  55   &#x2062;   y  =  0 ], [ 3.1   &#x2062;   x  -  0.7   &#x2062;   y  = -  1.1 ]]"
-    latex: "\\left .\\begin{matrix} 8.44   &#x2062;   x  +  55   &#x2062;   y  =  0  \\\\  3.1   &#x2062;   x  -  0.7   &#x2062;   y  = -  1.1 \\end{matrix}\\right ."
+    asciimath: "[[ 8.44   ⁢   x  +  55   ⁢   y  =  0 ], [ 3.1   ⁢   x  -  0.7   ⁢   y  = -  1.1 ]]"
+    latex: "\\left .\\begin{matrix} 8.44   ⁢   x  +  55   ⁢   y  =  0  \\\\  3.1   ⁢   x  -  0.7   ⁢   y  = -  1.1 \\end{matrix}\\right ."
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mtable>
@@ -1475,8 +1475,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: '{ [[- x, "&#xa0; if &#xa0;", x lt 0], [0, "&#xa0; if &#xa0;", x = 0], [x, "&#xa0; if &#xa0;", x gt 0]]'
-    latex: "\\{ \\left .\\begin{matrix}- x & \\text{&#xa0; if &#xa0;} & x < 0 \\\\ 0 & \\text{&#xa0; if &#xa0;} & x = 0 \\\\ x & \\text{&#xa0; if &#xa0;} & x > 0\\end{matrix}\\right ."
+    asciimath: '{ [[- x, "  if  ", x lt 0], [0, "  if  ", x = 0], [x, "  if  ", x gt 0]]'
+    latex: "\\{ \\left .\\begin{matrix}- x & \\text{  if  } & x < 0 \\\\ 0 & \\text{  if  } & x = 0 \\\\ x & \\text{  if  } & x > 0\\end{matrix}\\right ."
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>

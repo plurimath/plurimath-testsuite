@@ -163,8 +163,8 @@ cases:
   input_format: mathml
   preprocessed: "<math xmlns='http://www.w3.org/1998/Math/MathML'><mtext>a&#x303;b</mtext></math>"
   expected:
-    asciimath: '"a&#x303;b"'
-    latex: "\\text{a&#x303;b}"
+    asciimath: '"ãb"'
+    latex: "\\text{ãb}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mtext>a&#x303;b</mtext>
@@ -315,6 +315,9 @@ cases:
             <m:rPr>
               <m:sty m:val="p"/>
             </m:rPr>
+            <w:rPr>
+              <w:color w:val="FF0000"/>
+            </w:rPr>
             <m:t>Assigned&#xa0;value</m:t>
           </m:r>
         </m:oMath>
@@ -356,8 +359,8 @@ cases:
       <mtext>&#xA0;<!--NO-BREAK SPACE-->Theorem &#xA0;<!--NO-BREAK SPACE-->1:</mtext>
     </math>
   expected:
-    asciimath: '"&#xa0;Theorem &#xa0;1:"'
-    latex: "\\text{&#xa0;Theorem &#xa0;1:}"
+    asciimath: '" Theorem  1:"'
+    latex: "\\text{ Theorem  1:}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mtext>&#xa0;Theorem &#xa0;1:</mtext>
@@ -407,8 +410,16 @@ cases:
       </mtext>
     </math>
   expected:
-    asciimath: '"&#xa;    Theorem&#xa;    1:&#xa;  "'
-    latex: "\\text{&#xa;    Theorem&#xa;    1:&#xa;  }"
+    asciimath: |-
+      "
+          Theorem
+          1:
+        "
+    latex: |-
+      \text{
+          Theorem
+          1:
+        }
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mtext>&#xa;    Theorem&#xa;    1:&#xa;  </mtext>
@@ -465,8 +476,8 @@ cases:
       <mtext> /* a comment */ </mtext>
     </math>
   expected:
-    asciimath: '" Theorem 1: " " &#x2009; " " &#x205f;&#x200a;&#x205f;&#x200a; " " /* a comment */ "'
-    latex: "\\text{ Theorem 1: } \\text{ &#x2009; } \\text{ &#x205f;&#x200a;&#x205f;&#x200a; } \\text{ /* a comment */ }"
+    asciimath: '" Theorem 1: " "   " "      " " /* a comment */ "'
+    latex: "\\text{ Theorem 1: } \\text{   } \\text{      } \\text{ /* a comment */ }"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mtext> Theorem 1: </mtext>

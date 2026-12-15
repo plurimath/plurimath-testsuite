@@ -2708,8 +2708,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: arg "P{funcapply}" (x + i &#x2062; y)
-    latex: arg \text{P[funcapply]} ( x + i &#x2062; y )
+    asciimath: arg "P{funcapply}" (x + i ⁢ y)
+    latex: arg \text{P[funcapply]} ( x + i ⁢ y )
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -2868,8 +2868,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: '&#x211b; "P{funcapply}" (x + i &#x2062; y)'
-    latex: "&#x211b; \\text{P[funcapply]} ( x + i &#x2062; y )"
+    asciimath: ℛ "P{funcapply}" (x + i ⁢ y)
+    latex: ℛ \text{P[funcapply]} ( x + i ⁢ y )
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3024,8 +3024,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: '"P{Im}" "P{funcapply}" (x + i &#x2062; y)'
-    latex: "\\Im \\text{P[funcapply]} ( x + i &#x2062; y )"
+    asciimath: '"P{Im}" "P{funcapply}" (x + i ⁢ y)'
+    latex: "\\Im \\text{P[funcapply]} ( x + i ⁢ y )"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3177,7 +3177,7 @@ cases:
     </math>
   expected:
     asciimath: lcm "P{funcapply}" (a b c)
-    latex: lcm{\text{P[funcapply]}} ( a b c )
+    latex: "\\operatorname{lcm}{\\text{P[funcapply]}} ( a b c )"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3750,8 +3750,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: grad "P{funcapply}" ((x y z) mapsto x &#x2062; y &#x2062; z)
-    latex: grad \text{P[funcapply]} ( ( x y z ) \mapsto x &#x2062; y &#x2062; z )
+    asciimath: grad "P{funcapply}" ((x y z) mapsto x ⁢ y ⁢ z)
+    latex: grad \text{P[funcapply]} ( ( x y z ) \mapsto x ⁢ y ⁢ z )
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>

@@ -308,13 +308,15 @@ cases:
         <m:oMath>
           <m:d>
             <m:dPr>
-              <w:rPr>
-                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
-              </w:rPr>
               <m:begChr m:val="|"/>
-              <m:endChr m:val="|"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val="|"/>
               <m:grow/>
+              <m:ctrlPr>
+                <w:rPr>
+                  <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                </w:rPr>
+              </m:ctrlPr>
             </m:dPr>
             <m:e>
               <m:r>

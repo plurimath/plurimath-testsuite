@@ -2,44 +2,40 @@
 # scripts/generate-corpus.rb; do not edit.
 # Each `payloads[].sha256` covers that whole payload file, header comments
 # included.
-# Serialization repair: number-formatting and number-formatting-notation
-# were re-emitted with CorpusGenerator.dump_yaml to quote numeric strings.
-# Oracle values and the original extraction identities are unchanged;
-# the payload sizes and hashes below include that repair. No oracle rerun.
 ---
 schema: plurimath-corpus/provenance/3
 committable: true
 warnings: []
 generator:
   path: scripts/generate-corpus.rb
-  sha256: 351209c1964a74f4d5e3b7d58c14492625b02a2a97c251da1ee2c87a5098f87b
+  sha256: 1bed6ae46f5ae55e1a53b59a4818f04ec7be5f68d312164a515ff038151da781
   repository:
-    commit: dbcef51772725f4e4b4040bb626a705a3da7c807
+    commit: 5d2b2427b56f37028ab23f97ccebe71acc1269aa
     clean: true
     dirty_paths: []
   inputs:
   - path: scripts/seeds/mathml.yaml
-    sha256: d2d68fb1f0b560d1529a6e7f70701e766d5bedefcb65ecc18b2cb82b3ed804b7
-    bytes: 118636
+    sha256: 7b4f5bbfa67364e4cb0cf074c577b3f884d90b0b938b107dfe6468dd811b1341
+    bytes: 118428
   - path: scripts/seeds/omml.yaml
-    sha256: fb0647fa360f1cf69d76c097da249a1d255730f8b3a976b906f2ca47880f00d5
-    bytes: 378909
+    sha256: c5c04462150461b38d54c7c8da578a60fef62ccc0edf3388260c0dc4c7332119
+    bytes: 378689
 oracle:
   gem: plurimath
-  version: 0.11.20
+  version: 0.12.17
   kind: git-checkout
-  commit: 1a3033d0881d6c6ba655ab3ce00e0dc3cccfe5b4
+  commit: c2c167d9d220135b247ae485fc33921520cd2ccc
   clean: true
   dirty_paths: []
 ruby:
   engine: ruby
-  version: 4.0.1
+  version: 4.0.7
 xml_engine: Plurimath::XmlEngine::OxEngine
 configuration: {}
 lockfile:
   path: Gemfile.lock
-  sha256: f96dc6cd975477125156e67e1e9254993dc0dd6dc4ce517dd60b42d711d2a906
-  resolved_gems: 86
+  sha256: 82e1ca1729300d17fb215b0113bb4006703778256d0a923ca69a36f114640749
+  resolved_gems: 94
   platforms:
   - aarch64-linux
   - aarch64-linux-gnu
@@ -50,43 +46,54 @@ lockfile:
   - arm-linux-musl
   - arm-linux-musleabihf
   - arm64-darwin
+  - powerpc64le-linux
+  - ppc64le-linux
+  - riscv64-linux-gnu
+  - ruby
+  - s390x-linux
+  - s390x-linux-musl
+  - x86-linux-gnu
+  - x86-linux-musl
   - x86_64-darwin
+  - x86_64-linux
   - x86_64-linux-gnu
   - x86_64-linux-musl
-  bundler: 4.0.3
+  bundler: 4.1.1
 direct_runtime:
-  amath: 0.2.1
-  bigdecimal: 4.1.3
+  amath: 0.2.6
+  bigdecimal: 4.1.4
   htmlentities: 4.4.2
   latexmath:
-    version: 1.0.0
+    version: 1.0.5
     platform: ruby
     source_kind: git
     source: https://github.com/plurimath/latexmath.git
-    revision: 372e377261c82e801ce755ebca7abfae1336ec39
-  lutaml-model: 0.8.176
-  mml: 2.4.8
-  omml: 0.2.12
+    revision: 68b13d318f3ebe66b95cbf37eb4c44b5a7a513c1
+  lutaml: 0.12.8
+  mml: 2.4.12
+  omml: 0.2.14
+  openmath: 0.2.2
   ostruct: 0.6.3
-  ox: 2.14.29
+  ox: 2.14.30
   parsanol:
-    version: 1.5.9
+    version: 1.8.6.0
     platform: x86_64-linux-musl
     source_kind: gem
     source: https://rubygems.org/
   parslet: 2.0.0
+  rhoella: 0.2.4
   thor: 1.5.0
-  umath: 0.2.4
+  umath: 0.2.7
   unitsml:
-    version: 0.6.14
+    version: 0.6.15
     platform: ruby
     source_kind: git
     source: https://github.com/unitsml/unitsml-ruby.git
-    revision: d64c95a478427b482f9bde2c4cbb626b111cb059
+    revision: b64639ef0566e15fb097c38042abfa85a776de7a
 payloads:
 - path: asciimath/colour.yaml
-  sha256: ec165d997b607445c4dd777354c6edb05ef6ed3a16e936c123f162a605b24f62
-  bytes: 7172
+  sha256: 2632ce2a1ff0e448e7cddb8b563fe4a09923e527c5a640e29c8323bb88d0503d
+  bytes: 7334
 - path: asciimath/fences.yaml
   sha256: 73398a174939190e8ec79e6c721b41b2328821fb47ac7613874c0d87399db808
   bytes: 19908
@@ -100,17 +107,17 @@ payloads:
   sha256: 9324c947b973a8160a680358e2c8aa641d0edef2db7060b5dd18998fb5bfa346
   bytes: 8439
 - path: asciimath/matrices.yaml
-  sha256: 5241d9df068f62938db54fa17d3a5f31c31fdc06e1061677aa3bc1d488913e18
+  sha256: 80524223c76ad33cc1d3cc9619de4b34f13e8705de3390e8acd9d8454834813a
   bytes: 10851
 - path: asciimath/mixed.yaml
-  sha256: b6d7f8d32a706928ed5a6c39ef3b08f0ac57d0a6392d2846e1a4571f736eaa92
-  bytes: 29687
+  sha256: 94e221e9692b6b1e040da056cd6e3590100f531772f28c4eb6e1b2ca9bd26a4c
+  bytes: 29691
 - path: asciimath/mod.yaml
   sha256: cf13b2ae774dc91cae2205fa24a091b539c419bc1f123b45590e9e76d2b1211f
   bytes: 9562
 - path: asciimath/nary.yaml
-  sha256: 8327cdf8c715bc5e6a0b3fe884b642b455637d65d6cce856c14e8e190bd1be31
-  bytes: 23560
+  sha256: c4f56341593bb398bcae272c903cb50d02c940ce0916de62864e7da5e09a25c3
+  bytes: 23572
 - path: asciimath/number-formatting-base.yaml
   sha256: '0962f6b6ffabccc9efb89c358fe6b6a47c8c9585d7a9c8313fa37568d1fb58ca'
   bytes: 46673
@@ -160,14 +167,14 @@ payloads:
   sha256: 3949747114171073a456f2cceb78adc89fb05908a725e4bac07ae78c1943f082
   bytes: 14610
 - path: asciimath/unary-functions.yaml
-  sha256: 1f786953079aa52b86d080113f42e0d04b30cdf54e4268c81ff2b4192c988a82
-  bytes: 22013
+  sha256: ae968f7d1c8e716377e9a36916a581ef4f2a710d0ecbd563efab2307a2b483dc
+  bytes: 22070
 - path: asciimath/unitsml-xml.yaml
   sha256: dbc4600082929383b21de05aaebce8506b15120f2a4ea5f5971d81439a1a1130
   bytes: 4679
 - path: asciimath/whitespace.yaml
-  sha256: 1c5a04209cc614981fe7c80415c3a7d7a59d1a03bc396f1223e58482fcaa443f
-  bytes: 13823
+  sha256: a1bf7fdc2cadd46af4af96a0344c48577f992c809104e0c355192757a8ac8de1
+  bytes: 13827
 - path: html/rejections.yaml
   sha256: '0991ae165fc37398cca28fa4259004af1a547d2782ab8e142aae8c6aaefd3d70'
   bytes: 6003
@@ -175,11 +182,11 @@ payloads:
   sha256: '0855b43258d328df0078564d1b5e724f4461587f6a3dc575495fcff7ea9d9d9c'
   bytes: 33959
 - path: latex/colour.yaml
-  sha256: 5cd84fb0687592311be783145fe04245b84dae93f95ad3e2e101c7fb652244e8
-  bytes: 9172
+  sha256: fe963952be845374e9fc088cbad92fe80d9570ae92d158a9d2787d1a49e510be
+  bytes: 9682
 - path: latex/fences.yaml
-  sha256: 3f8357b7c0204b8cfe754ef103717f0a62933462ba2a34d1b3dcc32ad550daab
-  bytes: 14101
+  sha256: aa1c456ec6649cd380836ede1c3adaee0ee580543ff0940c37bfadafda90eb9a
+  bytes: 14094
 - path: latex/fonts.yaml
   sha256: fb5a5b5aca8da1316646ab968e3e2c3bd820f12dbe66f7256d17bd1b13f7d8a5
   bytes: 24945
@@ -190,14 +197,14 @@ payloads:
   sha256: c138345cb155842ad0f1c31ffb6960840d5c33a11d5acd3b643b71c7a2793fd9
   bytes: 17740
 - path: latex/matrices.yaml
-  sha256: 010f0343195d0a89cd72596785804491eaa0e78eba8b5b101ed2bccefd513d49
+  sha256: 641675dd0afa16e8ac9b0bb7150c7d2fae18a80ae7c3417d080e51912d3f8c87
   bytes: 25810
 - path: latex/mod.yaml
   sha256: 9a94217e78d68047e21de40cfe580ce9b38688ea2099b190c3fbe4553ab6ac7b
   bytes: 14508
 - path: latex/nary.yaml
-  sha256: 729df8bbf2c64b5cae3fbcf5ea429fda01dc2669f6feed4cfab3253bdafc5915
-  bytes: 52434
+  sha256: d4ce0589c843c73ec59b3e10b51c0d60cf0621e32e46bb21c4c5c360016c132a
+  bytes: 52460
 - path: latex/numbers.yaml
   sha256: b7f16047dc9ef7e9696992ae564a26013ad9e10cd41d04d9ebb40bbc1e666218
   bytes: 11977
@@ -211,11 +218,11 @@ payloads:
   sha256: 57d5ab4d21631ea40ea692c44f0ad030dca35dfe77143978fd92dc2785ad6e96
   bytes: 22283
 - path: latex/quoted-text.yaml
-  sha256: 8893b424c42835c75f684e13828da90941ed93444f2d3d265aea4931359da0a0
-  bytes: 8552
+  sha256: c2babab6704d98c153d823888001b6280d42318aaf30b28a1b54c551f76b717e
+  bytes: 8770
 - path: latex/rejections.yaml
-  sha256: fd1ff7e0fc5e823028485bfa4eabac7e0c396bc0a620d686b77d7aba57dd3328
-  bytes: 3125
+  sha256: 386408f950181a42391778d17772cce2d05d4f7bfcc716782c690cd1e14aa080
+  bytes: 2836
 - path: latex/roots.yaml
   sha256: f271126b7c34764c97e41dde2ee5abd5ee42a82021e4f3503fb57912c183e9d8
   bytes: 21562
@@ -226,29 +233,26 @@ payloads:
   sha256: 3c3d70c725854b1f93f1e9c22b094a7433c22fc154d81cce38fbf0c015de1c16
   bytes: 25937
 - path: latex/whitespace.yaml
-  sha256: 33bc739fc4da0008faa995d7a4a43232b307906eb1987a2eb9f92d7b0f5c36e6
-  bytes: 15563
+  sha256: eeb621c0454ee5d6fc78cee0b3aeed78423bd4a359cb901c2ac0131ba67251ea
+  bytes: 17900
 - path: mathml/elementary-math.yaml
-  sha256: dcf8e3cca11e8bd51cc6457462bf6fbf47f90c62d133c0f5915f7b1ce629e809
-  bytes: 47182
-- path: mathml/enclose.yaml
-  sha256: f3ecd08875fd6801bba9199bf03f32102e3bcaa1cca20f63a1efc8961a95bf3d
-  bytes: 3680
+  sha256: a97f54088ebf5c21e61bd88181239d76e2060d70f0e783a4fe08e62770af8389
+  bytes: 40884
 - path: mathml/fences.yaml
-  sha256: 21f6b80630244cb893a0bfb65471f86ece61a0c83e756c9d08374c37bd025128
-  bytes: 157850
+  sha256: b669dbb0b1e6e75332f7d0870f8172c58703199d1fdc88a414ce0eeb0aa5e54b
+  bytes: 157804
 - path: mathml/fractions.yaml
-  sha256: 8b037f59428a4a6c31cf87eee59f154fb49971ec676ebcc1e8d3923d240cad3b
-  bytes: 67873
+  sha256: ea03fc3039c9b4a7ea9b0cbc9a08a6d0a2fba06d0a467cbe589c1c77aac7b00a
+  bytes: 62805
 - path: mathml/layout.yaml
-  sha256: b593415f339a12a3c8c408c597fcdc85567a68ba07b04d935a6e5467f438e8b1
-  bytes: 31676
+  sha256: b4c0964639baeabe0aeecee225e58f9046e50ea74c7611bef49871416ed150f9
+  bytes: 31838
 - path: mathml/over-under.yaml
-  sha256: d737f8820290f998318b5c96c31c5cbf865c40da7b7996b80afcf3e1a4c0d317
-  bytes: 186949
+  sha256: 6a67af0e4005536e4d0ba7d6383ea19c7c33ba03261da1919adb368df7ad5832
+  bytes: 187030
 - path: mathml/partial-render.yaml
-  sha256: ff5c7baf2149e861580cb62b6dc18b976b115a0c463145ff8d8bb91a500f17a5
-  bytes: 167739
+  sha256: 0577ce63f6047a67adfaa317f5393afd192cda79f65448fc58f905752bbabef9
+  bytes: 188307
 - path: mathml/rejections.yaml
   sha256: ed781cf968dc8caba7b5b3b591f63c66e18d5a993a792fba1ac94a95c69dff82
   bytes: 3476
@@ -256,29 +260,29 @@ payloads:
   sha256: acdd1733e35a804bbdbc7863711087172617350f041e60e0fcaa50b0f841d791
   bytes: 12190
 - path: mathml/scripts.yaml
-  sha256: 166e7685b9a3abfce0af9802044a22e4bc468ed328071e9fe08a43d887a3328e
-  bytes: 329288
+  sha256: 04cfd73e8a1468b796490b9cfc9a8a9841672d2beae0688d6c9b0ffec038ec5c
+  bytes: 324551
 - path: mathml/tables.yaml
-  sha256: 80a21eca2f815df3bb37c2d4b0e101d872aa18c8f329916d20500dc211e8f5b3
-  bytes: 75376
+  sha256: bf2cd5160be8a0c96e9b168358c6e5518820ac7616247c5ac1ebafb6ed519abb
+  bytes: 75288
 - path: mathml/text.yaml
-  sha256: 2e7b8327b2f8780275b5638d9b3dedd653c8ea242b2b9bbc18e2bd4140a0aac1
-  bytes: 28947
+  sha256: 9f5d1854e758eef1686d9ec3119069de01eed28c46b874a9bc6432f4baa4aabb
+  bytes: 28977
 - path: mathml/tokens.yaml
-  sha256: a4afee50db16c8bf232ef3be14989297e135fa77549a7285bb2c6b033a6c906e
-  bytes: 300549
+  sha256: 04e0881c3e103d32984fd3ba15a0dc311620022db860affde6eaa9ba8bbd2481
+  bytes: 300303
 - path: omml/accents.yaml
   sha256: 53631a101b74da9359807f392ff87acb892bafd4ddffd58c70840172a3fadfe4
   bytes: 24836
 - path: omml/boxes.yaml
-  sha256: '0803f1409fe35513f41a519afb4c912f45e4c84d3e736e32088482fb275ff797'
-  bytes: 10477
+  sha256: 680c95287746a89415cfda623282beb26dc04ef6d71aeec37da1d0221c6e0eef
+  bytes: 3034
 - path: omml/delimiters.yaml
   sha256: 7e0571ae918c22644a24f83bcefdf162d5f2aac53b82d60fda9716ffd2121546
   bytes: 120370
 - path: omml/equation-arrays.yaml
-  sha256: 2e7d4fac144e1eff284a18bfab584a44c5551bfa6cef8f46234e7628dcdba40b
-  bytes: 116412
+  sha256: ecfebb2a948c9e37f8324a0319e5aa72ba096b2dfeff3a4599ed72468cb727c6
+  bytes: 116415
 - path: omml/fractions.yaml
   sha256: 37e0c9cc03179e71ac6b64598a3e3fd150a92c93abf8bffff23f802c9d2b17cc
   bytes: 58444
@@ -289,17 +293,17 @@ payloads:
   sha256: 7001a8ab52d65f63fae75bec073457717cbd232e9fc36176a367ba186b0c8cf0
   bytes: 16426
 - path: omml/limits.yaml
-  sha256: b1f009951a4039f9f684e1f4619562c193e5b83cb38d3b63371cb05a5f4363f2
-  bytes: 228199
+  sha256: 987016c25d299d5b1d22e9b0b35d6115184b13c7035e8913c5b0f9581c3ff987
+  bytes: 228189
 - path: omml/matrices.yaml
-  sha256: 1c0fafdd1fe96a3969c02a22901256a7b70cda787972212cb59ca5ed9beb1447
+  sha256: 4db576b624f445e17449b39a5c0b96f300cfd4c21d708db70e0a24a653a21775
   bytes: 268714
 - path: omml/nary.yaml
-  sha256: a99f3d01de5da8f3f099229795f2e5ce84a026494ec0fc4aa8be5491723280b4
-  bytes: 96263
+  sha256: 3c5f8250a0e8301b8510bbf90ac5f7525813c2ab719e84827361b82851abb3ae
+  bytes: 96300
 - path: omml/partial-render.yaml
-  sha256: 24da5a2b51dd5545170f6dba9f4b1008265ce0480adda13b56766bbd7ba2d397
-  bytes: 333524
+  sha256: 07ac7006ffea38c84f1f704cae9a58fb879ed3cc5c81c9194f40fa333bea947c
+  bytes: 358151
 - path: omml/rejections.yaml
   sha256: 985e31c2c66b5bc7d2b6732ae21372670768809f107368acf58c5c0d94c1fcfb
   bytes: 2954
@@ -307,11 +311,11 @@ payloads:
   sha256: 78eeed13911282cde3c2be1f0060d0bc44286cceb5a02a063e33236963095509
   bytes: 30430
 - path: omml/runs.yaml
-  sha256: fb958fecd53a6ff2868043fa6e25cd4c0d660c1f80aec1d7c507d3fc4fdf20b4
-  bytes: 138348
+  sha256: d2dd8860d00cf7f3f4ad98c2e8761a526f3d6ea244ea37eb94a4a5e1eb56250e
+  bytes: 138338
 - path: omml/scripts.yaml
-  sha256: cf4aa3605fbf8162f3a749bee5e8d575c64c72e7dc24b2c33090b93a7c49bac7
-  bytes: 160621
+  sha256: 5a619e46b27740222224ed6f694d62e7415bffb95b535204bd83bbbee8ea5f99
+  bytes: 143840
 - path: unicode/fences.yaml
   sha256: 82bbdd6d0671250edada1fe0307423826f94eb7d930687d5f397c5aa60de2f08
   bytes: 14096
@@ -322,8 +326,8 @@ payloads:
   sha256: 9d5b5168b2b7f70daf0049c3e5710e6dd5d0cebf8e7168d92007c455eb611f95
   bytes: 15247
 - path: unicode/rejections.yaml
-  sha256: 406b178dc37b4a4011090327e26c95936493f837404252b03259fe765402f85a
-  bytes: 7642
+  sha256: 0fc9b3ea9865b577ca2972bab2751aa860bbbf1bbad76d5ade3b5c4512688058
+  bytes: 7643
 - path: unicode/symbols.yaml
   sha256: 4ace7b75a929582e7d7bdcfbfc9361d48ed1cf2d5ac0191f09bae9d03c710666
   bytes: 8727

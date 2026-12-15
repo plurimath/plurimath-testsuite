@@ -75,11 +75,6 @@ cases:
         <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
           <m:oMath>
             <m:sPre>
-              <m:e>
-                <m:r>
-                  <m:t>2</m:t>
-                </m:r>
-              </m:e>
               <m:sub>
                 <m:r>
                   <m:t>3</m:t>
@@ -90,6 +85,11 @@ cases:
                   <m:t>1</m:t>
                 </m:r>
               </m:sup>
+              <m:e>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:e>
             </m:sPre>
           </m:oMath>
         </m:oMathPara>
@@ -242,8 +242,8 @@ cases:
             <m:nary>
               <m:naryPr>
                 <m:limLoc m:val="undOvr"/>
-                <m:subHide m:val="1"/>
-                <m:supHide m:val="1"/>
+                <m:subHide m:val="on"/>
+                <m:supHide m:val="on"/>
                 <m:ctrlPr>
                   <w:rPr>
                     <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
@@ -800,8 +800,8 @@ cases:
               <m:naryPr>
                 <m:chr m:val="∬"/>
                 <m:limLoc m:val="undOvr"/>
-                <m:subHide m:val="1"/>
-                <m:supHide m:val="1"/>
+                <m:subHide m:val="on"/>
+                <m:supHide m:val="on"/>
                 <m:ctrlPr>
                   <w:rPr>
                     <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
@@ -1367,8 +1367,8 @@ cases:
               <m:naryPr>
                 <m:chr m:val="∭"/>
                 <m:limLoc m:val="undOvr"/>
-                <m:subHide m:val="1"/>
-                <m:supHide m:val="1"/>
+                <m:subHide m:val="on"/>
+                <m:supHide m:val="on"/>
                 <m:ctrlPr>
                   <w:rPr>
                     <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
@@ -1934,8 +1934,8 @@ cases:
               <m:naryPr>
                 <m:chr m:val="∯"/>
                 <m:limLoc m:val="undOvr"/>
-                <m:subHide m:val="1"/>
-                <m:supHide m:val="1"/>
+                <m:subHide m:val="on"/>
+                <m:supHide m:val="on"/>
                 <m:ctrlPr>
                   <w:rPr>
                     <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
@@ -2501,8 +2501,8 @@ cases:
               <m:naryPr>
                 <m:chr m:val="∰"/>
                 <m:limLoc m:val="undOvr"/>
-                <m:subHide m:val="1"/>
-                <m:supHide m:val="1"/>
+                <m:subHide m:val="on"/>
+                <m:supHide m:val="on"/>
                 <m:ctrlPr>
                   <w:rPr>
                     <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
@@ -3640,7 +3640,7 @@ cases:
               <m:naryPr>
                 <m:chr m:val="⋁"/>
                 <m:limLoc m:val="undOvr"/>
-                <m:supHide m:val="1"/>
+                <m:supHide m:val="on"/>
                 <m:ctrlPr>
                   <w:rPr>
                     <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
@@ -6147,9 +6147,9 @@ cases:
     </m:oMathPara>
   expected:
     asciimath:
-      output: overset("c")(&#x303;)
+      output: overset("c")(̃)
     latex:
-      output: "\\overset{\\text{c}}{&#x303;}"
+      output: "\\overset{\\text{c}}{̃}"
     mathml:
       output: |
         <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
@@ -6286,9 +6286,9 @@ cases:
     </m:oMathPara>
   expected:
     asciimath:
-      output: overset("c")(&#x33f;)
+      output: overset("c")(̿)
     latex:
-      output: "\\overset{\\text{c}}{&#x33f;}"
+      output: "\\overset{\\text{c}}{̿}"
     mathml:
       output: |
         <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
@@ -6371,3 +6371,535 @@ cases:
             class: Math::Symbols::Symbol
             fields:
               value: "&#x33f;"
+- id: omml-partial-032
+  input: |
+    <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+      <m:oMath>
+        <m:borderBox>
+          <m:borderBoxPr>
+            <m:hideTop m:val="on"/>
+            <m:hideBot m:val="on"/>
+            <m:hideLeft m:val="on"/>
+            <m:hideRight m:val="on"/>
+          </m:borderBoxPr>
+          <m:e>
+            <m:r>
+              <m:t>ax+b</m:t>
+            </m:r>
+          </m:e>
+        </m:borderBox>
+      </m:oMath>
+    </m:oMathPara>
+  input_format: omml
+  preprocessed: |
+    <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+      <m:oMath>
+        <m:borderBox>
+          <m:borderBoxPr>
+            <m:hideTop m:val="on"/>
+            <m:hideBot m:val="on"/>
+            <m:hideLeft m:val="on"/>
+            <m:hideRight m:val="on"/>
+          </m:borderBoxPr>
+          <m:e>
+            <m:r>
+              <m:t>ax+b</m:t>
+            </m:r>
+          </m:e>
+        </m:borderBox>
+      </m:oMath>
+    </m:oMathPara>
+  expected:
+    asciimath:
+      error:
+        category: parse_error
+    latex:
+      error:
+        category: parse_error
+    mathml:
+      output: |
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
+          <menclose notation="longdiv">
+            <mtext>ax+b</mtext>
+          </menclose>
+        </math>
+    unicodemath:
+      output: ⟌("ax+b")
+    omml:
+      output: |
+        <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+          <m:oMath>
+            <m:borderBox>
+              <m:borderBoxPr>
+                <m:hideTop m:val="on"/>
+                <m:hideBot m:val="on"/>
+                <m:hideLeft m:val="on"/>
+                <m:hideRight m:val="on"/>
+              </m:borderBoxPr>
+              <m:e>
+                <m:r>
+                  <m:t>ax+b</m:t>
+                </m:r>
+              </m:e>
+            </m:borderBox>
+          </m:oMath>
+        </m:oMathPara>
+    html:
+      output: <menclose notation="longdiv">ax+b</menclose>
+  parse_tree:
+  model:
+    class: Math::Formula
+    fields:
+      displaystyle: true
+      input_string: |
+        <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+          <m:oMath>
+            <m:borderBox>
+              <m:borderBoxPr>
+                <m:hideTop m:val="on"/>
+                <m:hideBot m:val="on"/>
+                <m:hideLeft m:val="on"/>
+                <m:hideRight m:val="on"/>
+              </m:borderBoxPr>
+              <m:e>
+                <m:r>
+                  <m:t>ax+b</m:t>
+                </m:r>
+              </m:e>
+            </m:borderBox>
+          </m:oMath>
+        </m:oMathPara>
+      left_right_wrapper: true
+      value:
+      - class: Math::Function::Menclose
+        fields:
+          parameter_one: longdiv
+          parameter_two:
+            class: Math::Function::Text
+            fields:
+              lang: omml
+              parameter_one: ax+b
+- id: omml-partial-033
+  input: |
+    <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+      <m:oMath>
+        <m:borderBox>
+          <m:borderBoxPr>
+            <m:hideTop m:val="on"/>
+            <m:hideBot m:val="on"/>
+            <m:hideLeft m:val="on"/>
+            <m:hideRight m:val="on"/>
+          </m:borderBoxPr>
+          <m:e>
+            <m:sSup>
+              <m:sSupPr>
+                <m:ctrlPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:i/>
+                  </w:rPr>
+                </m:ctrlPr>
+              </m:sSupPr>
+              <m:e>
+                <m:r>
+                  <m:t>a</m:t>
+                </m:r>
+              </m:e>
+              <m:sup>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:sup>
+            </m:sSup>
+            <m:r>
+              <m:t>=</m:t>
+            </m:r>
+            <m:sSup>
+              <m:sSupPr>
+                <m:ctrlPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:i/>
+                  </w:rPr>
+                </m:ctrlPr>
+              </m:sSupPr>
+              <m:e>
+                <m:r>
+                  <m:t>b</m:t>
+                </m:r>
+              </m:e>
+              <m:sup>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:sup>
+            </m:sSup>
+            <m:r>
+              <m:t>+</m:t>
+            </m:r>
+            <m:sSup>
+              <m:sSupPr>
+                <m:ctrlPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:i/>
+                  </w:rPr>
+                </m:ctrlPr>
+              </m:sSupPr>
+              <m:e>
+                <m:r>
+                  <m:t>c</m:t>
+                </m:r>
+              </m:e>
+              <m:sup>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:sup>
+            </m:sSup>
+          </m:e>
+        </m:borderBox>
+      </m:oMath>
+    </m:oMathPara>
+  input_format: omml
+  preprocessed: |
+    <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+      <m:oMath>
+        <m:borderBox>
+          <m:borderBoxPr>
+            <m:hideTop m:val="on"/>
+            <m:hideBot m:val="on"/>
+            <m:hideLeft m:val="on"/>
+            <m:hideRight m:val="on"/>
+          </m:borderBoxPr>
+          <m:e>
+            <m:sSup>
+              <m:sSupPr>
+                <m:ctrlPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:i/>
+                  </w:rPr>
+                </m:ctrlPr>
+              </m:sSupPr>
+              <m:e>
+                <m:r>
+                  <m:t>a</m:t>
+                </m:r>
+              </m:e>
+              <m:sup>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:sup>
+            </m:sSup>
+            <m:r>
+              <m:t>=</m:t>
+            </m:r>
+            <m:sSup>
+              <m:sSupPr>
+                <m:ctrlPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:i/>
+                  </w:rPr>
+                </m:ctrlPr>
+              </m:sSupPr>
+              <m:e>
+                <m:r>
+                  <m:t>b</m:t>
+                </m:r>
+              </m:e>
+              <m:sup>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:sup>
+            </m:sSup>
+            <m:r>
+              <m:t>+</m:t>
+            </m:r>
+            <m:sSup>
+              <m:sSupPr>
+                <m:ctrlPr>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:i/>
+                  </w:rPr>
+                </m:ctrlPr>
+              </m:sSupPr>
+              <m:e>
+                <m:r>
+                  <m:t>c</m:t>
+                </m:r>
+              </m:e>
+              <m:sup>
+                <m:r>
+                  <m:t>2</m:t>
+                </m:r>
+              </m:sup>
+            </m:sSup>
+          </m:e>
+        </m:borderBox>
+      </m:oMath>
+    </m:oMathPara>
+  expected:
+    asciimath:
+      error:
+        category: parse_error
+    latex:
+      error:
+        category: parse_error
+    mathml:
+      output: |
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
+          <menclose notation="longdiv">
+            <mrow>
+              <msup>
+                <mtext>a</mtext>
+                <mn>2</mn>
+              </msup>
+              <mo>=</mo>
+              <msup>
+                <mtext>b</mtext>
+                <mn>2</mn>
+              </msup>
+              <mo>+</mo>
+              <msup>
+                <mtext>c</mtext>
+                <mn>2</mn>
+              </msup>
+            </mrow>
+          </menclose>
+        </math>
+    unicodemath:
+      output: ⟌("a"^(2) = "b"^(2) + "c"^(2))
+    omml:
+      output: |
+        <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+          <m:oMath>
+            <m:borderBox>
+              <m:borderBoxPr>
+                <m:hideTop m:val="on"/>
+                <m:hideBot m:val="on"/>
+                <m:hideLeft m:val="on"/>
+                <m:hideRight m:val="on"/>
+              </m:borderBoxPr>
+              <m:e>
+                <m:sSup>
+                  <m:sSupPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:i/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSupPr>
+                  <m:e>
+                    <m:r>
+                      <m:t>a</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sup>
+                    <m:r>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sup>
+                </m:sSup>
+                <m:r>
+                  <m:t>=</m:t>
+                </m:r>
+                <m:sSup>
+                  <m:sSupPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:i/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSupPr>
+                  <m:e>
+                    <m:r>
+                      <m:t>b</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sup>
+                    <m:r>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sup>
+                </m:sSup>
+                <m:r>
+                  <m:t>+</m:t>
+                </m:r>
+                <m:sSup>
+                  <m:sSupPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:i/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSupPr>
+                  <m:e>
+                    <m:r>
+                      <m:t>c</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sup>
+                    <m:r>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sup>
+                </m:sSup>
+              </m:e>
+            </m:borderBox>
+          </m:oMath>
+        </m:oMathPara>
+    html:
+      output: <menclose notation="longdiv"><i>a</i><sup>2</sup> = <i>b</i><sup>2</sup> &#x2b; <i>c</i><sup>2</sup></menclose>
+  parse_tree:
+  model:
+    class: Math::Formula
+    fields:
+      displaystyle: true
+      input_string: |
+        <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape">
+          <m:oMath>
+            <m:borderBox>
+              <m:borderBoxPr>
+                <m:hideTop m:val="on"/>
+                <m:hideBot m:val="on"/>
+                <m:hideLeft m:val="on"/>
+                <m:hideRight m:val="on"/>
+              </m:borderBoxPr>
+              <m:e>
+                <m:sSup>
+                  <m:sSupPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:i/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSupPr>
+                  <m:e>
+                    <m:r>
+                      <m:t>a</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sup>
+                    <m:r>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sup>
+                </m:sSup>
+                <m:r>
+                  <m:t>=</m:t>
+                </m:r>
+                <m:sSup>
+                  <m:sSupPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:i/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSupPr>
+                  <m:e>
+                    <m:r>
+                      <m:t>b</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sup>
+                    <m:r>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sup>
+                </m:sSup>
+                <m:r>
+                  <m:t>+</m:t>
+                </m:r>
+                <m:sSup>
+                  <m:sSupPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:i/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSupPr>
+                  <m:e>
+                    <m:r>
+                      <m:t>c</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sup>
+                    <m:r>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sup>
+                </m:sSup>
+              </m:e>
+            </m:borderBox>
+          </m:oMath>
+        </m:oMathPara>
+      left_right_wrapper: true
+      value:
+      - class: Math::Function::Menclose
+        fields:
+          parameter_one: longdiv
+          parameter_two:
+            class: Math::Formula
+            fields:
+              displaystyle: true
+              left_right_wrapper: true
+              value:
+              - class: Math::Function::Power
+                fields:
+                  parameter_one:
+                    class: Math::Function::Text
+                    fields:
+                      lang: omml
+                      parameter_one: a
+                  parameter_two:
+                    class: Math::Number
+                    fields:
+                      base:
+                      mini_sub_sized: false
+                      mini_sup_sized: false
+                      value: '2'
+              - class: Math::Symbols::Equal
+                fields:
+                  value:
+              - class: Math::Function::Power
+                fields:
+                  parameter_one:
+                    class: Math::Function::Text
+                    fields:
+                      lang: omml
+                      parameter_one: b
+                  parameter_two:
+                    class: Math::Number
+                    fields:
+                      base:
+                      mini_sub_sized: false
+                      mini_sup_sized: false
+                      value: '2'
+              - class: Math::Symbols::Plus
+                fields:
+                  value:
+              - class: Math::Function::Power
+                fields:
+                  parameter_one:
+                    class: Math::Function::Text
+                    fields:
+                      lang: omml
+                      parameter_one: c
+                  parameter_two:
+                    class: Math::Number
+                    fields:
+                      base:
+                      mini_sub_sized: false
+                      mini_sup_sized: false
+                      value: '2'

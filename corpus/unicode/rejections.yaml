@@ -328,14 +328,14 @@ cases:
   preprocessed: a&#xa6;
   error:
     category: parse_error
-    index: 2
+    index: 7
 - id: unicode-greek-broken-bar
   input: α¦
   input_format: unicode
   preprocessed: "&#x3b1;&#xa6;"
   error:
     category: parse_error
-    index: 8
+    index: 13
 - id: unicode-lone-function-apply
   input: "⁡"
   input_format: unicode

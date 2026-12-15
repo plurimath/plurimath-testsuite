@@ -107,8 +107,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -194,8 +194,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -300,8 +300,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -436,8 +436,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -597,8 +597,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -1070,8 +1070,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -1289,8 +1289,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∏"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="1"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="on"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -1549,8 +1549,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -1560,6 +1560,9 @@ cases:
                 <m:t>=</m:t>
               </m:r>
               <m:r>
+                <w:rPr>
+                  <w:color w:val="0000FF"/>
+                </w:rPr>
                 <m:t>&#x2260;</m:t>
               </m:r>
             </m:sub>
@@ -1680,8 +1683,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -1837,8 +1840,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -2341,8 +2344,8 @@ cases:
       </mstyle>
     </math>
   expected:
-    asciimath: ii(T)_(90) / rm(K) = ii(A)_(0) + sum_(i = 1)^(9) ii(A)_(i) [(ln (p / rm(Pa)) &#x2014; ii(B)) / ii(C)]^(i) .
-    latex: "\\mathit{T}_{90} / \\mathrm{K} = \\mathit{A}_{0} + \\sum_{i = 1}^{9} \\mathit{A}_{i} [ ( \\ln{} ( p / \\mathrm{Pa} ) &#x2014; \\mathit{B} ) / \\mathit{C} ]^{i} ."
+    asciimath: ii(T)_(90) / rm(K) = ii(A)_(0) + sum_(i = 1)^(9) ii(A)_(i) [(ln (p / rm(Pa)) — ii(B)) / ii(C)]^(i) .
+    latex: "\\mathit{T}_{90} / \\mathrm{K} = \\mathit{A}_{0} + \\sum_{i = 1}^{9} \\mathit{A}_{i} [ ( \\ln{} ( p / \\mathrm{Pa} ) — \\mathit{B} ) / \\mathit{C} ]^{i} ."
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <msub>
@@ -2490,8 +2493,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -3403,8 +3406,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: ubrace( x  +  y  +  z ) "&#xa0;versus&#xa0;" ubrace( x  +  y  +  z )
-    latex: "\\underbrace{ x  +  y  +  z } \\text{&#xa0;versus&#xa0;} \\underbrace{ x  +  y  +  z }"
+    asciimath: ubrace( x  +  y  +  z ) " versus " ubrace( x  +  y  +  z )
+    latex: "\\underbrace{ x  +  y  +  z } \\text{ versus } \\underbrace{ x  +  y  +  z }"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3629,8 +3632,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: hat( x ) "&#xa0;versus&#xa0;" hat( x )
-    latex: "\\hat{ x } \\text{&#xa0;versus&#xa0;} \\hat{ x }"
+    asciimath: hat( x ) " versus " hat( x )
+    latex: "\\hat{ x } \\text{ versus } \\hat{ x }"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -3788,8 +3791,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: obrace( x  +  y  +  z ) "&#xa0;versus&#xa0;" obrace( x  +  y  +  z )
-    latex: "\\overbrace{ x  +  y  +  z } \\text{&#xa0;versus&#xa0;} \\overbrace{ x  +  y  +  z }"
+    asciimath: obrace( x  +  y  +  z ) " versus " obrace( x  +  y  +  z )
+    latex: "\\overbrace{ x  +  y  +  z } \\text{ versus } \\overbrace{ x  +  y  +  z }"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -4022,8 +4025,8 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: overset(oo)(int_( 0 )) "&#xa0;versus&#xa0;" int_( 0 )^(oo)
-    latex: "\\overset{\\infty}{ \\left ( \\int_{ 0 } \\right ) } \\text{&#xa0;versus&#xa0;} \\int_{ 0 }^{\\infty}"
+    asciimath: overset(oo)(int_( 0 )) " versus " int_( 0 )^(oo)
+    latex: "\\overset{\\infty}{ \\left ( \\int_{ 0 } \\right ) } \\text{ versus } \\int_{ 0 }^{\\infty}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -4061,8 +4064,8 @@ cases:
                 <m:naryPr>
                   <m:chr m:val="∫"/>
                   <m:limLoc m:val="subSup"/>
-                  <m:subHide m:val="0"/>
-                  <m:supHide m:val="1"/>
+                  <m:subHide m:val="off"/>
+                  <m:supHide m:val="on"/>
                 </m:naryPr>
                 <m:sub>
                   <m:r>
@@ -4097,8 +4100,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∫"/>
               <m:limLoc m:val="subSup"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -4218,8 +4221,13 @@ cases:
       </mrow>
     </math>
   expected:
-    asciimath: underset( X  in  D )(&#xa;      Op&#xa;      ) "P{funcapply}" (&#xa;      Expression-in-X&#xa;      )
-    latex: "\\underset{ \\left (  X  \\in  D  \\right ) }{&#xa;      Op&#xa;      } \\text{P[funcapply]} ( &#xa;      Expression-in-X&#xa;       )"
+    asciimath: |-
+      underset( X  in  D )(
+            Op
+            ) "P{funcapply}" (
+            Expression-in-X
+            )
+    latex: "\\underset{ \\left (  X  \\in  D  \\right ) }{\n      Op\n      } \\text{P[funcapply]} ( \n      Expression-in-X\n       )"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mrow>
@@ -4392,8 +4400,8 @@ cases:
       </mover>
     </math>
   expected:
-    asciimath: bar(x + ⅈ &#x2062; y)
-    latex: "\\overline{x + ⅈ &#x2062; y}"
+    asciimath: bar(x + ⅈ ⁢ y)
+    latex: "\\overline{x + ⅈ ⁢ y}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mover>
@@ -4573,8 +4581,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -4767,8 +4775,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="1"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="on"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -4925,8 +4933,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="1"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="on"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -5053,8 +5061,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∏"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="0"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="off"/>
             </m:naryPr>
             <m:sub>
               <m:r>
@@ -5247,8 +5255,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∏"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="1"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="on"/>
             </m:naryPr>
             <m:sub>
               <m:r>

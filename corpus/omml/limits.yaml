@@ -3865,8 +3865,8 @@ cases:
       </m:oMath>
     </m:oMathPara>
   expected:
-    asciimath: overset(&#x20d0;)("e")
-    latex: "\\overset{&#x20d0;}{\\text{e}}"
+    asciimath: overset(⃐)("e")
+    latex: "\\overset{⃐}{\\text{e}}"
     mathml: |
       <math xmlns="http://www.w3.org/1998/Math/MathML" display="block" displaystyle="true">
         <mover>

@@ -165,8 +165,8 @@ cases:
             <m:naryPr>
               <m:chr m:val="∑"/>
               <m:limLoc m:val="undOvr"/>
-              <m:subHide m:val="0"/>
-              <m:supHide m:val="1"/>
+              <m:subHide m:val="off"/>
+              <m:supHide m:val="on"/>
             </m:naryPr>
             <m:sub>
               <m:eqArr>
@@ -436,8 +436,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="{"/>
-              <m:endChr m:val=")"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val=")"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -659,8 +659,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="{"/>
-              <m:endChr m:val=")"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val=")"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -947,8 +947,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="{"/>
-              <m:endChr m:val=")"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val=")"/>
               <m:grow/>
             </m:dPr>
             <m:e>
@@ -1994,8 +1994,8 @@ cases:
           <m:d>
             <m:dPr>
               <m:begChr m:val="{"/>
-              <m:endChr m:val=")"/>
               <m:sepChr m:val=""/>
+              <m:endChr m:val=")"/>
               <m:grow/>
             </m:dPr>
             <m:e>
