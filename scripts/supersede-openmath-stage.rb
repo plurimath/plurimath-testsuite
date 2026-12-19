@@ -66,7 +66,7 @@ def split_row_id(id)
 end
 
 def revision_id(id, ordinal)
-  id.sub(SUFFIX, "-r#{ordinal}\\1")
+  id.sub(SUFFIX, "-r#{ordinal}.\\1")
 end
 
 # The latest answer of every row in the previous generation: the highest
