@@ -28,3 +28,15 @@ entries:
     gem (binding table v4, OMFOREIGN capture) — the changed groups (evaluation-closed-examples,
     evaluation-fmp-instances, roundtrip-altenc, roundtrip-om3-draft-cds) gain -r2
     rows at openmath 8fe912c; every other payload copies byte for byte.'
+- generation: 3
+  path: stages/openmath/generations/000003
+  snapshot_digest: sha256:ccd70fd9023c58d04b9c86777fa0148ac07b70d50de28cc008a66dfc3e5ab930
+  payloads: 48
+  rows: 1887
+  producer_kinds:
+  - stage-gem
+  change: extend
+  rationale: 'Generation 3: supersession of generation 2 — the lutaml-model first-class
+    complement preserves unmodeled CD children (CDComment) in the serialized CD document
+    — the changed groups (cd-loading) gain revision rows at openmath 0b2bf43; every
+    other payload copies byte for byte.'
