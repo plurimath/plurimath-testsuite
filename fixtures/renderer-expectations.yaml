@@ -259486,7 +259486,7 @@
         "id": "local:latex:5506"
         "value":
           "kind": "literal"
-          "value": "1 \\mathrm{&#xb0;K} + 1 \\mathrm{\\prime} + \\mathit{\\theta} = s / r \\mathrm{rad} + 10^{12} \\mathrm{Hz}"
+          "value": "1 \\mathrm{K} + 1 \\mathrm{\\prime} + \\mathit{\\theta} = s / r \\mathrm{rad} + 10^{12} \\mathrm{Hz}"
     - "kind": "build"
       "save": "v2"
       "recipe":
@@ -259494,7 +259494,7 @@
         "id": "local:asciimath:5507"
         "value":
           "kind": "literal"
-          "value": "1 rm(&#xb0;K) + 1 rm(prime) + ii(theta) = s // r rm(rad) + 10^(12) rm(Hz)"
+          "value": "1 rm(K) + 1 rm(prime) + ii(theta) = s // r rm(rad) + 10^(12) rm(Hz)"
     - "kind": "build"
       "save": "v3"
       "recipe":
@@ -259502,7 +259502,7 @@
         "id": "local:mathml:5508"
         "value":
           "kind": "literal"
-          "value": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>1</mn>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mi>&#xb0;K</mi>\n    </mrow>\n  </mrow>\n  <mo>+</mo>\n  <mn>1</mn>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mo>&#x2032;</mo>\n    </mrow>\n  </mrow>\n  <mo>+</mo>\n  <mrow mathvariant=\"italic\">\n    <mi>&#x3b8;</mi>\n  </mrow>\n  <mo>=</mo>\n  <mi>s</mi>\n  <mo>/</mo>\n  <mi>r</mi>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mi>rad</mi>\n    </mrow>\n  </mrow>\n  <mo>+</mo>\n  <msup>\n    <mn>10</mn>\n    <mn>12</mn>\n  </msup>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mi>Hz</mi>\n    </mrow>\n  </mrow>\n</math>\n"
+          "value": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>1</mn>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mi>K</mi>\n    </mrow>\n  </mrow>\n  <mo>+</mo>\n  <mn>1</mn>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mo>&#x2032;</mo>\n    </mrow>\n  </mrow>\n  <mo>+</mo>\n  <mrow mathvariant=\"italic\">\n    <mi>&#x3b8;</mi>\n  </mrow>\n  <mo>=</mo>\n  <mi>s</mi>\n  <mo>/</mo>\n  <mi>r</mi>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mi>rad</mi>\n    </mrow>\n  </mrow>\n  <mo>+</mo>\n  <msup>\n    <mn>10</mn>\n    <mn>12</mn>\n  </msup>\n  <mo rspace=\"0.2778em\">&#x2062;</mo>\n  <mrow>\n    <mrow mathvariant=\"normal\">\n      <mi>Hz</mi>\n    </mrow>\n  </mrow>\n</math>\n"
     - "kind": "build"
       "save": "v4"
       "recipe":
@@ -259510,7 +259510,7 @@
         "id": "let:string"
         "value":
           "kind": "literal"
-          "value": "1 \"unitsml(degK)\" + 1 \"unitsml(prime)\" + ii(theta) = s//r \"unitsml(rad)\" + 10^(12) \"unitsml(Hz)\""
+          "value": "1 \"unitsml(K)\" + 1 \"unitsml(prime)\" + ii(theta) = s//r \"unitsml(rad)\" + 10^(12) \"unitsml(Hz)\""
     - "kind": "decode"
       "save": "v5"
       "source": "v4"
