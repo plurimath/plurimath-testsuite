@@ -380,7 +380,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-mathml-mathml-820-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "refusals": [
         {

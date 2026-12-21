@@ -276,7 +276,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-658-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -290,7 +290,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-668-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -304,7 +304,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-698-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -318,7 +318,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-1728-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -332,7 +332,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-1738-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -346,7 +346,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-1748-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -360,7 +360,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-1768-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -374,7 +374,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "formula-omml-1858-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -388,7 +388,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-7723-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -402,7 +402,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-1629-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -416,7 +416,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-2426-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -430,7 +430,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-4288-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -444,7 +444,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-5226-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -458,7 +458,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-omml-line_breaks-line_breaks-130-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {

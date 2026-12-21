@@ -539,7 +539,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-5475-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -557,7 +557,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-5500-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -575,7 +575,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-5653-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -593,7 +593,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-5682-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -611,7 +611,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-6529-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -629,7 +629,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-latex-latex-2618-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -647,7 +647,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math-symbols-symbol-symbol-59-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {

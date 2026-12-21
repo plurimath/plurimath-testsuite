@@ -102,7 +102,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-asciimath-asciimath-8025-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -116,7 +116,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-pretty-mathml-396",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "refusals": [
         {
@@ -138,7 +138,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-2578-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -152,7 +152,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-3453-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -166,7 +166,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-math_zone-math_zone-4491-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
@@ -180,7 +180,7 @@
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
         "id": "renderer-omml-line_breaks-line_breaks-537-1",
-        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
       },
       "renderer_assertions": [
         {
