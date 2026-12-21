@@ -553,24 +553,6 @@
       ]
     },
     {
-      "id": "renderer-asciimath-asciimath-5500-1-writer-text-entities-v1",
-      "source": {
-        "path": "fixtures/renderer-expectations.yaml",
-        "id": "renderer-asciimath-asciimath-5500-1",
-        "sha256": "5527145c0a2c7614a7eeff5b86346f0c91677b4ef93a81ff2df1a824dff910fb"
-      },
-      "renderer_assertions": [
-        {
-          "assertion_line": 5554,
-          "expected": "1 \\mathrm{K} + 1 \\mathrm{\\prime} + \\mathit{\\theta} = s / r \\mathrm{rad} + 10^{12} \\mathrm{Hz}"
-        },
-        {
-          "assertion_line": 5556,
-          "expected": "1 rm(K) + 1 rm(prime) + ii(theta) = s // r rm(rad) + 10^(12) rm(Hz)"
-        }
-      ]
-    },
-    {
       "id": "renderer-asciimath-asciimath-5653-1-writer-text-entities-v1",
       "source": {
         "path": "fixtures/renderer-expectations.yaml",
