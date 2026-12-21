@@ -562,11 +562,11 @@
       "renderer_assertions": [
         {
           "assertion_line": 5554,
-          "expected": "1 \\mathrm{°K} + 1 \\mathrm{\\prime} + \\mathit{\\theta} = s / r \\mathrm{rad} + 10^{12} \\mathrm{Hz}"
+          "expected": "1 \\mathrm{K} + 1 \\mathrm{\\prime} + \\mathit{\\theta} = s / r \\mathrm{rad} + 10^{12} \\mathrm{Hz}"
         },
         {
           "assertion_line": 5556,
-          "expected": "1 rm(°K) + 1 rm(prime) + ii(theta) = s // r rm(rad) + 10^(12) rm(Hz)"
+          "expected": "1 rm(K) + 1 rm(prime) + ii(theta) = s // r rm(rad) + 10^(12) rm(Hz)"
         }
       ]
     },
