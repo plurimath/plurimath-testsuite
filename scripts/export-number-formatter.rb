@@ -1,11 +1,13 @@
 # frozen_string_literal: true
 
 # Exports the number formatter's single source of truth for every Plurimath
-# engine: the option vocabulary (Formatter::Standard::DEFAULT_OPTIONS), the
-# number authorities, every supported locale's resolved CLDR number config,
-# and a case table with the expected strings the Ruby oracle produces. The
-# Rust, TypeScript and Python engines derive their tables from this file and
-# replay its cases byte-for-byte (plurimath#664).
+# engine: the option schema (Formatter::OptionSchema: names, types, defaults,
+# validation; plurimath#747), the option vocabulary
+# (Formatter::Standard::DEFAULT_OPTIONS), the number authorities, every
+# supported locale's resolved CLDR number config, and a case table with the
+# expected strings the Ruby oracle produces. The Rust, TypeScript and Python
+# engines derive their tables from this file and replay its cases
+# byte-for-byte (plurimath#664).
 #
 # Run it with the oracle's bundle, from any directory:
 #
@@ -357,6 +359,7 @@ module NumberFormatterExport
       "schema" => SCHEMA,
       "provenance" => provenance(gem_dir),
       "default_options" => deep_stringify(Plurimath::Formatter::Standard::DEFAULT_OPTIONS),
+      "option_schema" => Plurimath::Formatter::OptionSchema.export,
       "authorities" => authorities,
       "locales" => locales,
       "cases" => CASES.map { |kase| export_case(kase) },
