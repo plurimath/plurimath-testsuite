@@ -195,10 +195,12 @@ producers[producer_name] = producer(
 )
 changed.each do |name, doc, by_ordinal|
   by_ordinal.each do |ordinal, supers|
+    base_name = name.sub(/-r\d+\.yaml\z/, ".yaml")
+    group = doc["group"].sub(/-r\d+\z/, "")
     payload = {
       "schema" => doc["schema"],
-      "group" => "#{doc['group']}-r#{ordinal}",
-      "description" => "Revision #{ordinal} of #{supers.size} #{doc['group']} " \
+      "group" => "#{group}-r#{ordinal}",
+      "description" => "Revision #{ordinal} of #{supers.size} #{group} " \
                        "model-roundtrip expectation(s) that omml changed at " \
                        "#{sha} (#{reason}): each <id>-r#{ordinal} row supersedes " \
                        "the expected answer of <id>, whose original row stays " \
@@ -209,7 +211,7 @@ changed.each do |name, doc, by_ordinal|
     }
     text = "# Written by plurimath-testsuite #{SCRIPT_PATH}. Do not edit.\n" +
       YAML.dump(payload, line_width: -1)
-    r_name = name.sub(/\.yaml\z/, "-r#{ordinal}.yaml")
+    r_name = base_name.sub(/\.yaml\z/, "-r#{ordinal}.yaml")
     if new_payloads.key?(r_name)
       abort "#{r_name} already exists in generation #{prev_number}: " \
             "superseding its rows needs a new -r ordinal, not this script"
