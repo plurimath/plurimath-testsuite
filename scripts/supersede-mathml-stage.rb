@@ -170,8 +170,8 @@ provenance = {
   "generation" => number,
   "notes" => "Supersession of generation #{prev_number}: the " \
              "model-roundtrip answers the current mml gem returns under " \
-             "the dependencies it resolves today (lutaml-model " \
-             "#{Gem.loaded_specs['lutaml-model'].version}, moxml " \
+             "the dependencies it resolves today (lutaml " \
+             "#{Gem.loaded_specs['lutaml'].version}, moxml " \
              "#{Gem.loaded_specs['moxml'].version}) differ for " \
              "#{changed.sum { |_, _, s| s.size }} row(s): #{changed_list}. " \
              "The originals stay byte for byte. Recomputed by " \
@@ -206,7 +206,7 @@ provenance = {
           "resolved" => resolved,
         },
         "dependencies" => {
-          "lutaml-model" => resolved["lutaml-model"],
+          "lutaml" => resolved["lutaml"],
           "moxml" => resolved["moxml"],
         },
         "compiler" => nil,
@@ -250,8 +250,8 @@ ledger["entries"] << {
   "rationale" => "Generation #{number}: supersession of generation " \
                  "#{prev_number} — #{changed.sum { |_, _, s| s.size }} " \
                  "model-roundtrip row(s) changed under mml #{Mml::VERSION} " \
-                 "(#{gem_commit[0, 7]}) with lutaml-model " \
-                 "#{Gem.loaded_specs['lutaml-model'].version} / moxml " \
+                 "(#{gem_commit[0, 7]}) with lutaml " \
+                 "#{Gem.loaded_specs['lutaml'].version} / moxml " \
                  "#{Gem.loaded_specs['moxml'].version}; the changed rows " \
                  "gain -r2 siblings, every payload copies byte for byte.",
 }
