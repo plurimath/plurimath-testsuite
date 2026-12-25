@@ -32,3 +32,13 @@ entries:
   - stage-gem
   change: extend
   rationale: 'Supersession of generation 2: 2 model-roundtrip row(s) whose answer omml 0.2.17 (db46e08) changed (the XML stack''s recover mode follows libxml2 (leptris 1.10.11.0+): a bare & in text is dropped from the recovered tree and content after the root element no longer refuses the parse) gain -r2 siblings (payloads/model-roundtrip-equation-arrays.yaml -r2 (omml-equation-arrays-007-r2.model-roundtrip); payloads/model-roundtrip-rejections.yaml -r2 (omml-text-after-root-r2.model-roundtrip)); every generation 2 payload is kept byte for byte.'
+- generation: 4
+  path: stages/omml/generations/000004
+  snapshot_digest: sha256:826ddaa7cbed233e6b7cf4d14256419894af23df82da0d3b4824277391564743
+  payloads: 34
+  rows: 402
+  producer_kinds:
+  - legacy-oracle
+  - stage-gem
+  change: extend
+  rationale: 'Supersession of generation 3: 2 model-roundtrip row(s) whose answer omml 0.2.17 (46076ae) changed (moxml 0.6.72 restores the leptris recover contract (moxml/moxml-ruby#784): a bare & is preserved in recovered text and content after the root element refuses the parse again) gain -r3 siblings (payloads/model-roundtrip-equation-arrays-r2.yaml -r3 (omml-equation-arrays-007-r3.model-roundtrip); payloads/model-roundtrip-rejections-r2.yaml -r3 (omml-text-after-root-r3.model-roundtrip)); every generation 3 payload is kept byte for byte.'
