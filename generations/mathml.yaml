@@ -50,3 +50,14 @@ entries:
   rationale: 'Generation 4: supersession of generation 3 — 3 model-roundtrip row(s)
     changed under mml 2.4.9 (071de05) with lutaml-model 0.8.190 / moxml 0.6.24; the
     changed rows gain -r2 siblings, every payload copies byte for byte.'
+- generation: 5
+  path: stages/mathml/generations/000005
+  snapshot_digest: sha256:8021a242e878b3b9727a87b96184ce225c5dd00ee7fcd82891c37635f7f50f8c
+  payloads: 30
+  rows: 607
+  producer_kinds:
+  - stage-gem
+  change: extend
+  rationale: 'Generation 5: supersession of generation 4 — 1 model-roundtrip row(s)
+    changed under mml 2.4.20 (0c735e6) with lutaml 0.12.47 / moxml 0.6.71; the changed
+    rows gain -r2 siblings, every payload copies byte for byte.'

@@ -1,0 +1,68 @@
+# Written by plurimath-testsuite scripts/supersede-omml-stage.rb. Do not edit.
+---
+schema: plurimath-stage/omml/cases/1
+group: model-roundtrip-rejections-r2
+description: 'Revision 2 of 1 model-roundtrip-rejections model-roundtrip expectation(s) that omml changed at db46e08 (the XML stack''s recover mode follows libxml2 (leptris 1.10.11.0+): a bare & in text is dropped from the recovered tree and content after the root element no longer refuses the parse): each <id>-r2 row supersedes the expected answer of <id>, whose original row stays unchanged as the generation 2 oracle. Same input and options as the originals.'
+boundary: model-roundtrip
+cases:
+- id: omml-text-after-root-r2.model-roundtrip
+  input:
+    str: <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"><m:oMath><m:r><m:t>a</m:t></m:r></m:oMath></m:oMathPara>x
+  options: {}
+  expected:
+    model:
+      node: Omml::Models::OMathPara
+      fields:
+      - - o_math
+        - array:
+          - node: Omml::Models::CTOMath
+            fields:
+            - - r
+              - array:
+                - node: Omml::Models::CTR
+                  fields:
+                  - - t
+                    - array:
+                      - node: Omml::Models::CTText
+                        fields:
+                        - - content
+                          - str: a
+                        - - "@element_order"
+                          - array:
+                            - hash:
+                              - - str: type
+                                - str: Text
+                              - - str: name
+                                - str: text
+                              - - str: text
+                                - str: a
+                  - - "@element_order"
+                    - array:
+                      - hash:
+                        - - str: type
+                          - str: Element
+                        - - str: name
+                          - str: t
+            - - "@element_order"
+              - array:
+                - hash:
+                  - - str: type
+                    - str: Element
+                  - - str: name
+                    - str: r
+      - - "@element_order"
+        - array:
+          - hash:
+            - - str: type
+              - str: Element
+            - - str: name
+              - str: oMath
+    output:
+      str: |-
+        <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math">
+          <m:oMath>
+            <m:r>
+              <m:t>a</m:t>
+            </m:r>
+          </m:oMath>
+        </m:oMathPara>
