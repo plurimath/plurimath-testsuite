@@ -1,0 +1,45 @@
+# Written by plurimath-testsuite scripts/supersede-mathml-stage.rb. Do not edit.
+---
+schema: plurimath-stage/mathml/cases/1
+group: model-roundtrip-rejections-r2
+description: 'Supersessions of model-roundtrip-rejections: the answers the current
+  mml gem returns for the rows its dependency resolution changed. -r2 ids supersede
+  the originals, which stay for history.'
+boundary: model-roundtrip
+cases:
+- id: mathml-text-after-root-r2.model-roundtrip
+  input:
+    str: "<math xmlns='http://www.w3.org/1998/Math/MathML'><mi>a</mi></math>x"
+  options: {}
+  expected:
+    model:
+      node: Mml::V3::Math
+      fields:
+      - - mi_value
+        - array:
+          - node: Mml::V3::Mi
+            fields:
+            - - value
+              - array:
+                - str: a
+            - - "@element_order"
+              - array:
+                - hash:
+                  - - str: type
+                    - str: Text
+                  - - str: name
+                    - str: text
+                  - - str: text
+                    - str: a
+      - - "@element_order"
+        - array:
+          - hash:
+            - - str: type
+              - str: Element
+            - - str: name
+              - str: mi
+    output:
+      str: |-
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>a</mi>
+        </math>
