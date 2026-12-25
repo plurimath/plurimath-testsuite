@@ -1,0 +1,17 @@
+# Written by plurimath-testsuite scripts/supersede-mathml-stage.rb. Do not edit.
+---
+schema: plurimath-stage/mathml/cases/1
+group: model-roundtrip-rejections-r3
+description: 'Revision 3 of 1 model-roundtrip-rejections model-roundtrip expectation(s)
+  that the current mml gem returns differently under the dependencies it resolves:
+  each <id>-r3 row supersedes the expected answer of <id>, which stays for history.'
+boundary: model-roundtrip
+cases:
+- id: mathml-text-after-root-r3.model-roundtrip
+  input:
+    str: "<math xmlns='http://www.w3.org/1998/Math/MathML'><mi>a</mi></math>x"
+  options: {}
+  expected:
+    refusal:
+      category: parse_error
+      error_class: Lutaml::Model::InvalidFormatError

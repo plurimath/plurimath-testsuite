@@ -1,0 +1,15 @@
+# Written by plurimath-testsuite scripts/supersede-omml-stage.rb. Do not edit.
+---
+schema: plurimath-stage/omml/cases/1
+group: model-roundtrip-rejections-r3
+description: 'Revision 3 of 1 model-roundtrip-rejections model-roundtrip expectation(s) that omml changed at 46076ae (moxml 0.6.72 restores the leptris recover contract (moxml/moxml-ruby#784): a bare & is preserved in recovered text and content after the root element refuses the parse again): each <id>-r3 row supersedes the expected answer of <id>, whose original row stays unchanged as the generation 3 oracle. Same input and options as the originals.'
+boundary: model-roundtrip
+cases:
+- id: omml-text-after-root-r3.model-roundtrip
+  input:
+    str: <m:oMathPara xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"><m:oMath><m:r><m:t>a</m:t></m:r></m:oMath></m:oMathPara>x
+  options: {}
+  expected:
+    refusal:
+      category: parse_error
+      error_class: Omml::Errors::InvalidXmlError
