@@ -186,6 +186,16 @@ assert a part of an output and are not superseded this way.
 The sweep in plurimath measures these observations as it measures the corpus and
 the renderer rows, so a profile records what the candidate answers.
 
+== A reader's mpadded spacing attributes
+
+`reader-mpadded-spacing-v1` holds one corpus successor, `mathml-layout-011`.
+The MathML reader carried only the height, depth and width of an `mpadded`
+and dropped the authored `lspace`, `rspace` and `voffset`; it now keeps
+them in the node's `options`, so the recorded model gains those keys and
+the `mathml` target writes the attributes. Every other target is unchanged
+and is not named. The OMML phantom zero-tags stay confined to the three
+metrics they translate.
+
 == Validation and generation
 
 [source,sh]
