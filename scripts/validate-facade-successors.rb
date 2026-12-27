@@ -68,6 +68,8 @@ module FacadeSuccessors
       apply_renderer_assertions(copy, entry)
     elsif entry.key?("render_observation")
       apply_render_observation(copy, entry)
+    elsif entry.key?("model_observation")
+      apply_model_observation(copy, entry)
     else
       raise Error, "refusal successor must reference renderer fixtures" unless entry.fetch("source").fetch("path") == "fixtures/renderer-expectations.yaml"
 
@@ -187,6 +189,32 @@ module FacadeSuccessors
     raise Error, "successor must change the named expectation" if recipe.fetch("value") == replacement.fetch("expected")
 
     observations[indexes.first]["expected"] = { "kind" => "literal", "value" => replacement.fetch("expected") }
+  end
+
+  # A parser fixture's model observation records the tree a parser built as a
+  # constructor recipe. A reader change replaces that recipe alone: the parse,
+  # the render observations and every other step stay those of the frozen row.
+  def apply_model_observation(copy, entry)
+    unless PARSER_FIXTURES.include?(entry.fetch("source").fetch("path"))
+      raise Error, "model observation successor must reference a parser fixture"
+    end
+
+    replacement = entry.fetch("model_observation")
+    expected = replacement.fetch("expected")
+    raise Error, "model observation expected must be a recipe object" unless expected.is_a?(Hash) && expected["kind"].is_a?(String)
+
+    steps = copy.fetch("sequence")
+    matches = steps.select { |step| step["parse_id"] == replacement.fetch("parse_id") }
+    raise Error, "expected exactly one parser step" unless matches.length == 1
+
+    observations = matches.first.fetch("observations")
+    indexes = observations.each_index.select { |i| observations[i]["kind"] == "model_equal" }
+    raise Error, "expected exactly one model observation" unless indexes.length == 1
+
+    observation = observations.fetch(indexes.first)
+    raise Error, "successor must change the named expectation" if observation.fetch("expected") == expected
+
+    observations[indexes.first]["expected"] = expected
   end
 
   def select(data, path, rows)

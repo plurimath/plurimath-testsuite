@@ -194,4 +194,50 @@ RSpec.describe FacadeSuccessors do
       end
     end
   end
+
+  describe "a parser fixture's model observation" do
+    let(:path) { "fixtures/xml-parser-expectations.yaml" }
+    let(:row) do
+      YAML.safe_load_file(File.join(REPO_ROOT, path), aliases: false).fetch("cases")
+        .find { |item| item.fetch("id") == "mathml-authored-section-3-416" }
+    end
+    let(:step) { row.fetch("sequence").first }
+    let(:observation) { step.fetch("observations").find { |item| item["kind"] == "model_equal" } }
+    let(:recipe) { observation.fetch("expected") }
+    let(:replacement) do
+      { "kind" => "memo", "id" => "let:changed_value", "value" => { "kind" => "literal", "value" => "changed" } }
+    end
+    let(:entry) do
+      { "id" => "mathml-authored-section-3-416-model-observation-v1",
+        "source" => { "path" => path, "id" => row.fetch("id"),
+                      "sha256" => Digest::SHA256.file(File.join(REPO_ROOT, path)).hexdigest },
+        "model_observation" => { "parse_id" => step.fetch("parse_id"), "expected" => replacement } }
+    end
+
+    it "replaces only the named observation's recipe, leaving the row as it was" do
+      original = Marshal.load(Marshal.dump(row))
+      selected = described_class.apply(row, entry)
+      selected_step = selected.fetch("sequence").first
+      selected_observation = selected_step.fetch("observations").find { |item| item["kind"] == "model_equal" }
+
+      expect(selected_observation).to eq(observation.merge("expected" => replacement))
+      expect(selected_step.fetch("observations").reject { |item| item["kind"] == "model_equal" })
+        .to eq(step.fetch("observations").reject { |item| item["kind"] == "model_equal" })
+      expect(selected.reject { |key, _| %w[id sequence].include?(key) }).to eq(row.reject { |key, _| %w[id sequence].include?(key) })
+      expect(row).to eq(original)
+    end
+
+    it "refuses a successor that does not change the observation, or does not name exactly one" do
+      changed = lambda do |overrides|
+        entry.merge("model_observation" => entry.fetch("model_observation").merge(overrides))
+      end
+
+      expect { described_class.apply(row, changed.call("expected" => recipe)) }
+        .to raise_error(described_class::Error, /must change the named expectation/)
+      expect { described_class.apply(row, changed.call("parse_id" => "parse-none")) }
+        .to raise_error(described_class::Error, /exactly one parser step/)
+      renderer = entry.merge("source" => entry.fetch("source").merge("path" => "fixtures/renderer-expectations.yaml"))
+      expect { described_class.apply(row, renderer) }.to raise_error(described_class::Error, /must reference a parser fixture/)
+    end
+  end
 end
