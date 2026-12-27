@@ -503,6 +503,23 @@
               }
             }
           },
+          "model_observation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "parse_id",
+              "expected"
+            ],
+            "properties": {
+              "parse_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "expected": {
+                "type": "object"
+              }
+            }
+          },
           "model": {
             "description": "The row's model after a reader change, serialized as the corpus records it; written only with expected, since the writers change with the tree.",
             "$ref": "#/$defs/node"
@@ -531,6 +548,11 @@
           {
             "required": [
               "render_observation"
+            ]
+          },
+          {
+            "required": [
+              "model_observation"
             ]
           }
         ]

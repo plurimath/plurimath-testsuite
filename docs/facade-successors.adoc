@@ -196,6 +196,19 @@ the `mathml` target writes the attributes. Every other target is unchanged
 and is not named. The OMML phantom zero-tags stay confined to the three
 metrics they translate.
 
+The same reader change reaches one parser fixture row:
+`mathml-authored-section-3-416` records the parsed tree of the same input
+as a `model_equal` observation, and its constructor recipe lacks the new
+options. A profile could replace a parser fixture's `render_equal` text
+(`render_observation`) but not its model recipe, so the schema gains
+`model_observation` — `parse_id` and the replacement `expected` recipe. The
+loader replaces that one observation's recipe and leaves the parse, the
+other observations and every other step of the frozen row as they are. A
+profile is never edited once merged, so `reader-mpadded-spacing-v2` holds
+v1's corpus successor verbatim (under the new profile name) plus the parser
+row; v1 stays for the selection it was measured for, and a consumer selects
+one of the two.
+
 == Validation and generation
 
 [source,sh]
