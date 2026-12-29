@@ -1,0 +1,1194 @@
+{
+  "schema": "plurimath-facade/successors/1",
+  "profile": "reader-mstack-geometry-v1",
+  "producer": {
+    "repository": "https://github.com/plurimath/plurimath",
+    "commit": "4682a80481982f67890874c9d685f061784bca45",
+    "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+    "lockfile_sha256": "aa578569990ab15b1a8706653e03f379ebb2b12007f576b625608e968ad2b740",
+    "generator_sha256": "09f0c35a17acd954327fea5f6b878b3049cdaf22898e9c5e98e0f3298be8e81b",
+    "dependencies": {
+      "amath": "0.2.22",
+      "asciiunits": "0.1.19",
+      "ast": "2.4.3",
+      "base64": "0.3.0",
+      "bcp47_spec": "0.2.1",
+      "bigdecimal": "4.1.4",
+      "bundler": "4.1.4",
+      "canon": "0.3.146",
+      "concurrent-ruby": "1.3.8",
+      "csv": "3.4.0",
+      "diff-lcs": "1.6.2",
+      "ebnf": "2.6.0",
+      "erb": "6.1.0",
+      "ffi": "1.17.4",
+      "fiddle": "1.1.9",
+      "fuzzy_match": "2.1.0",
+      "htmlentities": "4.4.2",
+      "io-console": "0.9.6",
+      "irb": "1.19.0",
+      "json": "2.21.2",
+      "language_server-protocol": "3.17.0.6",
+      "latexmath": "1.0.16",
+      "leptris": "1.10.18.0",
+      "link_header": "0.0.8",
+      "lint_roller": "1.1.0",
+      "liquid": "5.14.1",
+      "logger": "1.7.0",
+      "logifos": "0.1.0",
+      "lutaml": "0.12.58",
+      "matrix": "0.4.3",
+      "memo_wise": "1.13.0",
+      "mml": "2.4.24",
+      "moxml": "0.6.86",
+      "omml": "0.2.20",
+      "openmath": "0.2.10",
+      "ostruct": "0.6.3",
+      "paint": "2.3.0",
+      "parallel": "2.3.0",
+      "parsanol": "1.8.31.0",
+      "parser": "3.3.14.0",
+      "parslet": "2.0.0",
+      "plurimath": "0.12.39",
+      "pp": "0.6.4",
+      "prettyprint": "0.2.1",
+      "prism": "2.3.0",
+      "racc": "1.8.1",
+      "rainbow": "3.1.1",
+      "rake": "12.3.3",
+      "rbs": "4.4.0",
+      "rdf": "3.3.1",
+      "rdf-turtle": "3.3.0",
+      "rdoc": "8.2.0",
+      "regexp_parser": "2.14.0",
+      "reline": "0.8.0",
+      "rexml": "3.5.3",
+      "rhoella": "0.2.4",
+      "rhoella-cldr": "0.2.45",
+      "rspec": "3.13.2",
+      "rspec-core": "3.13.7",
+      "rspec-expectations": "3.13.6",
+      "rspec-mocks": "3.13.9",
+      "rspec-support": "3.13.8",
+      "rubocop": "1.93.0",
+      "rubocop-ast": "1.54.0",
+      "rubocop-performance": "1.27.0",
+      "rubocop-rake": "0.7.1",
+      "rubocop-rspec": "3.11.0",
+      "ruby-progressbar": "1.13.0",
+      "rubyzip": "3.10.1",
+      "scanf": "1.0.0",
+      "simplecov": "1.4.0",
+      "strscan": "3.2.1",
+      "sxp": "2.0.0",
+      "table_tennis": "0.0.7",
+      "thor": "1.5.0",
+      "tsort": "0.2.0",
+      "umath": "0.2.17",
+      "unicode-display_width": "3.3.0",
+      "unicode-emoji": "4.3.0",
+      "unicode-name": "1.15.1",
+      "unicode-types": "1.12.0",
+      "unitsdb": "2.2.27",
+      "unitsdb-locale": "0.1.6",
+      "unitsml": "0.6.29",
+      "yeptris": "0.6.120.0"
+    }
+  },
+  "cases": [
+    {
+      "id": "mathml-elementary-math-005-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/elementary-math.yaml",
+        "id": "mathml-elementary-math-005",
+        "sha256": "dcf8e3cca11e8bd51cc6457462bf6fbf47f90c62d133c0f5915f7b1ce629e809"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstack>\n    <mscarries location='nw'>\n      <none/>\n      <mscarry crossout='updiagonalstrike' location='n'> <mn>2</mn> </mscarry>\n      <mn>1</mn>\n      <none/>\n    </mscarries>\n    <mn>2,327</mn>\n    <msrow> <mo>-</mo> <mn> 1,156</mn> </msrow>\n    <msline/>\n    <mn>1,171</mn>\n  </mstack>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Stackrel",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Formula",
+                  "fields": {
+                    "displaystyle": true,
+                    "left_right_wrapper": true,
+                    "value": [
+                      {
+                        "class": "Math::Function::Scarries",
+                        "fields": {
+                          "options": {
+                            "location": "nw"
+                          },
+                          "parameter_one": {
+                            "class": "Math::Number",
+                            "fields": {
+                              "base": null,
+                              "mini_sub_sized": false,
+                              "mini_sup_sized": false,
+                              "value": "1"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": "2,327"
+                        }
+                      },
+                      {
+                        "class": "Math::Formula",
+                        "fields": {
+                          "displaystyle": true,
+                          "left_right_wrapper": true,
+                          "value": [
+                            {
+                              "class": "Math::Symbols::Minus",
+                              "fields": {
+                                "value": null
+                              }
+                            },
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": " 1,156"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "parameter_one": null
+                        }
+                      },
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": "1,171"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "parameter_two": null
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mover>\n    <mrow></mrow>\n    <mrow>\n      <mrow>\n        <mscarries location=\"nw\">\n          <mn>1</mn>\n        </mscarries>\n        <mn>2,327</mn>\n        <mrow>\n          <mo>&#x2212;</mo>\n          <mn> 1,156</mn>\n        </mrow>\n        <msline/>\n        <mn>1,171</mn>\n      </mrow>\n    </mrow>\n  </mover>\n</math>\n"
+      }
+    },
+    {
+      "id": "mathml-elementary-math-007-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/elementary-math.yaml",
+        "id": "mathml-elementary-math-007",
+        "sha256": "dcf8e3cca11e8bd51cc6457462bf6fbf47f90c62d133c0f5915f7b1ce629e809"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstack stackalign=\"right\">\n    <msline length=\"1\"/>\n    <mn> 0.3333 </mn>\n  </mstack>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Stackrel",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Formula",
+                  "fields": {
+                    "displaystyle": true,
+                    "left_right_wrapper": true,
+                    "value": [
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "options": {
+                            "length": 1
+                          },
+                          "parameter_one": null
+                        }
+                      },
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": " 0.3333 "
+                        }
+                      }
+                    ]
+                  }
+                },
+                "parameter_two": null
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mover>\n    <mrow></mrow>\n    <mrow>\n      <mrow>\n        <msline length=\"1\"/>\n        <mn> 0.3333 </mn>\n      </mrow>\n    </mrow>\n  </mover>\n</math>\n"
+      }
+    },
+    {
+      "id": "mathml-elementary-math-008-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/elementary-math.yaml",
+        "id": "mathml-elementary-math-008",
+        "sha256": "dcf8e3cca11e8bd51cc6457462bf6fbf47f90c62d133c0f5915f7b1ce629e809"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstack stackalign=\"right\">\n    <msline length=\"6\"/>\n    <mn> 0.142857 </mn>\n  </mstack>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Stackrel",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Formula",
+                  "fields": {
+                    "displaystyle": true,
+                    "left_right_wrapper": true,
+                    "value": [
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "options": {
+                            "length": 6
+                          },
+                          "parameter_one": null
+                        }
+                      },
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": " 0.142857 "
+                        }
+                      }
+                    ]
+                  }
+                },
+                "parameter_two": null
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mover>\n    <mrow></mrow>\n    <mrow>\n      <mrow>\n        <msline length=\"6\"/>\n        <mn> 0.142857 </mn>\n      </mrow>\n    </mrow>\n  </mover>\n</math>\n"
+      }
+    },
+    {
+      "id": "mathml-elementary-math-009-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/elementary-math.yaml",
+        "id": "mathml-elementary-math-009",
+        "sha256": "dcf8e3cca11e8bd51cc6457462bf6fbf47f90c62d133c0f5915f7b1ce629e809"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstack stackalign=\"right\">\n    <mn> 0.142857 </mn>\n    <msline length=\"6\"/>\n  </mstack>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Stackrel",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Formula",
+                  "fields": {
+                    "displaystyle": true,
+                    "left_right_wrapper": true,
+                    "value": [
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": " 0.142857 "
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "options": {
+                            "length": 6
+                          },
+                          "parameter_one": null
+                        }
+                      }
+                    ]
+                  }
+                },
+                "parameter_two": null
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mover>\n    <mrow></mrow>\n    <mrow>\n      <mrow>\n        <mn> 0.142857 </mn>\n        <msline length=\"6\"/>\n      </mrow>\n    </mrow>\n  </mover>\n</math>\n"
+      }
+    },
+    {
+      "id": "mathml-partial-016-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/partial-render.yaml",
+        "id": "mathml-partial-016",
+        "sha256": "ff5c7baf2149e861580cb62b6dc18b976b115a0c463145ff8d8bb91a500f17a5"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstack>\n    <msgroup>\n      <mn>123</mn>\n      <msrow><mo>&#xD7;<!--MULTIPLICATION SIGN--></mo><mn>321</mn></msrow>\n    </msgroup>\n    <msline/>\n    <msgroup shift=\"1\">\n      <mn>123</mn>\n      <mn>246</mn>\n      <mn>369</mn>\n    </msgroup>\n    <msline/>\n  </mstack>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Stackrel",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Formula",
+                  "fields": {
+                    "displaystyle": true,
+                    "left_right_wrapper": true,
+                    "value": [
+                      {
+                        "class": "Math::Function::Msgroup",
+                        "fields": {
+                          "parameter_one": [
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "123"
+                              }
+                            },
+                            {
+                              "class": "Math::Formula",
+                              "fields": {
+                                "displaystyle": true,
+                                "left_right_wrapper": true,
+                                "value": [
+                                  {
+                                    "class": "Math::Symbols::Times",
+                                    "fields": {
+                                      "value": null
+                                    }
+                                  },
+                                  {
+                                    "class": "Math::Number",
+                                    "fields": {
+                                      "base": null,
+                                      "mini_sub_sized": false,
+                                      "mini_sup_sized": false,
+                                      "value": "321"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "parameter_one": null
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msgroup",
+                        "fields": {
+                          "options": {
+                            "shift": 1
+                          },
+                          "parameter_one": [
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "123"
+                              }
+                            },
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "246"
+                              }
+                            },
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "369"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "parameter_one": null
+                        }
+                      }
+                    ]
+                  }
+                },
+                "parameter_two": null
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": {
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mover>\n    <mrow></mrow>\n    <mrow>\n      <mrow>\n        <msgroup>\n          <mn>123</mn>\n          <mrow>\n            <mo>&#xd7;</mo>\n            <mn>321</mn>\n          </mrow>\n        </msgroup>\n        <msline/>\n        <msgroup shift=\"1\">\n          <mn>123</mn>\n          <mn>246</mn>\n          <mn>369</mn>\n        </msgroup>\n        <msline/>\n      </mrow>\n    </mrow>\n  </mover>\n</math>\n"
+        }
+      }
+    },
+    {
+      "id": "mathml-partial-017-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/partial-render.yaml",
+        "id": "mathml-partial-017",
+        "sha256": "ff5c7baf2149e861580cb62b6dc18b976b115a0c463145ff8d8bb91a500f17a5"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstack>\n    <mscarries><mn>1</mn><mn>1</mn><none/></mscarries>\n    <mscarries><mn>1</mn><mn>1</mn><none/></mscarries>\n    <mn>1,234</mn>\n    <msrow><mo>&#xD7;<!--MULTIPLICATION SIGN--></mo><mn>4,321</mn></msrow>\n    <msline/>\n\n    <mscarries position='2'>\n      <mn>1</mn>\n      <none/>\n      <mn>1</mn>\n      <mn>1</mn>\n      <mn>1</mn>\n      <none/>\n      <mn>1</mn>\n    </mscarries>\n    <msgroup shift=\"1\">\n      <mn>1,234</mn>\n      <mn>24,68</mn>\n      <mn>370,2</mn>\n      <msrow position=\"1\"> <mn>4,936</mn> </msrow>\n    </msgroup>\n    <msline/>\n\n    <mn>5,332,114</mn>\n  </mstack>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Stackrel",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Formula",
+                  "fields": {
+                    "displaystyle": true,
+                    "left_right_wrapper": true,
+                    "value": [
+                      {
+                        "class": "Math::Function::Scarries",
+                        "fields": {
+                          "parameter_one": {
+                            "class": "Math::Formula",
+                            "fields": {
+                              "displaystyle": true,
+                              "left_right_wrapper": true,
+                              "value": [
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Scarries",
+                        "fields": {
+                          "parameter_one": {
+                            "class": "Math::Formula",
+                            "fields": {
+                              "displaystyle": true,
+                              "left_right_wrapper": true,
+                              "value": [
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": "1,234"
+                        }
+                      },
+                      {
+                        "class": "Math::Formula",
+                        "fields": {
+                          "displaystyle": true,
+                          "left_right_wrapper": true,
+                          "value": [
+                            {
+                              "class": "Math::Symbols::Times",
+                              "fields": {
+                                "value": null
+                              }
+                            },
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "4,321"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "parameter_one": null
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Scarries",
+                        "fields": {
+                          "options": {
+                            "position": 2
+                          },
+                          "parameter_one": {
+                            "class": "Math::Formula",
+                            "fields": {
+                              "displaystyle": true,
+                              "left_right_wrapper": true,
+                              "value": [
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                },
+                                {
+                                  "class": "Math::Number",
+                                  "fields": {
+                                    "base": null,
+                                    "mini_sub_sized": false,
+                                    "mini_sup_sized": false,
+                                    "value": "1"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msgroup",
+                        "fields": {
+                          "options": {
+                            "shift": 1
+                          },
+                          "parameter_one": [
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "1,234"
+                              }
+                            },
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "24,68"
+                              }
+                            },
+                            {
+                              "class": "Math::Number",
+                              "fields": {
+                                "base": null,
+                                "mini_sub_sized": false,
+                                "mini_sup_sized": false,
+                                "value": "370,2"
+                              }
+                            },
+                            {
+                              "class": "Math::Formula",
+                              "fields": {
+                                "displaystyle": true,
+                                "left_right_wrapper": true,
+                                "options": {
+                                  "position": 1
+                                },
+                                "value": [
+                                  {
+                                    "class": "Math::Number",
+                                    "fields": {
+                                      "base": null,
+                                      "mini_sub_sized": false,
+                                      "mini_sup_sized": false,
+                                      "value": "4,936"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "class": "Math::Function::Msline",
+                        "fields": {
+                          "parameter_one": null
+                        }
+                      },
+                      {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": "5,332,114"
+                        }
+                      }
+                    ]
+                  }
+                },
+                "parameter_two": null
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": {
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mover>\n    <mrow></mrow>\n    <mrow>\n      <mrow>\n        <mscarries>\n          <mrow>\n            <mn>1</mn>\n            <mn>1</mn>\n          </mrow>\n        </mscarries>\n        <mscarries>\n          <mrow>\n            <mn>1</mn>\n            <mn>1</mn>\n          </mrow>\n        </mscarries>\n        <mn>1,234</mn>\n        <mrow>\n          <mo>&#xd7;</mo>\n          <mn>4,321</mn>\n        </mrow>\n        <msline/>\n        <mscarries position=\"2\">\n          <mrow>\n            <mn>1</mn>\n            <mn>1</mn>\n            <mn>1</mn>\n            <mn>1</mn>\n            <mn>1</mn>\n          </mrow>\n        </mscarries>\n        <msgroup shift=\"1\">\n          <mn>1,234</mn>\n          <mn>24,68</mn>\n          <mn>370,2</mn>\n          <mrow>\n            <mn>4,936</mn>\n          </mrow>\n        </msgroup>\n        <msline/>\n        <mn>5,332,114</mn>\n      </mrow>\n    </mrow>\n  </mover>\n</math>\n"
+        }
+      }
+    },
+    {
+      "id": "mathml-partial-018-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/partial-render.yaml",
+        "id": "mathml-partial-018",
+        "sha256": "ff5c7baf2149e861580cb62b6dc18b976b115a0c463145ff8d8bb91a500f17a5"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mlongdiv longdivstyle=\"lefttop\">\n    <mn> 3 </mn>\n    <mn> 435.3</mn>\n\n    <mn> 1306</mn>\n\n    <msgroup position=\"2\" shift=\"-1\">\n      <msgroup>\n        <mn> 12</mn>\n        <msline length=\"2\"/>\n      </msgroup>\n      <msgroup>\n        <mn> 10</mn>\n        <mn> 9</mn>\n        <msline length=\"2\"/>\n      </msgroup>\n      <msgroup>\n        <mn> 16</mn>\n        <mn> 15</mn>\n        <msline length=\"2\"/>\n        <mn> 1.0</mn>           <!-- aligns on '.', not the right edge ('0') -->\n      </msgroup>\n      <msgroup position='-1'>   <!-- extra shift to move to the right of the \".\" -->\n         <mn> 9</mn>\n        <msline length=\"3\"/>\n        <mn> 1</mn>\n      </msgroup>\n    </msgroup>\n  </mlongdiv>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Longdiv",
+              "fields": {
+                "parameter_one": [
+                  {
+                    "class": "Math::Number",
+                    "fields": {
+                      "base": null,
+                      "mini_sub_sized": false,
+                      "mini_sup_sized": false,
+                      "value": " 3 "
+                    }
+                  },
+                  {
+                    "class": "Math::Number",
+                    "fields": {
+                      "base": null,
+                      "mini_sub_sized": false,
+                      "mini_sup_sized": false,
+                      "value": " 435.3"
+                    }
+                  },
+                  {
+                    "class": "Math::Number",
+                    "fields": {
+                      "base": null,
+                      "mini_sub_sized": false,
+                      "mini_sup_sized": false,
+                      "value": " 1306"
+                    }
+                  },
+                  {
+                    "class": "Math::Function::Msgroup",
+                    "fields": {
+                      "options": {
+                        "position": 2,
+                        "shift": -1
+                      },
+                      "parameter_one": [
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 12"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 2
+                                  },
+                                  "parameter_one": null
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 10"
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 9"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 2
+                                  },
+                                  "parameter_one": null
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 16"
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 15"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 2
+                                  },
+                                  "parameter_one": null
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 1.0"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "options": {
+                              "position": -1
+                            },
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 9"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 3
+                                  },
+                                  "parameter_one": null
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " 1"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": {
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mlongdiv>\n    <mn> 3 </mn>\n    <mn> 435.3</mn>\n    <mn> 1306</mn>\n    <msgroup position=\"2\" shift=\"-1\">\n      <msgroup>\n        <mn> 12</mn>\n        <msline length=\"2\"/>\n      </msgroup>\n      <msgroup>\n        <mn> 10</mn>\n        <mn> 9</mn>\n        <msline length=\"2\"/>\n      </msgroup>\n      <msgroup>\n        <mn> 16</mn>\n        <mn> 15</mn>\n        <msline length=\"2\"/>\n        <mn> 1.0</mn>\n      </msgroup>\n      <msgroup position=\"-1\">\n        <mn> 9</mn>\n        <msline length=\"3\"/>\n        <mn> 1</mn>\n      </msgroup>\n    </msgroup>\n  </mlongdiv>\n</math>\n"
+        }
+      }
+    },
+    {
+      "id": "mathml-partial-019-reader-mstack-geometry-v1",
+      "source": {
+        "path": "corpus/mathml/partial-render.yaml",
+        "id": "mathml-partial-019",
+        "sha256": "ff5c7baf2149e861580cb62b6dc18b976b115a0c463145ff8d8bb91a500f17a5"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mstyle decimalpoint=\"&#x066B;\"><!--ARABIC DECIMAL SEPARATOR-->\n    <mlongdiv longdivstyle=\"stackedleftlinetop\">\n      <mn> &#x0663;<!--ARABIC-INDIC DIGIT THREE--> </mn>\n      <mn> &#x0664;<!--ARABIC-INDIC DIGIT FOUR-->&#x0663;<!--ARABIC-INDIC DIGIT THREE-->&#x0665;<!--ARABIC-INDIC DIGIT FIVE-->&#x066B;<!--ARABIC DECIMAL SEPARATOR-->&#x0663;<!--ARABIC-INDIC DIGIT THREE--></mn>\n\n      <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE-->&#x0663;<!--ARABIC-INDIC DIGIT THREE-->&#x0660;<!--ARABIC-INDIC DIGIT ZERO-->&#x0666;<!--ARABIC-INDIC DIGIT SIX--></mn>\n      <msgroup position=\"2\" shift=\"-1\">\n        <msgroup>\n          <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE-->&#x0662;<!--ARABIC-INDIC DIGIT TWO--></mn>\n          <msline length=\"2\"/>\n        </msgroup>\n        <msgroup>\n          <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE-->&#x0660;<!--ARABIC-INDIC DIGIT ZERO--></mn>\n          <mn> &#x0669;<!--ARABIC-INDIC DIGIT NINE--></mn>\n          <msline length=\"2\"/>\n        </msgroup>\n        <msgroup>\n          <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE-->&#x0666;<!--ARABIC-INDIC DIGIT SIX--></mn>\n          <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE-->&#x0665;<!--ARABIC-INDIC DIGIT FIVE--></mn>\n          <msline length=\"2\"/>\n            <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE-->&#x066B;<!--ARABIC DECIMAL SEPARATOR-->&#x0660;<!--ARABIC-INDIC DIGIT ZERO--></mn>\n       </msgroup>\n       <msgroup position='-1'>\n           <mn> &#x0669;<!--ARABIC-INDIC DIGIT NINE--></mn>\n          <msline length=\"3\"/>\n          <mn> &#x0661;<!--ARABIC-INDIC DIGIT ONE--></mn>\n        </msgroup>\n      </msgroup>\n    </mlongdiv>\n  </mstyle>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Longdiv",
+              "fields": {
+                "parameter_one": [
+                  {
+                    "class": "Math::Number",
+                    "fields": {
+                      "base": null,
+                      "mini_sub_sized": false,
+                      "mini_sup_sized": false,
+                      "value": " ٣ "
+                    }
+                  },
+                  {
+                    "class": "Math::Number",
+                    "fields": {
+                      "base": null,
+                      "mini_sub_sized": false,
+                      "mini_sup_sized": false,
+                      "value": " ٤٣٥٫٣"
+                    }
+                  },
+                  {
+                    "class": "Math::Number",
+                    "fields": {
+                      "base": null,
+                      "mini_sub_sized": false,
+                      "mini_sup_sized": false,
+                      "value": " ١٣٠٦"
+                    }
+                  },
+                  {
+                    "class": "Math::Function::Msgroup",
+                    "fields": {
+                      "options": {
+                        "position": 2,
+                        "shift": -1
+                      },
+                      "parameter_one": [
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ١٢"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 2
+                                  },
+                                  "parameter_one": null
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ١٠"
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ٩"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 2
+                                  },
+                                  "parameter_one": null
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ١٦"
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ١٥"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 2
+                                  },
+                                  "parameter_one": null
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ١٫٠"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "class": "Math::Function::Msgroup",
+                          "fields": {
+                            "options": {
+                              "position": -1
+                            },
+                            "parameter_one": [
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ٩"
+                                }
+                              },
+                              {
+                                "class": "Math::Function::Msline",
+                                "fields": {
+                                  "options": {
+                                    "length": 3
+                                  },
+                                  "parameter_one": null
+                                }
+                              },
+                              {
+                                "class": "Math::Number",
+                                "fields": {
+                                  "base": null,
+                                  "mini_sub_sized": false,
+                                  "mini_sup_sized": false,
+                                  "value": " ١"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "mathml": {
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mlongdiv>\n    <mn> ٣ </mn>\n    <mn> ٤٣٥٫٣</mn>\n    <mn> ١٣٠٦</mn>\n    <msgroup position=\"2\" shift=\"-1\">\n      <msgroup>\n        <mn> ١٢</mn>\n        <msline length=\"2\"/>\n      </msgroup>\n      <msgroup>\n        <mn> ١٠</mn>\n        <mn> ٩</mn>\n        <msline length=\"2\"/>\n      </msgroup>\n      <msgroup>\n        <mn> ١٦</mn>\n        <mn> ١٥</mn>\n        <msline length=\"2\"/>\n        <mn> ١٫٠</mn>\n      </msgroup>\n      <msgroup position=\"-1\">\n        <mn> ٩</mn>\n        <msline length=\"3\"/>\n        <mn> ١</mn>\n      </msgroup>\n    </msgroup>\n  </mlongdiv>\n</math>\n"
+        }
+      }
+    },
+    {
+      "id": "renderer-mathml-mathml-1689-1-reader-mstack-geometry-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "renderer-mathml-mathml-1689-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 1733,
+          "expected": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mscarries>\n    <mrow>\n      <mlongdiv>\n        <mn>12</mn>\n        <msline length=\"2\"/>\n        <mi>i</mi>\n      </mlongdiv>\n      <merror>\n        <mi>failed</mi>\n      </merror>\n    </mrow>\n  </mscarries>\n</math>\n"
+        }
+      ]
+    }
+  ]
+}
