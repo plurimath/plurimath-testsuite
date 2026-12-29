@@ -1,0 +1,128 @@
+{
+  "schema": "plurimath-facade/successors/1",
+  "profile": "renderer-unitsdb-dimensions-v1",
+  "producer": {
+    "repository": "https://github.com/plurimath/plurimath",
+    "commit": "37d2d4f56ffadcadf5fd6a8f3751f174a3a06954",
+    "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+    "lockfile_sha256": "949b717126b5aec48d8febd91dc359f088732b34bb4ec195c5a7d6958bcd8228",
+    "generator_sha256": "09f0c35a17acd954327fea5f6b878b3049cdaf22898e9c5e98e0f3298be8e81b",
+    "dependencies": {
+      "amath": "0.2.22",
+      "asciiunits": "0.1.19",
+      "ast": "2.4.3",
+      "base64": "0.3.0",
+      "bcp47_spec": "0.2.1",
+      "bigdecimal": "4.1.4",
+      "bundler": "4.1.4",
+      "canon": "0.3.146",
+      "concurrent-ruby": "1.3.8",
+      "csv": "3.4.0",
+      "diff-lcs": "1.6.2",
+      "ebnf": "2.6.0",
+      "erb": "6.1.0",
+      "ffi": "1.17.4",
+      "fiddle": "1.1.9",
+      "fuzzy_match": "2.1.0",
+      "htmlentities": "4.4.2",
+      "io-console": "0.9.6",
+      "irb": "1.19.0",
+      "json": "2.21.2",
+      "language_server-protocol": "3.17.0.6",
+      "latexmath": "1.0.16",
+      "leptris": "1.10.21.0",
+      "link_header": "0.0.8",
+      "lint_roller": "1.1.0",
+      "liquid": "5.14.1",
+      "logger": "1.7.0",
+      "logifos": "0.1.0",
+      "lutaml": "0.12.56",
+      "matrix": "0.4.3",
+      "memo_wise": "1.13.0",
+      "mml": "2.4.24",
+      "moxml": "0.6.86",
+      "omml": "0.2.20",
+      "openmath": "0.2.10",
+      "ostruct": "0.6.3",
+      "paint": "2.3.0",
+      "parallel": "2.3.1",
+      "parsanol": "1.8.31.0",
+      "parser": "3.3.14.0",
+      "parslet": "2.0.0",
+      "plurimath": "0.12.39",
+      "pp": "0.6.4",
+      "prettyprint": "0.2.1",
+      "prism": "2.3.0",
+      "racc": "1.8.1",
+      "rainbow": "3.1.1",
+      "rake": "12.3.3",
+      "rbs": "4.4.1",
+      "rdf": "3.3.1",
+      "rdf-turtle": "3.3.0",
+      "rdoc": "8.2.0",
+      "regexp_parser": "2.14.0",
+      "reline": "0.8.0",
+      "rexml": "3.5.3",
+      "rhoella": "0.2.4",
+      "rhoella-cldr": "0.2.46",
+      "rspec": "3.13.2",
+      "rspec-core": "3.13.7",
+      "rspec-expectations": "3.13.6",
+      "rspec-mocks": "3.13.9",
+      "rspec-support": "3.13.8",
+      "rubocop": "1.93.0",
+      "rubocop-ast": "1.54.0",
+      "rubocop-performance": "1.27.0",
+      "rubocop-rake": "0.7.1",
+      "rubocop-rspec": "3.11.0",
+      "ruby-progressbar": "1.13.0",
+      "rubyzip": "3.10.1",
+      "scanf": "1.0.0",
+      "simplecov": "1.4.0",
+      "strscan": "3.2.1",
+      "sxp": "2.0.0",
+      "table_tennis": "0.0.7",
+      "thor": "1.5.0",
+      "tsort": "0.2.0",
+      "umath": "0.2.17",
+      "unicode-display_width": "3.3.0",
+      "unicode-emoji": "4.3.0",
+      "unicode-name": "1.15.1",
+      "unicode-types": "1.12.0",
+      "unitsdb": "2.2.27",
+      "unitsdb-locale": "0.1.6",
+      "unitsml": "0.6.29",
+      "yeptris": "0.6.120.0"
+    }
+  },
+  "cases": [
+    {
+      "id": "formula-unitsml-7-1-renderer-unitsdb-dimensions-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "formula-unitsml-7-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 63,
+          "expected": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mrow>\n    <mn>9</mn>\n    <mo rspace=\"0.2778em\">&#x2062;</mo>\n    <mrow xref=\"U_C3.A\">\n      <msup>\n        <mrow mathvariant=\"normal\">\n          <mi>C</mi>\n        </mrow>\n        <mn>3</mn>\n      </msup>\n      <mi>X</mi>\n      <mrow mathvariant=\"normal\">\n        <mi>A</mi>\n      </mrow>\n      <Unit xmlns=\"https://schema.unitsml.org/unitsml/1.0\" dimensionURL=\"#D_T3I4\" id=\"U_C3.A\">\n        <UnitSystem name=\"SI\" type=\"SI_derived\" lang=\"en\"/>\n        <UnitName lang=\"en\">C^3*A</UnitName>\n        <UnitSymbol type=\"HTML\">C\n          <sup>3</sup>XA</UnitSymbol>\n        <UnitSymbol type=\"MathMl\">\n          <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n            <msup>\n              <mi mathvariant=\"normal\">C</mi>\n              <mn>3</mn>\n            </msup>\n            <mo>X</mo>\n            <mi mathvariant=\"normal\">A</mi>\n          </math>\n        </UnitSymbol>\n        <RootUnits>\n          <EnumeratedRootUnit unit=\"coulomb\" powerNumerator=\"3\"/>\n          <EnumeratedRootUnit unit=\"ampere\"/>\n        </RootUnits>\n      </Unit>\n      <Dimension xmlns=\"https://schema.unitsml.org/unitsml/1.0\" id=\"D_T3I4\">\n        <Time symbol=\"T\" powerNumerator=\"3\"/>\n        <ElectricCurrent symbol=\"I\" powerNumerator=\"4\"/>\n      </Dimension>\n    </mrow>\n  </mrow>\n</math>\n"
+        }
+      ]
+    },
+    {
+      "id": "formula-unitsml-67-1-renderer-unitsdb-dimensions-v1",
+      "source": {
+        "path": "fixtures/renderer-expectations.yaml",
+        "id": "formula-unitsml-67-1",
+        "sha256": "23556eee09dc9b32cda348b727ced4796de1da657f9f1cbfdae4a2b1f9aead31"
+      },
+      "renderer_assertions": [
+        {
+          "assertion_line": 164,
+          "expected": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mrow>\n    <mn>9</mn>\n    <mo rspace=\"0.2778em\">&#x2062;</mo>\n    <mrow xref=\"U_C3.A\">\n      <msup>\n        <mrow mathvariant=\"normal\">\n          <mi>C</mi>\n        </mrow>\n        <mn>3</mn>\n      </msup>\n      <mo>&#x22c5;</mo>\n      <mrow mathvariant=\"normal\">\n        <mi>A</mi>\n      </mrow>\n      <Unit xmlns=\"https://schema.unitsml.org/unitsml/1.0\" dimensionURL=\"#D_T3I4\" id=\"U_C3.A\">\n        <UnitSystem name=\"SI\" type=\"SI_derived\" lang=\"en\"/>\n        <UnitName lang=\"en\">C^3*A</UnitName>\n        <UnitSymbol type=\"HTML\">C\n          <sup>3</sup>⋅A</UnitSymbol>\n        <UnitSymbol type=\"MathMl\">\n          <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n            <msup>\n              <mi mathvariant=\"normal\">C</mi>\n              <mn>3</mn>\n            </msup>\n            <mo>⋅</mo>\n            <mi mathvariant=\"normal\">A</mi>\n          </math>\n        </UnitSymbol>\n        <RootUnits>\n          <EnumeratedRootUnit unit=\"coulomb\" powerNumerator=\"3\"/>\n          <EnumeratedRootUnit unit=\"ampere\"/>\n        </RootUnits>\n      </Unit>\n      <Dimension xmlns=\"https://schema.unitsml.org/unitsml/1.0\" id=\"D_T3I4\">\n        <Time symbol=\"T\" powerNumerator=\"3\"/>\n        <ElectricCurrent symbol=\"I\" powerNumerator=\"4\"/>\n      </Dimension>\n    </mrow>\n    <mn>9</mn>\n    <mo rspace=\"0.2778em\">&#x2062;</mo>\n    <mrow xref=\"U_C2.m\">\n      <msup>\n        <mrow mathvariant=\"normal\">\n          <mi>C</mi>\n        </mrow>\n        <mn>2</mn>\n      </msup>\n      <mo>&#x22c5;</mo>\n      <mrow mathvariant=\"normal\">\n        <mi>m</mi>\n      </mrow>\n      <Unit xmlns=\"https://schema.unitsml.org/unitsml/1.0\" dimensionURL=\"#D_LT2I2\" id=\"U_C2.m\">\n        <UnitSystem name=\"SI\" type=\"SI_derived\" lang=\"en\"/>\n        <UnitName lang=\"en\">C^2*m</UnitName>\n        <UnitSymbol type=\"HTML\">C\n          <sup>2</sup>⋅m</UnitSymbol>\n        <UnitSymbol type=\"MathMl\">\n          <math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n            <msup>\n              <mi mathvariant=\"normal\">C</mi>\n              <mn>2</mn>\n            </msup>\n            <mo>⋅</mo>\n            <mi mathvariant=\"normal\">m</mi>\n          </math>\n        </UnitSymbol>\n        <RootUnits>\n          <EnumeratedRootUnit unit=\"coulomb\" powerNumerator=\"2\"/>\n          <EnumeratedRootUnit unit=\"metre\"/>\n        </RootUnits>\n      </Unit>\n      <Dimension xmlns=\"https://schema.unitsml.org/unitsml/1.0\" id=\"D_LT2I2\">\n        <Length symbol=\"L\" powerNumerator=\"1\"/>\n        <Time symbol=\"T\" powerNumerator=\"2\"/>\n        <ElectricCurrent symbol=\"I\" powerNumerator=\"2\"/>\n      </Dimension>\n    </mrow>\n  </mrow>\n</math>\n"
+        }
+      ]
+    }
+  ]
+}
