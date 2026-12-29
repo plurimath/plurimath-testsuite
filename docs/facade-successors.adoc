@@ -209,6 +209,18 @@ v1's corpus successor verbatim (under the new profile name) plus the parser
 row; v1 stays for the selection it was measured for, and a consumer selects
 one of the two.
 
+== The unitsdb v2.2.9 corrected dimensions
+
+`renderer-unitsdb-dimensions-v1` holds two renderer successors,
+`formula-unitsml-7-1` and `formula-unitsml-67-1` (`fixtures/renderer-expectations.yaml`,
+their assertions at source lines 63 and 164). unitsdb v2.2.9 corrects the
+dimension the rendered UnitsML unit carries: `C^3*A` has dimension `D_T3I4`
+with a `<Time symbol="T" powerNumerator="3"/>` contribution where the
+earlier data recorded `D_M3I4` with `<Mass symbol="M" .../>`. Both
+`be_xml_equivalent_to` expectations hold the derived UnitsML markup, so each
+is replaced with the candidate's answer (unitsml 0.6.29 over unitsdb
+2.2.27); the inputs, the operations and every other row stay frozen.
+
 == Validation and generation
 
 [source,sh]
