@@ -221,6 +221,30 @@ earlier data recorded `D_M3I4` with `<Mass symbol="M" .../>`. Both
 is replaced with the candidate's answer (unitsml 0.6.29 over unitsdb
 2.2.27); the inputs, the operations and every other row stay frozen.
 
+== A reader's mstack geometry, ms quotes and mstyle background
+
+`reader-mstack-geometry-v1` holds eight corpus successors and one renderer
+successor. The MathML reader now keeps the elementary-stack geometry the
+authored document carries: a `msgroup`'s `position` and `shift`, a `msrow`'s
+`position`, a `mscarries`' `position` and `location`, and a `msline`'s
+`position` and `length` in each row node's `options`. The MathML target
+writes those attributes back on `msgroup`, `mscarries` and `msline`; the
+`msrow` position rides the model only, since its `mrow` spelling has no such
+attribute.
+
+The rows are `mathml-elementary-math-005`, `-007`, `-008`, `-009` and
+`mathml-partial-016`, `-017`, `-018`, `-019` (each recording its new model
+and the `mathml` target), and the renderer row `renderer-mathml-mathml-1689-1`,
+whose `msline` assertion now carries `length`. Input, every other target and
+every other row stay frozen.
+
+The same reader change also keeps an authored `ms` node's `lquote` and
+`rquote` in the node's options (the writers spell those quote characters
+instead of the typographic default) and an `mstyle`'s `mathbackground` as a
+background `Color` (the LaTeX writer spells it as a `\colorbox`). No frozen
+corpus row or parser fixture authors either attribute, so neither adds a
+successor here.
+
 == Validation and generation
 
 [source,sh]
