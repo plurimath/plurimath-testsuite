@@ -521,7 +521,7 @@
             }
           },
           "model": {
-            "description": "The row's model after a reader change, serialized as the corpus records it; written only with expected, since the writers change with the tree.",
+            "description": "The row's model after a reader change, serialized as the corpus records it; written beside expected when the writers change with the tree, or alone when every writer spells the same bytes.",
             "$ref": "#/$defs/node"
           }
         },
@@ -534,6 +534,16 @@
             "required": [
               "expected"
             ]
+          },
+          {
+            "required": [
+              "model"
+            ],
+            "not": {
+              "required": [
+                "expected"
+              ]
+            }
           },
           {
             "required": [

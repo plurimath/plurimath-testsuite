@@ -9,6 +9,7 @@ require_relative "validate"
 # profile or changes the legacy fixtures or the immutable stage generations.
 module FacadeSuccessors
   class Error < StandardError; end
+  MODEL_ONLY_KEYS = %w[refusals renderer_assertions render_observation model_observation].freeze
   module_function
 
   def load(root, profile)
@@ -50,12 +51,19 @@ module FacadeSuccessors
   def apply(row, entry)
     copy = JSON.parse(JSON.generate(row))
     copy["id"] = entry.fetch("id")
-    # A reader change moves the model with the expectations it explains.
-    raise Error, "a model successor must be an output successor" if entry.key?("model") && !entry.key?("expected")
-
+    corpus = entry.fetch("source").fetch("path").start_with?("corpus/")
+    # A reader change moves the model; the writers change with the tree when
+    # they spell it, and may spell the same bytes for every target.
     copy["model"] = entry.fetch("model") if entry.key?("model")
+    if entry.key?("model") && !entry.key?("expected")
+      raise Error, "a model successor must be an output successor or stand alone" if MODEL_ONLY_KEYS.any? { |key| entry.key?(key) }
+      raise Error, "model successor must reference a corpus row" unless corpus
+
+      return copy
+    end
+
     if entry.key?("expected")
-      raise Error, "output successor must reference a corpus row" unless entry.fetch("source").fetch("path").start_with?("corpus/")
+      raise Error, "output successor must reference a corpus row" unless corpus
 
       entry.fetch("expected").each do |target, value|
         previous = copy.fetch("expected").fetch(target)

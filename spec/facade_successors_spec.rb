@@ -240,4 +240,68 @@ RSpec.describe FacadeSuccessors do
       expect { described_class.apply(row, renderer) }.to raise_error(described_class::Error, /must reference a parser fixture/)
     end
   end
+
+  describe "a reader's model-only corpus successor" do
+    let(:path) { "corpus/mathml/fences.yaml" }
+    let(:row) do
+      YAML.safe_load_file(File.join(REPO_ROOT, path), aliases: false).fetch("cases")
+        .find { |item| item.fetch("id") == "mathml-fences-005" }
+    end
+    let(:model) do
+      data = Marshal.load(Marshal.dump(row.fetch("model")))
+      data.fetch("fields").fetch("value").first.fetch("fields").fetch("options")["separators"] = ","
+      data
+    end
+    let(:entry) do
+      { "id" => "mathml-fences-005-model-only-v1",
+        "source" => { "path" => path, "id" => row.fetch("id"),
+                      "sha256" => Digest::SHA256.file(File.join(REPO_ROOT, path)).hexdigest },
+        "model" => model }
+    end
+
+    it "replaces only the row's model, leaving its expectations as they are" do
+      original = Marshal.load(Marshal.dump(row))
+      selected = described_class.apply(row, entry)
+
+      expect(selected).to eq(row.merge("id" => entry.fetch("id"), "model" => model))
+      expect(row).to eq(original)
+    end
+
+    it "loads under the schema and refuses an unchanged model" do
+      Dir.mktmpdir do |root|
+        FileUtils.cp_r(File.join(REPO_ROOT, "schema"), root)
+        FileUtils.mkdir_p(File.join(root, "contracts/facade"))
+        FileUtils.mkdir_p(File.join(root, "corpus/mathml"))
+        File.symlink(File.join(REPO_ROOT, path), File.join(root, path))
+        producer = { "repository" => "https://github.com/plurimath/plurimath",
+                     "commit" => "0" * 40, "ruby" => "ruby", "lockfile_sha256" => "0" * 64,
+                     "generator_sha256" => "0" * 64, "dependencies" => { "plurimath" => "0" } }
+        write = lambda do |name, cases|
+          File.write(File.join(root, "contracts/facade/#{name}.json"),
+                     JSON.generate({ "schema" => "plurimath-facade/successors/1",
+                                     "profile" => name, "producer" => producer, "cases" => cases }))
+        end
+
+        write.call("model-only-v1", [entry])
+        expect(described_class.load(root, "model-only-v1").fetch("cases")).to eq([entry])
+
+        write.call("model-unchanged-v1", [entry.merge("id" => "mathml-fences-005-model-unchanged-v1",
+                                                      "model" => row.fetch("model"))])
+        expect { described_class.load(root, "model-unchanged-v1") }
+          .to raise_error(described_class::Error, /successor must change the model/)
+      end
+    end
+
+    it "refuses a model beside a refusal or on a non-corpus source" do
+      refusal = Marshal.load(Marshal.dump(entry))
+      refusal["refusals"] = [{ "render_slot" => "v1", "assertion_line" => 1,
+                              "error_class" => "Plurimath::Math::ParseError", "message" => "x" }]
+      expect { described_class.apply(row, refusal) }
+        .to raise_error(described_class::Error, /model successor must be an output successor or stand alone/)
+
+      renderer = entry.merge("source" => entry.fetch("source").merge("path" => "fixtures/renderer-expectations.yaml"))
+      expect { described_class.apply(row, renderer) }
+        .to raise_error(described_class::Error, /model successor must reference a corpus row/)
+    end
+  end
 end
