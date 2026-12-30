@@ -275,6 +275,11 @@ successors with the models of `mathml-over-under-029`, `-030`, `-032` and
 `-033`; `writer-text-entities-v2` holds `writer-text-entities-v1`'s 43
 successors with the models of `mathml-fences-018`, `-019`, `-020` and `-026`.
 The original versions stay for the selections they were measured for.
+A consumer that does not select `writer-fidelity-v3` cannot take
+`mathml-fences-021`'s model from it; `reader-mfenced-separators-v2` holds v1's
+45 successors plus that one model-only corpus row, so the TypeScript port,
+which does not select the fidelity profile, selects v2 in place of v1 and a
+consumer selects one of the two, never both.
 
 == Validation and generation
 
