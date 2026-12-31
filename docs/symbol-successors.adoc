@@ -1,0 +1,29 @@
+= Symbol rendering successors
+
+`fixtures/symbol-renderings.yaml` is frozen: a symbol's rendering is recorded
+from the Ruby commit in its provenance and later corrections are not edits.
+A later correction is a successor under `contracts/symbols/`: a JSON contract
+that names the frozen fixture and its digest, and replaces the `expected`
+values of the named symbol rows only.
+
+A successor carries:
+
+* `schema` — `plurimath-testsuite/symbol-successors/1`;
+* `profile` — the contract's file name (e.g. `symbol-fint-finite-part-v1`);
+* `fixture` / `fixture_sha256` — the frozen fixture path and the SHA-256 of
+  its bytes at the commit the contract was measured from;
+* `cases` — one entry per superseded symbol: `id`, `class` and the full
+  `expected` object (all six targets). A contract may supersede only a row
+  whose frozen `id` and `class` match, and only its `expected` values; every
+  other field of the frozen row stays as recorded.
+
+Consumers select the contracts they apply explicitly (plurimath's
+`SharedSymbolFixtures` names them in `SYMBOL_SUCCESSORS`) and verify the
+fixture digest before using a superseded row.
+
+== symbol-fint-finite-part-v1
+
+`Math::Symbols::Fint` (`\fint`, `fint`) is the finite-part integral
+U+2A0D (⨍), not the integral average U+2A0F (⨏). The superseded row records
+the U+2A0D entity in `omml`, `mathml` and `html` and the character in
+`unicodemath`; the command spellings (`\fint`, `"P{fint}"`) stay as frozen.
