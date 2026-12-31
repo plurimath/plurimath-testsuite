@@ -1,0 +1,20 @@
+{
+  "schema": "plurimath-testsuite/symbol-successors/1",
+  "profile": "symbol-fint-finite-part-v1",
+  "fixture": "fixtures/symbol-renderings.yaml",
+  "fixture_sha256": "adf2943cd6c3e319262b131814996247eef71594ed290bb4620a80362ce400ec",
+  "cases": [
+    {
+      "id": "fint",
+      "class": "Math::Symbols::Fint",
+      "expected": {
+        "asciimath": "\"P{fint}\"",
+        "latex": "\\fint",
+        "unicodemath": "⨍",
+        "omml": "&#x2a0d;",
+        "mathml": "<mi>&#x2a0d;</mi>",
+        "html": "&#x2a0d;"
+      }
+    }
+  ]
+}
