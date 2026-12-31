@@ -281,6 +281,25 @@ A consumer that does not select `writer-fidelity-v3` cannot take
 which does not select the fidelity profile, selects v2 in place of v1 and a
 consumer selects one of the two, never both.
 
+== A reader's mspace extents
+
+`reader-mspace-v1` holds two corpus successors and three parser fixture
+`model_observation` successors. MathML's `<mspace>` carries the token's
+`width`, `height` and `depth`; the reader dropped a plain `mspace` and kept
+only a breaking one (`linebreak="newline"`), so the space vanished from the
+model. The reader now keeps `Math::Function::Mspace` with the authored extents
+and wraps a `mathbackground` in the `Color` background panel.
+
+The two corpus rows `mathml-layout-010` and `mathml-scripts-010` carry their
+new `model` and the targets the writers spell differently (MathML
+`<mspace …/>`, LaTeX `\hspace{…}` for an authored width); the parser fixture
+rows `mathml-authored-parser-720`, `-951` and `mathml-authored-section-3-254`
+record their `model_observation`. `mathml-over-under-019`, already superseded
+by `writer-omml-conformance-v3`, is re-measured in
+`writer-omml-conformance-v4`, which holds `writer-omml-conformance-v3`'s 141
+successors with the row's new model and its changed outputs; a consumer
+selects v4 in place of v3, never both.
+
 == Validation and generation
 
 [source,sh]

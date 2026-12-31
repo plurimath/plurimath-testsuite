@@ -1,0 +1,1962 @@
+{
+  "schema": "plurimath-facade/successors/1",
+  "profile": "reader-mspace-v1",
+  "producer": {
+    "repository": "https://github.com/plurimath/plurimath",
+    "commit": "3583848d43833af1bc2090443225cd0fc37eb9ff",
+    "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+    "lockfile_sha256": "fecf075a0b03b1e083f9ab89f726e44ed85f3ff1e270bd0d5d064b4622756d73",
+    "generator_sha256": "f116ab9cd13fed5501ad34f36d41ed750fedc79a7d8740b2d3d89ec57858769d",
+    "dependencies": {
+      "amath": "0.2.26",
+      "asciiunits": "0.1.20",
+      "base64": "0.3.0",
+      "bcp47_spec": "0.2.1",
+      "bigdecimal": "4.1.4",
+      "bundler": "4.1.4",
+      "canon": "0.3.152",
+      "concurrent-ruby": "1.3.8",
+      "csv": "3.4.0",
+      "diff-lcs": "1.6.2",
+      "ebnf": "2.6.0",
+      "ffi": "1.17.4",
+      "fiddle": "1.1.9",
+      "fuzzy_match": "2.1.0",
+      "htmlentities": "4.4.2",
+      "latexmath": "1.0.18",
+      "leptris": "1.10.32.0",
+      "link_header": "0.0.8",
+      "liquid": "5.14.1",
+      "logger": "1.7.0",
+      "lutaml": "0.12.74",
+      "matrix": "0.4.3",
+      "memo_wise": "1.13.0",
+      "mml": "2.4.24",
+      "moxml": "0.6.96",
+      "omml": "0.2.20",
+      "openmath": "0.2.10",
+      "ostruct": "0.6.3",
+      "paint": "2.3.0",
+      "parsanol": "1.8.41.0",
+      "parslet": "2.0.0",
+      "plurimath": "0.12.46",
+      "precono": "0.1.7",
+      "prism": "2.3.0",
+      "rainbow": "3.1.1",
+      "rake": "12.3.3",
+      "rdf": "3.3.1",
+      "rdf-turtle": "3.3.0",
+      "rexml": "3.5.3",
+      "rhoella": "0.3.103",
+      "rspec": "3.13.2",
+      "rspec-core": "3.13.8",
+      "rspec-expectations": "3.13.7",
+      "rspec-mocks": "3.13.10",
+      "rspec-support": "3.13.9",
+      "rubyzip": "3.10.2",
+      "scanf": "1.0.0",
+      "simplecov": "1.4.0",
+      "strscan": "3.2.1",
+      "sxp": "2.0.0",
+      "table_tennis": "0.0.7",
+      "thor": "1.5.0",
+      "umath": "0.2.18",
+      "unicode-display_width": "3.3.0",
+      "unicode-emoji": "4.3.0",
+      "unicode-name": "1.15.1",
+      "unicode-types": "1.12.0",
+      "unitsdb": "2.2.28",
+      "unitsdb-locale": "0.1.6",
+      "unitsml": "0.6.29",
+      "yeptris": "0.6.126.0"
+    }
+  },
+  "cases": [
+    {
+      "id": "mathml-layout-010-reader-mspace-v1",
+      "source": {
+        "path": "corpus/mathml/layout.yaml",
+        "id": "mathml-layout-010",
+        "sha256": "b593415f339a12a3c8c408c597fcdc85567a68ba07b04d935a6e5467f438e8b1"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math>\n  <mspace height=\"3ex\" depth=\"2ex\"/>\n\n  <mrow>\n    <mi>a</mi>\n    <mo id=\"firstop\">+</mo>\n    <mi>b</mi>\n    <mspace linebreak=\"newline\" indentalign=\"id\" indenttarget=\"firstop\"/>\n    <mo>+</mo>\n    <mi>c</mi>\n  </mrow>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Mspace",
+              "fields": {
+                "depth": "2ex",
+                "height": "3ex",
+                "width": null
+              }
+            },
+            {
+              "class": "Math::Formula",
+              "fields": {
+                "displaystyle": true,
+                "left_right_wrapper": true,
+                "value": [
+                  {
+                    "class": "Math::Symbols::Symbol",
+                    "fields": {
+                      "value": "a"
+                    }
+                  },
+                  {
+                    "class": "Math::Symbols::Plus",
+                    "fields": {
+                      "value": null
+                    }
+                  },
+                  {
+                    "class": "Math::Symbols::Symbol",
+                    "fields": {
+                      "value": "b"
+                    }
+                  },
+                  {
+                    "class": "Math::Function::Linebreak",
+                    "fields": {
+                      "attributes": {
+                        "linebreak": "newline"
+                      },
+                      "parameter_one": null
+                    }
+                  },
+                  {
+                    "class": "Math::Symbols::Plus",
+                    "fields": {
+                      "value": null
+                    }
+                  },
+                  {
+                    "class": "Math::Symbols::Symbol",
+                    "fields": {
+                      "value": "c"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "asciimath": " a + b \\\n  + c",
+        "latex": " a + b \\\\  + c",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mspace height=\"3ex\" depth=\"2ex\"/>\n  <mrow>\n    <mi>a</mi>\n    <mo>+</mo>\n    <mi>b</mi>\n    <mo linebreak=\"newline\"/>\n    <mo>+</mo>\n    <mi>c</mi>\n  </mrow>\n</math>\n",
+        "unicodemath": " a + b \n + c",
+        "omml": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:r>\n      <m:t>&#8203;</m:t>\n    </m:r>\n    <m:r>\n      <m:t>a</m:t>\n    </m:r>\n    <m:r>\n      <m:t>+</m:t>\n    </m:r>\n    <m:r>\n      <m:t>b</m:t>\n    </m:r>\n    <m:r>\n      <m:t>+</m:t>\n    </m:r>\n    <m:r>\n      <m:t>c</m:t>\n    </m:r>\n  </m:oMath>\n</m:oMathPara>\n",
+        "html": " a &#x2b; b <br/> &#x2b; c"
+      }
+    },
+    {
+      "id": "mathml-scripts-010-reader-mspace-v1",
+      "source": {
+        "path": "corpus/mathml/scripts.yaml",
+        "id": "mathml-scripts-010",
+        "sha256": "166e7685b9a3abfce0af9802044a22e4bc468ed328071e9fe08a43d887a3328e"
+      },
+      "model": {
+        "class": "Math::Formula",
+        "fields": {
+          "displaystyle": true,
+          "input_string": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mstyle scriptminsize=\"6pt\">\n    <msub>\n      <mrow>\n        <mstyle mathvariant=\"italic\">\n          <mi>W</mi>\n        </mstyle>\n      </mrow>\n      <mrow>\n        <mi>t</mi>\n      </mrow>\n    </msub>\n    <mo rspace=\"-0.35em\"/>\n    <mfenced open=\"(\" close=\")\" separators=\"\">\n      <mspace width=\"-0.15em\"/>\n      <mrow>\n        <msub>\n          <mrow>\n            <mstyle mathvariant=\"italic\">\n              <mi>T</mi>\n            </mstyle>\n          </mrow>\n          <mrow>\n            <mn>90</mn>\n          </mrow>\n        </msub>\n      </mrow>\n      <mspace width=\"-0.1em\"/>\n    </mfenced>\n  </mstyle>\n</math>\n",
+          "left_right_wrapper": true,
+          "value": [
+            {
+              "class": "Math::Function::Base",
+              "fields": {
+                "parameter_one": {
+                  "class": "Math::Function::FontStyle::Italic",
+                  "fields": {
+                    "parameter_one": {
+                      "class": "Math::Symbols::Symbol",
+                      "fields": {
+                        "value": "W"
+                      }
+                    },
+                    "parameter_two": "italic"
+                  }
+                },
+                "parameter_two": {
+                  "class": "Math::Symbols::Symbol",
+                  "fields": {
+                    "value": "t"
+                  }
+                }
+              }
+            },
+            {
+              "class": "Math::Symbols::Symbol",
+              "fields": {
+                "options": {
+                  "rspace": "-0.35em"
+                },
+                "value": null
+              }
+            },
+            {
+              "class": "Math::Function::Fenced",
+              "fields": {
+                "options": {
+                  "separators": ""
+                },
+                "parameter_one": {
+                  "class": "Math::Symbols::Paren::Lround",
+                  "fields": {
+                    "value": null
+                  }
+                },
+                "parameter_three": {
+                  "class": "Math::Symbols::Paren::Rround",
+                  "fields": {
+                    "value": null
+                  }
+                },
+                "parameter_two": [
+                  {
+                    "class": "Math::Function::Mspace",
+                    "fields": {
+                      "depth": null,
+                      "height": null,
+                      "width": "-0.15em"
+                    }
+                  },
+                  {
+                    "class": "Math::Function::Base",
+                    "fields": {
+                      "parameter_one": {
+                        "class": "Math::Function::FontStyle::Italic",
+                        "fields": {
+                          "parameter_one": {
+                            "class": "Math::Symbols::Symbol",
+                            "fields": {
+                              "value": "T"
+                            }
+                          },
+                          "parameter_two": "italic"
+                        }
+                      },
+                      "parameter_two": {
+                        "class": "Math::Number",
+                        "fields": {
+                          "base": null,
+                          "mini_sub_sized": false,
+                          "mini_sup_sized": false,
+                          "value": "90"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "class": "Math::Function::Mspace",
+                    "fields": {
+                      "depth": null,
+                      "height": null,
+                      "width": "-0.1em"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "expected": {
+        "asciimath": "ii(W)_(t)  ( ii(T)_(90) )",
+        "latex": "\\mathit{W}_{t}  ( \\hspace{-0.15em} \\mathit{T}_{90} \\hspace{-0.1em} )",
+        "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <msub>\n    <mrow mathvariant=\"italic\">\n      <mi>W</mi>\n    </mrow>\n    <mi>t</mi>\n  </msub>\n  <mo rspace=\"-0.35em\"/>\n  <mrow>\n    <mo>(</mo>\n    <mspace width=\"-0.15em\"/>\n    <msub>\n      <mrow mathvariant=\"italic\">\n        <mi>T</mi>\n      </mrow>\n      <mn>90</mn>\n    </msub>\n    <mspace width=\"-0.1em\"/>\n    <mo>)</mo>\n  </mrow>\n</math>\n",
+        "unicodemath": "\\mitW_(t)  ( \\mitT_(90) )",
+        "omml": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:sSub>\n      <m:sSubPr>\n        <m:ctrlPr>\n          <w:rPr>\n            <w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/>\n            <w:i/>\n          </w:rPr>\n        </m:ctrlPr>\n      </m:sSubPr>\n      <m:e>\n        <m:r>\n          <m:rPr>\n            <m:sty m:val=\"i\"/>\n          </m:rPr>\n          <m:t>W</m:t>\n        </m:r>\n      </m:e>\n      <m:sub>\n        <m:r>\n          <m:t>t</m:t>\n        </m:r>\n      </m:sub>\n    </m:sSub>\n    <m:r>\n      <m:t/>\n    </m:r>\n    <m:d>\n      <m:dPr>\n        <m:begChr m:val=\"(\"/>\n        <m:sepChr m:val=\"\"/>\n        <m:endChr m:val=\")\"/>\n      </m:dPr>\n      <m:e>\n        <m:r>\n          <m:t>&#8203;</m:t>\n        </m:r>\n        <m:sSub>\n          <m:sSubPr>\n            <m:ctrlPr>\n              <w:rPr>\n                <w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/>\n                <w:i/>\n              </w:rPr>\n            </m:ctrlPr>\n          </m:sSubPr>\n          <m:e>\n            <m:r>\n              <m:rPr>\n                <m:sty m:val=\"i\"/>\n              </m:rPr>\n              <m:t>T</m:t>\n            </m:r>\n          </m:e>\n          <m:sub>\n            <m:r>\n              <m:t>90</m:t>\n            </m:r>\n          </m:sub>\n        </m:sSub>\n        <m:r>\n          <m:t>&#8203;</m:t>\n        </m:r>\n      </m:e>\n    </m:d>\n  </m:oMath>\n</m:oMathPara>\n"
+      }
+    },
+    {
+      "id": "mathml-authored-parser-720-reader-mspace-v1",
+      "source": {
+        "path": "fixtures/xml-parser-expectations.yaml",
+        "id": "mathml-authored-parser-720",
+        "sha256": "dc2dde5b87ec0b13b0b80dac23c53a569220152f48c00e597f1aee3d5f8a7913"
+      },
+      "model_observation": {
+        "parse_id": "subject",
+        "expected": {
+          "kind": "constructor",
+          "class": "Math::Formula",
+          "args": [
+            {
+              "kind": "array",
+              "items": [
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Base",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Function::FontStyle::Italic",
+                      "args": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "T"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "literal",
+                          "value": "italic"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Number",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "90"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": [
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "mini_sub_sized"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": false
+                            }
+                          },
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "mini_sup_sized"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": false
+                            }
+                          },
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "base"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Symbols::Symbol",
+                  "args": [
+                    {
+                      "kind": "literal",
+                      "value": "/"
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": [
+                      {
+                        "key": {
+                          "kind": "symbol",
+                          "value": "options"
+                        },
+                        "value": {
+                          "kind": "map",
+                          "entries": [
+                            {
+                              "key": {
+                                "kind": "symbol",
+                                "value": "rspace"
+                              },
+                              "value": {
+                                "kind": "literal",
+                                "value": "0em"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::FontStyle::Normal",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Symbols::Symbol",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "K"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "literal",
+                      "value": "normal"
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Symbols::Equal",
+                  "args": [
+                    {
+                      "kind": "literal",
+                      "value": null
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Base",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Function::FontStyle::Italic",
+                      "args": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "A"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "literal",
+                          "value": "italic"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Number",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "0"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": [
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "mini_sub_sized"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": false
+                            }
+                          },
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "mini_sup_sized"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": false
+                            }
+                          },
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "base"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Symbols::Plus",
+                  "args": [
+                    {
+                      "kind": "literal",
+                      "value": null
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Sum",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Formula",
+                      "args": [
+                        {
+                          "kind": "array",
+                          "items": [
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Symbols::Symbol",
+                              "args": [
+                                {
+                                  "kind": "literal",
+                                  "value": "i"
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": []
+                              }
+                            },
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Symbols::Equal",
+                              "args": [
+                                {
+                                  "kind": "literal",
+                                  "value": null
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": []
+                              }
+                            },
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Number",
+                              "args": [
+                                {
+                                  "kind": "literal",
+                                  "value": "1"
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": [
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "mini_sub_sized"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": false
+                                    }
+                                  },
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "mini_sup_sized"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": false
+                                    }
+                                  },
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "base"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": null
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "literal",
+                          "value": true
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": [
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "display_style"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": true
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Number",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "9"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": [
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "mini_sub_sized"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": false
+                            }
+                          },
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "mini_sup_sized"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": false
+                            }
+                          },
+                          {
+                            "key": {
+                              "kind": "symbol",
+                              "value": "base"
+                            },
+                            "value": {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "kind": "literal",
+                      "value": null
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Base",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Function::FontStyle::Italic",
+                      "args": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "A"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "literal",
+                          "value": "italic"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Symbols::Symbol",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "i"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Power",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Function::Fenced",
+                      "args": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Paren::Lsquare",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "array",
+                          "items": [
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Function::Mspace",
+                              "args": [
+                                {
+                                  "kind": "literal",
+                                  "value": "-0.15em"
+                                },
+                                {
+                                  "kind": "literal",
+                                  "value": null
+                                },
+                                {
+                                  "kind": "literal",
+                                  "value": null
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": []
+                              }
+                            },
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Formula",
+                              "args": [
+                                {
+                                  "kind": "array",
+                                  "items": [
+                                    {
+                                      "kind": "constructor",
+                                      "class": "Math::Function::Fenced",
+                                      "args": [
+                                        {
+                                          "kind": "constructor",
+                                          "class": "Math::Symbols::Paren::Lround",
+                                          "args": [
+                                            {
+                                              "kind": "literal",
+                                              "value": null
+                                            }
+                                          ],
+                                          "kwargs": {
+                                            "kind": "map",
+                                            "entries": []
+                                          }
+                                        },
+                                        {
+                                          "kind": "array",
+                                          "items": [
+                                            {
+                                              "kind": "constructor",
+                                              "class": "Math::Function::Mspace",
+                                              "args": [
+                                                {
+                                                  "kind": "literal",
+                                                  "value": "-0.15em"
+                                                },
+                                                {
+                                                  "kind": "literal",
+                                                  "value": null
+                                                },
+                                                {
+                                                  "kind": "literal",
+                                                  "value": null
+                                                }
+                                              ],
+                                              "kwargs": {
+                                                "kind": "map",
+                                                "entries": []
+                                              }
+                                            },
+                                            {
+                                              "kind": "constructor",
+                                              "class": "Math::Formula",
+                                              "args": [
+                                                {
+                                                  "kind": "array",
+                                                  "items": [
+                                                    {
+                                                      "kind": "constructor",
+                                                      "class": "Math::Function::Ln",
+                                                      "args": [
+                                                        {
+                                                          "kind": "constructor",
+                                                          "class": "Math::Symbols::Symbol",
+                                                          "args": [
+                                                            {
+                                                              "kind": "literal",
+                                                              "value": null
+                                                            }
+                                                          ],
+                                                          "kwargs": {
+                                                            "kind": "map",
+                                                            "entries": [
+                                                              {
+                                                                "key": {
+                                                                  "kind": "symbol",
+                                                                  "value": "options"
+                                                                },
+                                                                "value": {
+                                                                  "kind": "map",
+                                                                  "entries": [
+                                                                    {
+                                                                      "key": {
+                                                                        "kind": "symbol",
+                                                                        "value": "rspace"
+                                                                      },
+                                                                      "value": {
+                                                                        "kind": "literal",
+                                                                        "value": "-0.35em"
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              }
+                                                            ]
+                                                          }
+                                                        }
+                                                      ],
+                                                      "kwargs": {
+                                                        "kind": "map",
+                                                        "entries": []
+                                                      }
+                                                    },
+                                                    {
+                                                      "kind": "constructor",
+                                                      "class": "Math::Function::Fenced",
+                                                      "args": [
+                                                        {
+                                                          "kind": "constructor",
+                                                          "class": "Math::Symbols::Paren::Lround",
+                                                          "args": [
+                                                            {
+                                                              "kind": "literal",
+                                                              "value": null
+                                                            }
+                                                          ],
+                                                          "kwargs": {
+                                                            "kind": "map",
+                                                            "entries": []
+                                                          }
+                                                        },
+                                                        {
+                                                          "kind": "array",
+                                                          "items": [
+                                                            {
+                                                              "kind": "constructor",
+                                                              "class": "Math::Function::Mspace",
+                                                              "args": [
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": "-0.15em"
+                                                                },
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": null
+                                                                },
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": null
+                                                                }
+                                                              ],
+                                                              "kwargs": {
+                                                                "kind": "map",
+                                                                "entries": []
+                                                              }
+                                                            },
+                                                            {
+                                                              "kind": "constructor",
+                                                              "class": "Math::Formula",
+                                                              "args": [
+                                                                {
+                                                                  "kind": "array",
+                                                                  "items": [
+                                                                    {
+                                                                      "kind": "constructor",
+                                                                      "class": "Math::Symbols::Symbol",
+                                                                      "args": [
+                                                                        {
+                                                                          "kind": "literal",
+                                                                          "value": "p"
+                                                                        }
+                                                                      ],
+                                                                      "kwargs": {
+                                                                        "kind": "map",
+                                                                        "entries": []
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "kind": "constructor",
+                                                                      "class": "Math::Symbols::Symbol",
+                                                                      "args": [
+                                                                        {
+                                                                          "kind": "literal",
+                                                                          "value": "/"
+                                                                        }
+                                                                      ],
+                                                                      "kwargs": {
+                                                                        "kind": "map",
+                                                                        "entries": [
+                                                                          {
+                                                                            "key": {
+                                                                              "kind": "symbol",
+                                                                              "value": "options"
+                                                                            },
+                                                                            "value": {
+                                                                              "kind": "map",
+                                                                              "entries": [
+                                                                                {
+                                                                                  "key": {
+                                                                                    "kind": "symbol",
+                                                                                    "value": "rspace"
+                                                                                  },
+                                                                                  "value": {
+                                                                                    "kind": "literal",
+                                                                                    "value": "0em"
+                                                                                  }
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "kind": "constructor",
+                                                                      "class": "Math::Function::FontStyle::Normal",
+                                                                      "args": [
+                                                                        {
+                                                                          "kind": "constructor",
+                                                                          "class": "Math::Symbols::Symbol",
+                                                                          "args": [
+                                                                            {
+                                                                              "kind": "literal",
+                                                                              "value": "Pa"
+                                                                            }
+                                                                          ],
+                                                                          "kwargs": {
+                                                                            "kind": "map",
+                                                                            "entries": []
+                                                                          }
+                                                                        },
+                                                                        {
+                                                                          "kind": "literal",
+                                                                          "value": "normal"
+                                                                        }
+                                                                      ],
+                                                                      "kwargs": {
+                                                                        "kind": "map",
+                                                                        "entries": []
+                                                                      }
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": true
+                                                                }
+                                                              ],
+                                                              "kwargs": {
+                                                                "kind": "map",
+                                                                "entries": [
+                                                                  {
+                                                                    "key": {
+                                                                      "kind": "symbol",
+                                                                      "value": "display_style"
+                                                                    },
+                                                                    "value": {
+                                                                      "kind": "literal",
+                                                                      "value": true
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            },
+                                                            {
+                                                              "kind": "constructor",
+                                                              "class": "Math::Function::Mspace",
+                                                              "args": [
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": "-0.1em"
+                                                                },
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": null
+                                                                },
+                                                                {
+                                                                  "kind": "literal",
+                                                                  "value": null
+                                                                }
+                                                              ],
+                                                              "kwargs": {
+                                                                "kind": "map",
+                                                                "entries": []
+                                                              }
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "constructor",
+                                                          "class": "Math::Symbols::Paren::Rround",
+                                                          "args": [
+                                                            {
+                                                              "kind": "literal",
+                                                              "value": null
+                                                            }
+                                                          ],
+                                                          "kwargs": {
+                                                            "kind": "map",
+                                                            "entries": []
+                                                          }
+                                                        },
+                                                        {
+                                                          "kind": "map",
+                                                          "entries": [
+                                                            {
+                                                              "key": {
+                                                                "kind": "symbol",
+                                                                "value": "separators"
+                                                              },
+                                                              "value": {
+                                                                "kind": "literal",
+                                                                "value": ""
+                                                              }
+                                                            }
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "kwargs": {
+                                                        "kind": "map",
+                                                        "entries": []
+                                                      }
+                                                    },
+                                                    {
+                                                      "kind": "constructor",
+                                                      "class": "Math::Symbols::Symbol",
+                                                      "args": [
+                                                        {
+                                                          "kind": "literal",
+                                                          "value": "&#x2014;"
+                                                        }
+                                                      ],
+                                                      "kwargs": {
+                                                        "kind": "map",
+                                                        "entries": []
+                                                      }
+                                                    },
+                                                    {
+                                                      "kind": "constructor",
+                                                      "class": "Math::Function::FontStyle::Italic",
+                                                      "args": [
+                                                        {
+                                                          "kind": "constructor",
+                                                          "class": "Math::Symbols::Symbol",
+                                                          "args": [
+                                                            {
+                                                              "kind": "literal",
+                                                              "value": "B"
+                                                            }
+                                                          ],
+                                                          "kwargs": {
+                                                            "kind": "map",
+                                                            "entries": []
+                                                          }
+                                                        },
+                                                        {
+                                                          "kind": "literal",
+                                                          "value": "italic"
+                                                        }
+                                                      ],
+                                                      "kwargs": {
+                                                        "kind": "map",
+                                                        "entries": []
+                                                      }
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "literal",
+                                                  "value": true
+                                                }
+                                              ],
+                                              "kwargs": {
+                                                "kind": "map",
+                                                "entries": [
+                                                  {
+                                                    "key": {
+                                                      "kind": "symbol",
+                                                      "value": "display_style"
+                                                    },
+                                                    "value": {
+                                                      "kind": "literal",
+                                                      "value": true
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            {
+                                              "kind": "constructor",
+                                              "class": "Math::Function::Mspace",
+                                              "args": [
+                                                {
+                                                  "kind": "literal",
+                                                  "value": "-0.1em"
+                                                },
+                                                {
+                                                  "kind": "literal",
+                                                  "value": null
+                                                },
+                                                {
+                                                  "kind": "literal",
+                                                  "value": null
+                                                }
+                                              ],
+                                              "kwargs": {
+                                                "kind": "map",
+                                                "entries": []
+                                              }
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "kind": "constructor",
+                                          "class": "Math::Symbols::Paren::Rround",
+                                          "args": [
+                                            {
+                                              "kind": "literal",
+                                              "value": null
+                                            }
+                                          ],
+                                          "kwargs": {
+                                            "kind": "map",
+                                            "entries": []
+                                          }
+                                        },
+                                        {
+                                          "kind": "map",
+                                          "entries": [
+                                            {
+                                              "key": {
+                                                "kind": "symbol",
+                                                "value": "separators"
+                                              },
+                                              "value": {
+                                                "kind": "literal",
+                                                "value": ""
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "kwargs": {
+                                        "kind": "map",
+                                        "entries": []
+                                      }
+                                    },
+                                    {
+                                      "kind": "constructor",
+                                      "class": "Math::Symbols::Symbol",
+                                      "args": [
+                                        {
+                                          "kind": "literal",
+                                          "value": "/"
+                                        }
+                                      ],
+                                      "kwargs": {
+                                        "kind": "map",
+                                        "entries": [
+                                          {
+                                            "key": {
+                                              "kind": "symbol",
+                                              "value": "options"
+                                            },
+                                            "value": {
+                                              "kind": "map",
+                                              "entries": [
+                                                {
+                                                  "key": {
+                                                    "kind": "symbol",
+                                                    "value": "rspace"
+                                                  },
+                                                  "value": {
+                                                    "kind": "literal",
+                                                    "value": "0em"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "kind": "constructor",
+                                      "class": "Math::Function::FontStyle::Italic",
+                                      "args": [
+                                        {
+                                          "kind": "constructor",
+                                          "class": "Math::Symbols::Symbol",
+                                          "args": [
+                                            {
+                                              "kind": "literal",
+                                              "value": "C"
+                                            }
+                                          ],
+                                          "kwargs": {
+                                            "kind": "map",
+                                            "entries": []
+                                          }
+                                        },
+                                        {
+                                          "kind": "literal",
+                                          "value": "italic"
+                                        }
+                                      ],
+                                      "kwargs": {
+                                        "kind": "map",
+                                        "entries": []
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "literal",
+                                  "value": true
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": [
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "display_style"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": true
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Function::Mspace",
+                              "args": [
+                                {
+                                  "kind": "literal",
+                                  "value": "-0.1em"
+                                },
+                                {
+                                  "kind": "literal",
+                                  "value": null
+                                },
+                                {
+                                  "kind": "literal",
+                                  "value": null
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": []
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Paren::Rsquare",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "map",
+                          "entries": [
+                            {
+                              "key": {
+                                "kind": "symbol",
+                                "value": "separators"
+                              },
+                              "value": {
+                                "kind": "literal",
+                                "value": ""
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Symbols::Symbol",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "i"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Symbols::Period",
+                  "args": [
+                    {
+                      "kind": "literal",
+                      "value": null
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "literal",
+              "value": true
+            }
+          ],
+          "kwargs": {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "symbol",
+                  "value": "display_style"
+                },
+                "value": {
+                  "kind": "literal",
+                  "value": true
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mathml-authored-parser-951-reader-mspace-v1",
+      "source": {
+        "path": "fixtures/xml-parser-expectations.yaml",
+        "id": "mathml-authored-parser-951",
+        "sha256": "dc2dde5b87ec0b13b0b80dac23c53a569220152f48c00e597f1aee3d5f8a7913"
+      },
+      "model_observation": {
+        "parse_id": "subject",
+        "expected": {
+          "kind": "constructor",
+          "class": "Math::Formula",
+          "args": [
+            {
+              "kind": "array",
+              "items": [
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Base",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Function::FontStyle::Italic",
+                      "args": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "W"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "literal",
+                          "value": "italic"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Symbols::Symbol",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": "t"
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Symbols::Symbol",
+                  "args": [
+                    {
+                      "kind": "literal",
+                      "value": null
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": [
+                      {
+                        "key": {
+                          "kind": "symbol",
+                          "value": "options"
+                        },
+                        "value": {
+                          "kind": "map",
+                          "entries": [
+                            {
+                              "key": {
+                                "kind": "symbol",
+                                "value": "rspace"
+                              },
+                              "value": {
+                                "kind": "literal",
+                                "value": "-0.35em"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Fenced",
+                  "args": [
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Symbols::Paren::Lround",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": null
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "array",
+                      "items": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Function::Mspace",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "-0.15em"
+                            },
+                            {
+                              "kind": "literal",
+                              "value": null
+                            },
+                            {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Function::Base",
+                          "args": [
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Function::FontStyle::Italic",
+                              "args": [
+                                {
+                                  "kind": "constructor",
+                                  "class": "Math::Symbols::Symbol",
+                                  "args": [
+                                    {
+                                      "kind": "literal",
+                                      "value": "T"
+                                    }
+                                  ],
+                                  "kwargs": {
+                                    "kind": "map",
+                                    "entries": []
+                                  }
+                                },
+                                {
+                                  "kind": "literal",
+                                  "value": "italic"
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": []
+                              }
+                            },
+                            {
+                              "kind": "constructor",
+                              "class": "Math::Number",
+                              "args": [
+                                {
+                                  "kind": "literal",
+                                  "value": "90"
+                                }
+                              ],
+                              "kwargs": {
+                                "kind": "map",
+                                "entries": [
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "mini_sub_sized"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": false
+                                    }
+                                  },
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "mini_sup_sized"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": false
+                                    }
+                                  },
+                                  {
+                                    "key": {
+                                      "kind": "symbol",
+                                      "value": "base"
+                                    },
+                                    "value": {
+                                      "kind": "literal",
+                                      "value": null
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Function::Mspace",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "-0.1em"
+                            },
+                            {
+                              "kind": "literal",
+                              "value": null
+                            },
+                            {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "constructor",
+                      "class": "Math::Symbols::Paren::Rround",
+                      "args": [
+                        {
+                          "kind": "literal",
+                          "value": null
+                        }
+                      ],
+                      "kwargs": {
+                        "kind": "map",
+                        "entries": []
+                      }
+                    },
+                    {
+                      "kind": "map",
+                      "entries": [
+                        {
+                          "key": {
+                            "kind": "symbol",
+                            "value": "separators"
+                          },
+                          "value": {
+                            "kind": "literal",
+                            "value": ""
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "literal",
+              "value": true
+            }
+          ],
+          "kwargs": {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "symbol",
+                  "value": "display_style"
+                },
+                "value": {
+                  "kind": "literal",
+                  "value": true
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "mathml-authored-section-3-254-reader-mspace-v1",
+      "source": {
+        "path": "fixtures/xml-parser-expectations.yaml",
+        "id": "mathml-authored-section-3-254",
+        "sha256": "dc2dde5b87ec0b13b0b80dac23c53a569220152f48c00e597f1aee3d5f8a7913"
+      },
+      "model_observation": {
+        "parse_id": "subject",
+        "expected": {
+          "kind": "constructor",
+          "class": "Math::Formula",
+          "args": [
+            {
+              "kind": "array",
+              "items": [
+                {
+                  "kind": "constructor",
+                  "class": "Math::Function::Mspace",
+                  "args": [
+                    {
+                      "kind": "literal",
+                      "value": null
+                    },
+                    {
+                      "kind": "literal",
+                      "value": "3ex"
+                    },
+                    {
+                      "kind": "literal",
+                      "value": "2ex"
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": []
+                  }
+                },
+                {
+                  "kind": "constructor",
+                  "class": "Math::Formula",
+                  "args": [
+                    {
+                      "kind": "array",
+                      "items": [
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "a"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Plus",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "b"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Function::Linebreak",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": null
+                            },
+                            {
+                              "kind": "map",
+                              "entries": [
+                                {
+                                  "key": {
+                                    "kind": "symbol",
+                                    "value": "linebreak"
+                                  },
+                                  "value": {
+                                    "kind": "literal",
+                                    "value": "newline"
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Plus",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": null
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        },
+                        {
+                          "kind": "constructor",
+                          "class": "Math::Symbols::Symbol",
+                          "args": [
+                            {
+                              "kind": "literal",
+                              "value": "c"
+                            }
+                          ],
+                          "kwargs": {
+                            "kind": "map",
+                            "entries": []
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "literal",
+                      "value": true
+                    }
+                  ],
+                  "kwargs": {
+                    "kind": "map",
+                    "entries": [
+                      {
+                        "key": {
+                          "kind": "symbol",
+                          "value": "display_style"
+                        },
+                        "value": {
+                          "kind": "literal",
+                          "value": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "kind": "literal",
+              "value": true
+            }
+          ],
+          "kwargs": {
+            "kind": "map",
+            "entries": [
+              {
+                "key": {
+                  "kind": "symbol",
+                  "value": "display_style"
+                },
+                "value": {
+                  "kind": "literal",
+                  "value": true
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
