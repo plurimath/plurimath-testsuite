@@ -3,15 +3,15 @@
   "profile": "plurimath.evaluate.quantity/1",
   "producer": {
     "repository": "https://github.com/plurimath/plurimath",
-    "revision": "773f9c301b40b67cce1df37ca1bef281a4f99a60",
+    "revision": "d0bcdfcb43da3dee19e8f83d9aa068ee85f3e445",
     "adapter": "lib/plurimath/evaluation_request/quantity.rb",
     "unitsml_revision": "d64c95a478427b482f9bde2c4cbb626b111cb059",
-    "source_fixture_sha256": "c22156c82a881a8bbe1edb561882d10548da5acd5936987f473d8aeb64b525bb"
+    "source_fixture_sha256": "7936f8fc945db88f7963d25967e86732d319e3bd7fadb50e931b9b219c06e5f8"
   },
   "profiles": {
     "request-quantity-v1.json": {
       "cases": 30,
-      "sha256": "c22156c82a881a8bbe1edb561882d10548da5acd5936987f473d8aeb64b525bb"
+      "sha256": "7936f8fc945db88f7963d25967e86732d319e3bd7fadb50e931b9b219c06e5f8"
     },
     "quantity-register-v1.json": {
       "cases": 32,
