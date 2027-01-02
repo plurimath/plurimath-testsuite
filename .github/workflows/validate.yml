@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
       - run: python -m pip install --no-deps -r .github/validator/requirements.txt
       - name: Fixture inventory matches the expected list
         run: |
@@ -78,7 +78,7 @@ jobs:
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
 
       # No gems: scripts/validate.rb implements the JSON Schema subset the
       # corpus schemas use, and rejects any schema keyword it cannot check.
@@ -115,7 +115,7 @@ jobs:
           fetch-depth: 0
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
       - name: Validate stage generations against the base commit
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
@@ -152,6 +152,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.4"
+          ruby-version: "4.1"
       - run: ruby scripts/validate.rb
       - run: ruby --disable-gems scripts/validate-exports.rb
